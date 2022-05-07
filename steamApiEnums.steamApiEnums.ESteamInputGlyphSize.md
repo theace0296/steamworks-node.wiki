@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ESteamInputGlyphSize\_Count](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_count-1)
-- [k\_ESteamInputGlyphSize\_Large](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_large-1)
-- [k\_ESteamInputGlyphSize\_Medium](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_medium-1)
-- [k\_ESteamInputGlyphSize\_Small](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_small-1)
+- [k\_ESteamInputGlyphSize\_Count](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_count)
+- [k\_ESteamInputGlyphSize\_Large](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_large)
+- [k\_ESteamInputGlyphSize\_Medium](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_medium)
+- [k\_ESteamInputGlyphSize\_Small](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphSize#k_esteaminputglyphsize_small)
 
 ## Enumeration members
 

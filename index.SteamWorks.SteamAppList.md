@@ -1,16 +1,16 @@
 # Interface: SteamAppList
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamAppList
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamAppList
 
 ## Table of contents
 
 ### Properties
 
-- [GetAppBuildId](../wiki/index.SteamWorks.SteamAppList#getappbuildid-1)
-- [GetAppInstallDir](../wiki/index.SteamWorks.SteamAppList#getappinstalldir-1)
-- [GetAppName](../wiki/index.SteamWorks.SteamAppList#getappname-1)
-- [GetInstalledApps](../wiki/index.SteamWorks.SteamAppList#getinstalledapps-1)
-- [GetNumInstalledApps](../wiki/index.SteamWorks.SteamAppList#getnuminstalledapps-1)
+- [GetAppBuildId](../wiki/index.SteamWorks.SteamAppList#getappbuildid)
+- [GetAppInstallDir](../wiki/index.SteamWorks.SteamAppList#getappinstalldir)
+- [GetAppName](../wiki/index.SteamWorks.SteamAppList#getappname)
+- [GetInstalledApps](../wiki/index.SteamWorks.SteamAppList#getinstalledapps)
+- [GetNumInstalledApps](../wiki/index.SteamWorks.SteamAppList#getnuminstalledapps)
 
 ## Properties
 

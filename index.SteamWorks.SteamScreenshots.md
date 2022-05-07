@@ -1,20 +1,20 @@
 # Interface: SteamScreenshots
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamScreenshots
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamScreenshots
 
 ## Table of contents
 
 ### Properties
 
-- [AddScreenshotToLibrary](../wiki/index.SteamWorks.SteamScreenshots#addscreenshottolibrary-1)
-- [AddVRScreenshotToLibrary](../wiki/index.SteamWorks.SteamScreenshots#addvrscreenshottolibrary-1)
-- [HookScreenshots](../wiki/index.SteamWorks.SteamScreenshots#hookscreenshots-1)
-- [IsScreenshotsHooked](../wiki/index.SteamWorks.SteamScreenshots#isscreenshotshooked-1)
-- [SetLocation](../wiki/index.SteamWorks.SteamScreenshots#setlocation-1)
-- [TagPublishedFile](../wiki/index.SteamWorks.SteamScreenshots#tagpublishedfile-1)
-- [TagUser](../wiki/index.SteamWorks.SteamScreenshots#taguser-1)
-- [TriggerScreenshot](../wiki/index.SteamWorks.SteamScreenshots#triggerscreenshot-1)
-- [WriteScreenshot](../wiki/index.SteamWorks.SteamScreenshots#writescreenshot-1)
+- [AddScreenshotToLibrary](../wiki/index.SteamWorks.SteamScreenshots#addscreenshottolibrary)
+- [AddVRScreenshotToLibrary](../wiki/index.SteamWorks.SteamScreenshots#addvrscreenshottolibrary)
+- [HookScreenshots](../wiki/index.SteamWorks.SteamScreenshots#hookscreenshots)
+- [IsScreenshotsHooked](../wiki/index.SteamWorks.SteamScreenshots#isscreenshotshooked)
+- [SetLocation](../wiki/index.SteamWorks.SteamScreenshots#setlocation)
+- [TagPublishedFile](../wiki/index.SteamWorks.SteamScreenshots#tagpublishedfile)
+- [TagUser](../wiki/index.SteamWorks.SteamScreenshots#taguser)
+- [TriggerScreenshot](../wiki/index.SteamWorks.SteamScreenshots#triggerscreenshot)
+- [WriteScreenshot](../wiki/index.SteamWorks.SteamScreenshots#writescreenshot)
 
 ## Properties
 

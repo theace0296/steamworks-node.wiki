@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ERemoteStorageFilePathType\_APIFilename](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_apifilename-1)
-- [k\_ERemoteStorageFilePathType\_Absolute](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_absolute-1)
-- [k\_ERemoteStorageFilePathType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_invalid-1)
+- [k\_ERemoteStorageFilePathType\_APIFilename](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_apifilename)
+- [k\_ERemoteStorageFilePathType\_Absolute](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_absolute)
+- [k\_ERemoteStorageFilePathType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageFilePathType#k_eremotestoragefilepathtype_invalid)
 
 ## Enumeration members
 

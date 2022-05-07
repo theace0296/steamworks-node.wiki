@@ -6,8 +6,8 @@
 
 ### Properties
 
-- [m\_eType](../wiki/steamApiStructs.steamApiStructs.SteamPartyBeaconLocation_t#m_etype-1)
-- [m\_ulLocationID](../wiki/steamApiStructs.steamApiStructs.SteamPartyBeaconLocation_t#m_ullocationid-1)
+- [m\_eType](../wiki/steamApiStructs.steamApiStructs.SteamPartyBeaconLocation_t#m_etype)
+- [m\_ulLocationID](../wiki/steamApiStructs.steamApiStructs.SteamPartyBeaconLocation_t#m_ullocationid)
 
 ## Properties
 

@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ESteamPartyBeaconLocationType\_ChatGroup](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_chatgroup-1)
-- [k\_ESteamPartyBeaconLocationType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_invalid-1)
-- [k\_ESteamPartyBeaconLocationType\_Max](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_max-1)
+- [k\_ESteamPartyBeaconLocationType\_ChatGroup](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_chatgroup)
+- [k\_ESteamPartyBeaconLocationType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_invalid)
+- [k\_ESteamPartyBeaconLocationType\_Max](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationType#k_esteampartybeaconlocationtype_max)
 
 ## Enumeration members
 

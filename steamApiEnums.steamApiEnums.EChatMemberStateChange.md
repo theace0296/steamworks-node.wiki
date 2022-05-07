@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_EChatMemberStateChangeBanned](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangebanned-1)
-- [k\_EChatMemberStateChangeDisconnected](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangedisconnected-1)
-- [k\_EChatMemberStateChangeEntered](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangeentered-1)
-- [k\_EChatMemberStateChangeKicked](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangekicked-1)
-- [k\_EChatMemberStateChangeLeft](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangeleft-1)
+- [k\_EChatMemberStateChangeBanned](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangebanned)
+- [k\_EChatMemberStateChangeDisconnected](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangedisconnected)
+- [k\_EChatMemberStateChangeEntered](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangeentered)
+- [k\_EChatMemberStateChangeKicked](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangekicked)
+- [k\_EChatMemberStateChangeLeft](../wiki/steamApiEnums.steamApiEnums.EChatMemberStateChange#k_echatmemberstatechangeleft)
 
 ## Enumeration members
 

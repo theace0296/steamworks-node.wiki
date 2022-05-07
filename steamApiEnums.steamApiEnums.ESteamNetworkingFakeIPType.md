@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingFakeIPType\_GlobalIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_globalipv4-1)
-- [k\_ESteamNetworkingFakeIPType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_invalid-1)
-- [k\_ESteamNetworkingFakeIPType\_LocalIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_localipv4-1)
-- [k\_ESteamNetworkingFakeIPType\_NotFake](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_notfake-1)
-- [k\_ESteamNetworkingFakeIPType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype__force32bit-1)
+- [k\_ESteamNetworkingFakeIPType\_GlobalIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_globalipv4)
+- [k\_ESteamNetworkingFakeIPType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_invalid)
+- [k\_ESteamNetworkingFakeIPType\_LocalIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_localipv4)
+- [k\_ESteamNetworkingFakeIPType\_NotFake](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype_notfake)
+- [k\_ESteamNetworkingFakeIPType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingFakeIPType#k_esteamnetworkingfakeiptype__force32bit)
 
 ## Enumeration members
 

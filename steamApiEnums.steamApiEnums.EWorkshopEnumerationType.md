@@ -6,13 +6,13 @@
 
 ### Enumeration members
 
-- [k\_EWorkshopEnumerationTypeContentByFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypecontentbyfriends-1)
-- [k\_EWorkshopEnumerationTypeFavoritesOfFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypefavoritesoffriends-1)
-- [k\_EWorkshopEnumerationTypeRankedByVote](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperankedbyvote-1)
-- [k\_EWorkshopEnumerationTypeRecent](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperecent-1)
-- [k\_EWorkshopEnumerationTypeRecentFromFollowedUsers](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperecentfromfollowedusers-1)
-- [k\_EWorkshopEnumerationTypeTrending](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypetrending-1)
-- [k\_EWorkshopEnumerationTypeVotedByFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypevotedbyfriends-1)
+- [k\_EWorkshopEnumerationTypeContentByFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypecontentbyfriends)
+- [k\_EWorkshopEnumerationTypeFavoritesOfFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypefavoritesoffriends)
+- [k\_EWorkshopEnumerationTypeRankedByVote](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperankedbyvote)
+- [k\_EWorkshopEnumerationTypeRecent](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperecent)
+- [k\_EWorkshopEnumerationTypeRecentFromFollowedUsers](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtyperecentfromfollowedusers)
+- [k\_EWorkshopEnumerationTypeTrending](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypetrending)
+- [k\_EWorkshopEnumerationTypeVotedByFriends](../wiki/steamApiEnums.steamApiEnums.EWorkshopEnumerationType#k_eworkshopenumerationtypevotedbyfriends)
 
 ## Enumeration members
 

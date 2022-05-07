@@ -6,21 +6,21 @@
 
 ### Enumeration members
 
-- [k\_EFeatureBrowser](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturebrowser-1)
-- [k\_EFeatureCommunity](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturecommunity-1)
-- [k\_EFeatureConsole](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureconsole-1)
-- [k\_EFeatureFriends](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturefriends-1)
-- [k\_EFeatureInvalid](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureinvalid-1)
-- [k\_EFeatureLibrary](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturelibrary-1)
-- [k\_EFeatureMax](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturemax-1)
-- [k\_EFeatureNews](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturenews-1)
-- [k\_EFeatureParentalSetup](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureparentalsetup-1)
-- [k\_EFeatureProfile](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureprofile-1)
-- [k\_EFeatureSettings](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturesettings-1)
-- [k\_EFeatureSiteLicense](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturesitelicense-1)
-- [k\_EFeatureStore](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturestore-1)
-- [k\_EFeatureTest](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturetest-1)
-- [k\_EFeatureTrading](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturetrading-1)
+- [k\_EFeatureBrowser](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturebrowser)
+- [k\_EFeatureCommunity](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturecommunity)
+- [k\_EFeatureConsole](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureconsole)
+- [k\_EFeatureFriends](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturefriends)
+- [k\_EFeatureInvalid](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureinvalid)
+- [k\_EFeatureLibrary](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturelibrary)
+- [k\_EFeatureMax](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturemax)
+- [k\_EFeatureNews](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturenews)
+- [k\_EFeatureParentalSetup](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureparentalsetup)
+- [k\_EFeatureProfile](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeatureprofile)
+- [k\_EFeatureSettings](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturesettings)
+- [k\_EFeatureSiteLicense](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturesitelicense)
+- [k\_EFeatureStore](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturestore)
+- [k\_EFeatureTest](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturetest)
+- [k\_EFeatureTrading](../wiki/steamApiEnums.steamApiEnums.EParentalFeature#k_efeaturetrading)
 
 ## Enumeration members
 

@@ -6,14 +6,14 @@
 
 ### Properties
 
-- [SetFloat](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setfloat-1)
-- [SetInt32](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setint32-1)
-- [SetInt64](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setint64-1)
-- [SetPtr](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setptr-1)
-- [SetString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setstring-1)
-- [m\_eDataType](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_edatatype-1)
-- [m\_eValue](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_evalue-1)
-- [m\_int64](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_int64-1)
+- [SetFloat](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setfloat)
+- [SetInt32](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setint32)
+- [SetInt64](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setint64)
+- [SetPtr](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setptr)
+- [SetString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#setstring)
+- [m\_eDataType](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_edatatype)
+- [m\_eValue](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_evalue)
+- [m\_int64](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingConfigValue_t#m_int64)
 
 ## Properties
 

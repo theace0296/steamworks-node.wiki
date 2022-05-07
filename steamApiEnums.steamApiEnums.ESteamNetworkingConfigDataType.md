@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingConfigDataType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfigdatatype__force32bit-1)
-- [k\_ESteamNetworkingConfig\_Float](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_float-1)
-- [k\_ESteamNetworkingConfig\_Int32](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_int32-1)
-- [k\_ESteamNetworkingConfig\_Int64](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_int64-1)
-- [k\_ESteamNetworkingConfig\_Ptr](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_ptr-1)
-- [k\_ESteamNetworkingConfig\_String](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_string-1)
+- [k\_ESteamNetworkingConfigDataType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfigdatatype__force32bit)
+- [k\_ESteamNetworkingConfig\_Float](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_float)
+- [k\_ESteamNetworkingConfig\_Int32](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_int32)
+- [k\_ESteamNetworkingConfig\_Int64](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_int64)
+- [k\_ESteamNetworkingConfig\_Ptr](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_ptr)
+- [k\_ESteamNetworkingConfig\_String](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigDataType#k_esteamnetworkingconfig_string)
 
 ## Enumeration members
 

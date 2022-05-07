@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ESteamIPv6ConnectivityProtocol\_HTTP](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_http-1)
-- [k\_ESteamIPv6ConnectivityProtocol\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_invalid-1)
-- [k\_ESteamIPv6ConnectivityProtocol\_UDP](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_udp-1)
+- [k\_ESteamIPv6ConnectivityProtocol\_HTTP](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_http)
+- [k\_ESteamIPv6ConnectivityProtocol\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_invalid)
+- [k\_ESteamIPv6ConnectivityProtocol\_UDP](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityProtocol#k_esteamipv6connectivityprotocol_udp)
 
 ## Enumeration members
 

@@ -1,25 +1,25 @@
 # Interface: SteamGameSearch
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamGameSearch
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamGameSearch
 
 ## Table of contents
 
 ### Properties
 
-- [AcceptGame](../wiki/index.SteamWorks.SteamGameSearch#acceptgame-1)
-- [AddGameSearchParams](../wiki/index.SteamWorks.SteamGameSearch#addgamesearchparams-1)
-- [CancelRequestPlayersForGame](../wiki/index.SteamWorks.SteamGameSearch#cancelrequestplayersforgame-1)
-- [DeclineGame](../wiki/index.SteamWorks.SteamGameSearch#declinegame-1)
-- [EndGame](../wiki/index.SteamWorks.SteamGameSearch#endgame-1)
-- [EndGameSearch](../wiki/index.SteamWorks.SteamGameSearch#endgamesearch-1)
-- [HostConfirmGameStart](../wiki/index.SteamWorks.SteamGameSearch#hostconfirmgamestart-1)
-- [RequestPlayersForGame](../wiki/index.SteamWorks.SteamGameSearch#requestplayersforgame-1)
-- [RetrieveConnectionDetails](../wiki/index.SteamWorks.SteamGameSearch#retrieveconnectiondetails-1)
-- [SearchForGameSolo](../wiki/index.SteamWorks.SteamGameSearch#searchforgamesolo-1)
-- [SearchForGameWithLobby](../wiki/index.SteamWorks.SteamGameSearch#searchforgamewithlobby-1)
-- [SetConnectionDetails](../wiki/index.SteamWorks.SteamGameSearch#setconnectiondetails-1)
-- [SetGameHostParams](../wiki/index.SteamWorks.SteamGameSearch#setgamehostparams-1)
-- [SubmitPlayerResult](../wiki/index.SteamWorks.SteamGameSearch#submitplayerresult-1)
+- [AcceptGame](../wiki/index.SteamWorks.SteamGameSearch#acceptgame)
+- [AddGameSearchParams](../wiki/index.SteamWorks.SteamGameSearch#addgamesearchparams)
+- [CancelRequestPlayersForGame](../wiki/index.SteamWorks.SteamGameSearch#cancelrequestplayersforgame)
+- [DeclineGame](../wiki/index.SteamWorks.SteamGameSearch#declinegame)
+- [EndGame](../wiki/index.SteamWorks.SteamGameSearch#endgame)
+- [EndGameSearch](../wiki/index.SteamWorks.SteamGameSearch#endgamesearch)
+- [HostConfirmGameStart](../wiki/index.SteamWorks.SteamGameSearch#hostconfirmgamestart)
+- [RequestPlayersForGame](../wiki/index.SteamWorks.SteamGameSearch#requestplayersforgame)
+- [RetrieveConnectionDetails](../wiki/index.SteamWorks.SteamGameSearch#retrieveconnectiondetails)
+- [SearchForGameSolo](../wiki/index.SteamWorks.SteamGameSearch#searchforgamesolo)
+- [SearchForGameWithLobby](../wiki/index.SteamWorks.SteamGameSearch#searchforgamewithlobby)
+- [SetConnectionDetails](../wiki/index.SteamWorks.SteamGameSearch#setconnectiondetails)
+- [SetGameHostParams](../wiki/index.SteamWorks.SteamGameSearch#setgamehostparams)
+- [SubmitPlayerResult](../wiki/index.SteamWorks.SteamGameSearch#submitplayerresult)
 
 ## Properties
 

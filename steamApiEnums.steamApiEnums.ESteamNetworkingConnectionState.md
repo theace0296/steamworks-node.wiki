@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingConnectionState\_ClosedByPeer](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_closedbypeer-1)
-- [k\_ESteamNetworkingConnectionState\_Connected](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_connected-1)
-- [k\_ESteamNetworkingConnectionState\_Connecting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_connecting-1)
-- [k\_ESteamNetworkingConnectionState\_Dead](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_dead-1)
-- [k\_ESteamNetworkingConnectionState\_FinWait](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_finwait-1)
-- [k\_ESteamNetworkingConnectionState\_FindingRoute](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_findingroute-1)
-- [k\_ESteamNetworkingConnectionState\_Linger](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_linger-1)
-- [k\_ESteamNetworkingConnectionState\_None](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_none-1)
-- [k\_ESteamNetworkingConnectionState\_ProblemDetectedLocally](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_problemdetectedlocally-1)
-- [k\_ESteamNetworkingConnectionState\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate__force32bit-1)
+- [k\_ESteamNetworkingConnectionState\_ClosedByPeer](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_closedbypeer)
+- [k\_ESteamNetworkingConnectionState\_Connected](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_connected)
+- [k\_ESteamNetworkingConnectionState\_Connecting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_connecting)
+- [k\_ESteamNetworkingConnectionState\_Dead](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_dead)
+- [k\_ESteamNetworkingConnectionState\_FinWait](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_finwait)
+- [k\_ESteamNetworkingConnectionState\_FindingRoute](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_findingroute)
+- [k\_ESteamNetworkingConnectionState\_Linger](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_linger)
+- [k\_ESteamNetworkingConnectionState\_None](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_none)
+- [k\_ESteamNetworkingConnectionState\_ProblemDetectedLocally](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate_problemdetectedlocally)
+- [k\_ESteamNetworkingConnectionState\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConnectionState#k_esteamnetworkingconnectionstate__force32bit)
 
 ## Enumeration members
 

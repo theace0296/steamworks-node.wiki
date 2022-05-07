@@ -1,28 +1,28 @@
 # Interface: SteamMatchmakingServers
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamMatchmakingServers
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamMatchmakingServers
 
 ## Table of contents
 
 ### Properties
 
-- [CancelQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#cancelquery-1)
-- [CancelServerQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#cancelserverquery-1)
-- [GetServerCount](../wiki/index.SteamWorks.SteamMatchmakingServers#getservercount-1)
-- [GetServerDetails](../wiki/index.SteamWorks.SteamMatchmakingServers#getserverdetails-1)
-- [IsRefreshing](../wiki/index.SteamWorks.SteamMatchmakingServers#isrefreshing-1)
-- [PingServer](../wiki/index.SteamWorks.SteamMatchmakingServers#pingserver-1)
-- [PlayerDetails](../wiki/index.SteamWorks.SteamMatchmakingServers#playerdetails-1)
-- [RefreshQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#refreshquery-1)
-- [RefreshServer](../wiki/index.SteamWorks.SteamMatchmakingServers#refreshserver-1)
-- [ReleaseRequest](../wiki/index.SteamWorks.SteamMatchmakingServers#releaserequest-1)
-- [RequestFavoritesServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestfavoritesserverlist-1)
-- [RequestFriendsServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestfriendsserverlist-1)
-- [RequestHistoryServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requesthistoryserverlist-1)
-- [RequestInternetServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestinternetserverlist-1)
-- [RequestLANServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestlanserverlist-1)
-- [RequestSpectatorServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestspectatorserverlist-1)
-- [ServerRules](../wiki/index.SteamWorks.SteamMatchmakingServers#serverrules-1)
+- [CancelQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#cancelquery)
+- [CancelServerQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#cancelserverquery)
+- [GetServerCount](../wiki/index.SteamWorks.SteamMatchmakingServers#getservercount)
+- [GetServerDetails](../wiki/index.SteamWorks.SteamMatchmakingServers#getserverdetails)
+- [IsRefreshing](../wiki/index.SteamWorks.SteamMatchmakingServers#isrefreshing)
+- [PingServer](../wiki/index.SteamWorks.SteamMatchmakingServers#pingserver)
+- [PlayerDetails](../wiki/index.SteamWorks.SteamMatchmakingServers#playerdetails)
+- [RefreshQuery](../wiki/index.SteamWorks.SteamMatchmakingServers#refreshquery)
+- [RefreshServer](../wiki/index.SteamWorks.SteamMatchmakingServers#refreshserver)
+- [ReleaseRequest](../wiki/index.SteamWorks.SteamMatchmakingServers#releaserequest)
+- [RequestFavoritesServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestfavoritesserverlist)
+- [RequestFriendsServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestfriendsserverlist)
+- [RequestHistoryServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requesthistoryserverlist)
+- [RequestInternetServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestinternetserverlist)
+- [RequestLANServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestlanserverlist)
+- [RequestSpectatorServerList](../wiki/index.SteamWorks.SteamMatchmakingServers#requestspectatorserverlist)
+- [ServerRules](../wiki/index.SteamWorks.SteamMatchmakingServers#serverrules)
 
 ## Properties
 

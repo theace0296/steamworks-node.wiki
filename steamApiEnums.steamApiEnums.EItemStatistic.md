@@ -6,19 +6,19 @@
 
 ### Enumeration members
 
-- [k\_EItemStatistic\_NumComments](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numcomments-1)
-- [k\_EItemStatistic\_NumFavorites](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numfavorites-1)
-- [k\_EItemStatistic\_NumFollowers](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numfollowers-1)
-- [k\_EItemStatistic\_NumPlaytimeSessions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numplaytimesessions-1)
-- [k\_EItemStatistic\_NumPlaytimeSessionsDuringTimePeriod](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numplaytimesessionsduringtimeperiod-1)
-- [k\_EItemStatistic\_NumSecondsPlayed](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsecondsplayed-1)
-- [k\_EItemStatistic\_NumSecondsPlayedDuringTimePeriod](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsecondsplayedduringtimeperiod-1)
-- [k\_EItemStatistic\_NumSubscriptions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsubscriptions-1)
-- [k\_EItemStatistic\_NumUniqueFavorites](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquefavorites-1)
-- [k\_EItemStatistic\_NumUniqueFollowers](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquefollowers-1)
-- [k\_EItemStatistic\_NumUniqueSubscriptions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquesubscriptions-1)
-- [k\_EItemStatistic\_NumUniqueWebsiteViews](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquewebsiteviews-1)
-- [k\_EItemStatistic\_ReportScore](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_reportscore-1)
+- [k\_EItemStatistic\_NumComments](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numcomments)
+- [k\_EItemStatistic\_NumFavorites](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numfavorites)
+- [k\_EItemStatistic\_NumFollowers](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numfollowers)
+- [k\_EItemStatistic\_NumPlaytimeSessions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numplaytimesessions)
+- [k\_EItemStatistic\_NumPlaytimeSessionsDuringTimePeriod](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numplaytimesessionsduringtimeperiod)
+- [k\_EItemStatistic\_NumSecondsPlayed](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsecondsplayed)
+- [k\_EItemStatistic\_NumSecondsPlayedDuringTimePeriod](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsecondsplayedduringtimeperiod)
+- [k\_EItemStatistic\_NumSubscriptions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numsubscriptions)
+- [k\_EItemStatistic\_NumUniqueFavorites](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquefavorites)
+- [k\_EItemStatistic\_NumUniqueFollowers](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquefollowers)
+- [k\_EItemStatistic\_NumUniqueSubscriptions](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquesubscriptions)
+- [k\_EItemStatistic\_NumUniqueWebsiteViews](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_numuniquewebsiteviews)
+- [k\_EItemStatistic\_ReportScore](../wiki/steamApiEnums.steamApiEnums.EItemStatistic#k_eitemstatistic_reportscore)
 
 ## Enumeration members
 

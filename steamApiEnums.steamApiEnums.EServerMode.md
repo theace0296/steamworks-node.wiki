@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [eServerModeAuthentication](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeauthentication-1)
-- [eServerModeAuthenticationAndSecure](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeauthenticationandsecure-1)
-- [eServerModeInvalid](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeinvalid-1)
-- [eServerModeNoAuthentication](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodenoauthentication-1)
+- [eServerModeAuthentication](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeauthentication)
+- [eServerModeAuthenticationAndSecure](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeauthenticationandsecure)
+- [eServerModeInvalid](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodeinvalid)
+- [eServerModeNoAuthentication](../wiki/steamApiEnums.steamApiEnums.EServerMode#eservermodenoauthentication)
 
 ## Enumeration members
 

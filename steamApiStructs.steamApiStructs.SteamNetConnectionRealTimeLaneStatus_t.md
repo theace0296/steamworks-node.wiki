@@ -6,12 +6,12 @@
 
 ### Properties
 
-- [\_reservePad1](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#_reservepad1-1)
-- [m\_cbPendingReliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbpendingreliable-1)
-- [m\_cbPendingUnreliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbpendingunreliable-1)
-- [m\_cbSentUnackedReliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbsentunackedreliable-1)
-- [m\_usecQueueTime](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_usecqueuetime-1)
-- [reserved](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#reserved-1)
+- [\_reservePad1](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#_reservepad1)
+- [m\_cbPendingReliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbpendingreliable)
+- [m\_cbPendingUnreliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbpendingunreliable)
+- [m\_cbSentUnackedReliable](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_cbsentunackedreliable)
+- [m\_usecQueueTime](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#m_usecqueuetime)
+- [reserved](../wiki/steamApiStructs.steamApiStructs.SteamNetConnectionRealTimeLaneStatus_t#reserved)
 
 ## Properties
 

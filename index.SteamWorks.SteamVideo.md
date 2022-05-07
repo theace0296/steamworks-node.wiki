@@ -1,15 +1,15 @@
 # Interface: SteamVideo
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamVideo
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamVideo
 
 ## Table of contents
 
 ### Properties
 
-- [GetOPFSettings](../wiki/index.SteamWorks.SteamVideo#getopfsettings-1)
-- [GetOPFStringForApp](../wiki/index.SteamWorks.SteamVideo#getopfstringforapp-1)
-- [GetVideoURL](../wiki/index.SteamWorks.SteamVideo#getvideourl-1)
-- [IsBroadcasting](../wiki/index.SteamWorks.SteamVideo#isbroadcasting-1)
+- [GetOPFSettings](../wiki/index.SteamWorks.SteamVideo#getopfsettings)
+- [GetOPFStringForApp](../wiki/index.SteamWorks.SteamVideo#getopfstringforapp)
+- [GetVideoURL](../wiki/index.SteamWorks.SteamVideo#getvideourl)
+- [IsBroadcasting](../wiki/index.SteamWorks.SteamVideo#isbroadcasting)
 
 ## Properties
 

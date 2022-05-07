@@ -6,30 +6,30 @@
 
 ### Constructors
 
-- [constructor](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#constructor-1)
+- [constructor](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#constructor)
 
 ### Properties
 
-- [GetName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#getname-1)
-- [SetName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#setname-1)
-- [m\_NetAdr](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_netadr-1)
-- [m\_bDoNotRefresh](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bdonotrefresh-1)
-- [m\_bHadSuccessfulResponse](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bhadsuccessfulresponse-1)
-- [m\_bPassword](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bpassword-1)
-- [m\_bSecure](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bsecure-1)
-- [m\_nAppID](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nappid-1)
-- [m\_nBotPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nbotplayers-1)
-- [m\_nMaxPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nmaxplayers-1)
-- [m\_nPing](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nping-1)
-- [m\_nPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nplayers-1)
-- [m\_nServerVersion](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nserverversion-1)
-- [m\_steamID](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_steamid-1)
-- [m\_szGameDescription](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgamedescription-1)
-- [m\_szGameDir](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgamedir-1)
-- [m\_szGameTags](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgametags-1)
-- [m\_szMap](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szmap-1)
-- [m\_szServerName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szservername-1)
-- [m\_ulTimeLastPlayed](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_ultimelastplayed-1)
+- [GetName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#getname)
+- [SetName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#setname)
+- [m\_NetAdr](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_netadr)
+- [m\_bDoNotRefresh](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bdonotrefresh)
+- [m\_bHadSuccessfulResponse](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bhadsuccessfulresponse)
+- [m\_bPassword](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bpassword)
+- [m\_bSecure](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_bsecure)
+- [m\_nAppID](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nappid)
+- [m\_nBotPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nbotplayers)
+- [m\_nMaxPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nmaxplayers)
+- [m\_nPing](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nping)
+- [m\_nPlayers](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nplayers)
+- [m\_nServerVersion](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_nserverversion)
+- [m\_steamID](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_steamid)
+- [m\_szGameDescription](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgamedescription)
+- [m\_szGameDir](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgamedir)
+- [m\_szGameTags](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szgametags)
+- [m\_szMap](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szmap)
+- [m\_szServerName](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_szservername)
+- [m\_ulTimeLastPlayed](../wiki/steamApiStructs.steamApiStructs.gameserveritem_t#m_ultimelastplayed)
 
 ## Constructors
 

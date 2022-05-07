@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ELeaderboardDisplayTypeNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypenone-1)
-- [k\_ELeaderboardDisplayTypeNumeric](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypenumeric-1)
-- [k\_ELeaderboardDisplayTypeTimeMilliSeconds](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypetimemilliseconds-1)
-- [k\_ELeaderboardDisplayTypeTimeSeconds](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypetimeseconds-1)
+- [k\_ELeaderboardDisplayTypeNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypenone)
+- [k\_ELeaderboardDisplayTypeNumeric](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypenumeric)
+- [k\_ELeaderboardDisplayTypeTimeMilliSeconds](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypetimemilliseconds)
+- [k\_ELeaderboardDisplayTypeTimeSeconds](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDisplayType#k_eleaderboarddisplaytypetimeseconds)
 
 ## Enumeration members
 

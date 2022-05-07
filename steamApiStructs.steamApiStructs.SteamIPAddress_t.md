@@ -6,9 +6,9 @@
 
 ### Properties
 
-- [IsSet](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#isset-1)
-- [m\_eType](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#m_etype-1)
-- [m\_rgubIPv6](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#m_rgubipv6-1)
+- [IsSet](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#isset)
+- [m\_eType](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#m_etype)
+- [m\_rgubIPv6](../wiki/steamApiStructs.steamApiStructs.SteamIPAddress_t#m_rgubipv6)
 
 ## Properties
 

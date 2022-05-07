@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_EActivateGameOverlayToWebPageMode\_Default](../wiki/steamApiEnums.steamApiEnums.EActivateGameOverlayToWebPageMode#k_eactivategameoverlaytowebpagemode_default-1)
-- [k\_EActivateGameOverlayToWebPageMode\_Modal](../wiki/steamApiEnums.steamApiEnums.EActivateGameOverlayToWebPageMode#k_eactivategameoverlaytowebpagemode_modal-1)
+- [k\_EActivateGameOverlayToWebPageMode\_Default](../wiki/steamApiEnums.steamApiEnums.EActivateGameOverlayToWebPageMode#k_eactivategameoverlaytowebpagemode_default)
+- [k\_EActivateGameOverlayToWebPageMode\_Modal](../wiki/steamApiEnums.steamApiEnums.EActivateGameOverlayToWebPageMode#k_eactivategameoverlaytowebpagemode_modal)
 
 ## Enumeration members
 

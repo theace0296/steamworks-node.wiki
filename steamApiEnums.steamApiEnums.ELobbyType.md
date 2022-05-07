@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ELobbyTypeFriendsOnly](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypefriendsonly-1)
-- [k\_ELobbyTypeInvisible](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeinvisible-1)
-- [k\_ELobbyTypePrivate](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeprivate-1)
-- [k\_ELobbyTypePrivateUnique](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeprivateunique-1)
-- [k\_ELobbyTypePublic](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypepublic-1)
+- [k\_ELobbyTypeFriendsOnly](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypefriendsonly)
+- [k\_ELobbyTypeInvisible](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeinvisible)
+- [k\_ELobbyTypePrivate](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeprivate)
+- [k\_ELobbyTypePrivateUnique](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypeprivateunique)
+- [k\_ELobbyTypePublic](../wiki/steamApiEnums.steamApiEnums.ELobbyType#k_elobbytypepublic)
 
 ## Enumeration members
 

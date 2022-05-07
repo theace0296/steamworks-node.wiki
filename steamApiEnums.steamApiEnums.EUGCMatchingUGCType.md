@@ -6,20 +6,20 @@
 
 ### Enumeration members
 
-- [k\_EUGCMatchingUGCType\_All](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_all-1)
-- [k\_EUGCMatchingUGCType\_AllGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_allguides-1)
-- [k\_EUGCMatchingUGCType\_Artwork](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_artwork-1)
-- [k\_EUGCMatchingUGCType\_Collections](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_collections-1)
-- [k\_EUGCMatchingUGCType\_ControllerBindings](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_controllerbindings-1)
-- [k\_EUGCMatchingUGCType\_GameManagedItems](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_gamemanageditems-1)
-- [k\_EUGCMatchingUGCType\_IntegratedGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_integratedguides-1)
-- [k\_EUGCMatchingUGCType\_Items](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items-1)
-- [k\_EUGCMatchingUGCType\_Items\_Mtx](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items_mtx-1)
-- [k\_EUGCMatchingUGCType\_Items\_ReadyToUse](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items_readytouse-1)
-- [k\_EUGCMatchingUGCType\_Screenshots](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_screenshots-1)
-- [k\_EUGCMatchingUGCType\_UsableInGame](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_usableingame-1)
-- [k\_EUGCMatchingUGCType\_Videos](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_videos-1)
-- [k\_EUGCMatchingUGCType\_WebGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_webguides-1)
+- [k\_EUGCMatchingUGCType\_All](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_all)
+- [k\_EUGCMatchingUGCType\_AllGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_allguides)
+- [k\_EUGCMatchingUGCType\_Artwork](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_artwork)
+- [k\_EUGCMatchingUGCType\_Collections](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_collections)
+- [k\_EUGCMatchingUGCType\_ControllerBindings](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_controllerbindings)
+- [k\_EUGCMatchingUGCType\_GameManagedItems](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_gamemanageditems)
+- [k\_EUGCMatchingUGCType\_IntegratedGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_integratedguides)
+- [k\_EUGCMatchingUGCType\_Items](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items)
+- [k\_EUGCMatchingUGCType\_Items\_Mtx](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items_mtx)
+- [k\_EUGCMatchingUGCType\_Items\_ReadyToUse](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_items_readytouse)
+- [k\_EUGCMatchingUGCType\_Screenshots](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_screenshots)
+- [k\_EUGCMatchingUGCType\_UsableInGame](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_usableingame)
+- [k\_EUGCMatchingUGCType\_Videos](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_videos)
+- [k\_EUGCMatchingUGCType\_WebGuides](../wiki/steamApiEnums.steamApiEnums.EUGCMatchingUGCType#k_eugcmatchingugctype_webguides)
 
 ## Enumeration members
 

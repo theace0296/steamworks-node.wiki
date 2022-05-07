@@ -6,18 +6,18 @@
 
 ### Enumeration members
 
-- [k\_EFriendFlagAll](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagall-1)
-- [k\_EFriendFlagBlocked](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagblocked-1)
-- [k\_EFriendFlagChatMember](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagchatmember-1)
-- [k\_EFriendFlagClanMember](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagclanmember-1)
-- [k\_EFriendFlagFriendshipRequested](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagfriendshiprequested-1)
-- [k\_EFriendFlagIgnored](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagignored-1)
-- [k\_EFriendFlagIgnoredFriend](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagignoredfriend-1)
-- [k\_EFriendFlagImmediate](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagimmediate-1)
-- [k\_EFriendFlagNone](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagnone-1)
-- [k\_EFriendFlagOnGameServer](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagongameserver-1)
-- [k\_EFriendFlagRequestingFriendship](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagrequestingfriendship-1)
-- [k\_EFriendFlagRequestingInfo](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagrequestinginfo-1)
+- [k\_EFriendFlagAll](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagall)
+- [k\_EFriendFlagBlocked](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagblocked)
+- [k\_EFriendFlagChatMember](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagchatmember)
+- [k\_EFriendFlagClanMember](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagclanmember)
+- [k\_EFriendFlagFriendshipRequested](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagfriendshiprequested)
+- [k\_EFriendFlagIgnored](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagignored)
+- [k\_EFriendFlagIgnoredFriend](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagignoredfriend)
+- [k\_EFriendFlagImmediate](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagimmediate)
+- [k\_EFriendFlagNone](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagnone)
+- [k\_EFriendFlagOnGameServer](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagongameserver)
+- [k\_EFriendFlagRequestingFriendship](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagrequestingfriendship)
+- [k\_EFriendFlagRequestingInfo](../wiki/steamApiEnums.steamApiEnums.EFriendFlags#k_efriendflagrequestinginfo)
 
 ## Enumeration members
 

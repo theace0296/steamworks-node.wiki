@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EPositionBottomLeft](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositionbottomleft-1)
-- [k\_EPositionBottomRight](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositionbottomright-1)
-- [k\_EPositionTopLeft](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositiontopleft-1)
-- [k\_EPositionTopRight](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositiontopright-1)
+- [k\_EPositionBottomLeft](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositionbottomleft)
+- [k\_EPositionBottomRight](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositionbottomright)
+- [k\_EPositionTopLeft](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositiontopleft)
+- [k\_EPositionTopRight](../wiki/steamApiEnums.steamApiEnums.ENotificationPosition#k_epositiontopright)
 
 ## Enumeration members
 

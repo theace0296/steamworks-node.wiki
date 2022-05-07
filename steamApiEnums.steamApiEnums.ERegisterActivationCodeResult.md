@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ERegisterActivationCodeAlreadyOwned](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcodealreadyowned-1)
-- [k\_ERegisterActivationCodeResultAlreadyRegistered](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultalreadyregistered-1)
-- [k\_ERegisterActivationCodeResultFail](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultfail-1)
-- [k\_ERegisterActivationCodeResultOK](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultok-1)
-- [k\_ERegisterActivationCodeResultTimeout](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesulttimeout-1)
+- [k\_ERegisterActivationCodeAlreadyOwned](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcodealreadyowned)
+- [k\_ERegisterActivationCodeResultAlreadyRegistered](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultalreadyregistered)
+- [k\_ERegisterActivationCodeResultFail](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultfail)
+- [k\_ERegisterActivationCodeResultOK](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesultok)
+- [k\_ERegisterActivationCodeResultTimeout](../wiki/steamApiEnums.steamApiEnums.ERegisterActivationCodeResult#k_eregisteractivationcoderesulttimeout)
 
 ## Enumeration members
 

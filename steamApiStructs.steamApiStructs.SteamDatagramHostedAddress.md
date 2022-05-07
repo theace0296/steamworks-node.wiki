@@ -6,11 +6,11 @@
 
 ### Properties
 
-- [Clear](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#clear-1)
-- [GetPopID](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#getpopid-1)
-- [SetDevAddress](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#setdevaddress-1)
-- [m\_cbSize](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#m_cbsize-1)
-- [m\_data](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#m_data-1)
+- [Clear](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#clear)
+- [GetPopID](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#getpopid)
+- [SetDevAddress](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#setdevaddress)
+- [m\_cbSize](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#m_cbsize)
+- [m\_data](../wiki/steamApiStructs.steamApiStructs.SteamDatagramHostedAddress#m_data)
 
 ## Properties
 

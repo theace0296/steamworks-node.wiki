@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_ESteamIPTypeIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamIPType#k_esteamiptypeipv4-1)
-- [k\_ESteamIPTypeIPv6](../wiki/steamApiEnums.steamApiEnums.ESteamIPType#k_esteamiptypeipv6-1)
+- [k\_ESteamIPTypeIPv4](../wiki/steamApiEnums.steamApiEnums.ESteamIPType#k_esteamiptypeipv4)
+- [k\_ESteamIPTypeIPv6](../wiki/steamApiEnums.steamApiEnums.ESteamIPType#k_esteamiptypeipv6)
 
 ## Enumeration members
 

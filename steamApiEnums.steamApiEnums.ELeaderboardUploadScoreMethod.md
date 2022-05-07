@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ELeaderboardUploadScoreMethodForceUpdate](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodforceupdate-1)
-- [k\_ELeaderboardUploadScoreMethodKeepBest](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodkeepbest-1)
-- [k\_ELeaderboardUploadScoreMethodNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodnone-1)
+- [k\_ELeaderboardUploadScoreMethodForceUpdate](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodforceupdate)
+- [k\_ELeaderboardUploadScoreMethodKeepBest](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodkeepbest)
+- [k\_ELeaderboardUploadScoreMethodNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardUploadScoreMethod#k_eleaderboarduploadscoremethodnone)
 
 ## Enumeration members
 

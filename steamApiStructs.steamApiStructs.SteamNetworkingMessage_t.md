@@ -6,21 +6,21 @@
 
 ### Properties
 
-- [Release](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#release-1)
-- [\_pad1\_\_](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#_pad1__-1)
-- [m\_cbSize](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_cbsize-1)
-- [m\_conn](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_conn-1)
-- [m\_identityPeer](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_identitypeer-1)
-- [m\_idxLane](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_idxlane-1)
-- [m\_nChannel](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nchannel-1)
-- [m\_nConnUserData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nconnuserdata-1)
-- [m\_nFlags](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nflags-1)
-- [m\_nMessageNumber](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nmessagenumber-1)
-- [m\_nUserData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nuserdata-1)
-- [m\_pData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pdata-1)
-- [m\_pfnFreeData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pfnfreedata-1)
-- [m\_pfnRelease](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pfnrelease-1)
-- [m\_usecTimeReceived](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_usectimereceived-1)
+- [Release](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#release)
+- [\_pad1\_\_](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#_pad1__)
+- [m\_cbSize](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_cbsize)
+- [m\_conn](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_conn)
+- [m\_identityPeer](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_identitypeer)
+- [m\_idxLane](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_idxlane)
+- [m\_nChannel](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nchannel)
+- [m\_nConnUserData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nconnuserdata)
+- [m\_nFlags](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nflags)
+- [m\_nMessageNumber](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nmessagenumber)
+- [m\_nUserData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_nuserdata)
+- [m\_pData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pdata)
+- [m\_pfnFreeData](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pfnfreedata)
+- [m\_pfnRelease](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_pfnrelease)
+- [m\_usecTimeReceived](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingMessage_t#m_usectimereceived)
 
 ## Properties
 

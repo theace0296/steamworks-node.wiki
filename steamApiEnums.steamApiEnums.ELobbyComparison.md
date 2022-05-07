@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_ELobbyComparisonEqual](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequal-1)
-- [k\_ELobbyComparisonEqualToOrGreaterThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequaltoorgreaterthan-1)
-- [k\_ELobbyComparisonEqualToOrLessThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequaltoorlessthan-1)
-- [k\_ELobbyComparisonGreaterThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisongreaterthan-1)
-- [k\_ELobbyComparisonLessThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonlessthan-1)
-- [k\_ELobbyComparisonNotEqual](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonnotequal-1)
+- [k\_ELobbyComparisonEqual](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequal)
+- [k\_ELobbyComparisonEqualToOrGreaterThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequaltoorgreaterthan)
+- [k\_ELobbyComparisonEqualToOrLessThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonequaltoorlessthan)
+- [k\_ELobbyComparisonGreaterThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisongreaterthan)
+- [k\_ELobbyComparisonLessThan](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonlessthan)
+- [k\_ELobbyComparisonNotEqual](../wiki/steamApiEnums.steamApiEnums.ELobbyComparison#k_elobbycomparisonnotequal)
 
 ## Enumeration members
 

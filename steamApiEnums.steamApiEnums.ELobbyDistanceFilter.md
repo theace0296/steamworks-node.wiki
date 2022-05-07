@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ELobbyDistanceFilterClose](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterclose-1)
-- [k\_ELobbyDistanceFilterDefault](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterdefault-1)
-- [k\_ELobbyDistanceFilterFar](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterfar-1)
-- [k\_ELobbyDistanceFilterWorldwide](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterworldwide-1)
+- [k\_ELobbyDistanceFilterClose](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterclose)
+- [k\_ELobbyDistanceFilterDefault](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterdefault)
+- [k\_ELobbyDistanceFilterFar](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterfar)
+- [k\_ELobbyDistanceFilterWorldwide](../wiki/steamApiEnums.steamApiEnums.ELobbyDistanceFilter#k_elobbydistancefilterworldwide)
 
 ## Enumeration members
 

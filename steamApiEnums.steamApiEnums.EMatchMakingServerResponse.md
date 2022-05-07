@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [eNoServersListedOnMasterServer](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#enoserverslistedonmasterserver-1)
-- [eServerFailedToRespond](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#eserverfailedtorespond-1)
-- [eServerResponded](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#eserverresponded-1)
+- [eNoServersListedOnMasterServer](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#enoserverslistedonmasterserver)
+- [eServerFailedToRespond](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#eserverfailedtorespond)
+- [eServerResponded](../wiki/steamApiEnums.steamApiEnums.EMatchMakingServerResponse#eserverresponded)
 
 ## Enumeration members
 

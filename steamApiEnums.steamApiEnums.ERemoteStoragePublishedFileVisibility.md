@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ERemoteStoragePublishedFileVisibilityFriendsOnly](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityfriendsonly-1)
-- [k\_ERemoteStoragePublishedFileVisibilityPrivate](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityprivate-1)
-- [k\_ERemoteStoragePublishedFileVisibilityPublic](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilitypublic-1)
-- [k\_ERemoteStoragePublishedFileVisibilityUnlisted](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityunlisted-1)
+- [k\_ERemoteStoragePublishedFileVisibilityFriendsOnly](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityfriendsonly)
+- [k\_ERemoteStoragePublishedFileVisibilityPrivate](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityprivate)
+- [k\_ERemoteStoragePublishedFileVisibilityPublic](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilitypublic)
+- [k\_ERemoteStoragePublishedFileVisibilityUnlisted](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePublishedFileVisibility#k_eremotestoragepublishedfilevisibilityunlisted)
 
 ## Enumeration members
 

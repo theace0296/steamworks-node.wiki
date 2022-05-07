@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_EWorkshopVideoProviderNone](../wiki/steamApiEnums.steamApiEnums.EWorkshopVideoProvider#k_eworkshopvideoprovidernone-1)
-- [k\_EWorkshopVideoProviderYoutube](../wiki/steamApiEnums.steamApiEnums.EWorkshopVideoProvider#k_eworkshopvideoprovideryoutube-1)
+- [k\_EWorkshopVideoProviderNone](../wiki/steamApiEnums.steamApiEnums.EWorkshopVideoProvider#k_eworkshopvideoprovidernone)
+- [k\_EWorkshopVideoProviderYoutube](../wiki/steamApiEnums.steamApiEnums.EWorkshopVideoProvider#k_eworkshopvideoprovideryoutube)
 
 ## Enumeration members
 

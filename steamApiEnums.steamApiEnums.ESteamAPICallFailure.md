@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamAPICallFailureInvalidHandle](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailureinvalidhandle-1)
-- [k\_ESteamAPICallFailureMismatchedCallback](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailuremismatchedcallback-1)
-- [k\_ESteamAPICallFailureNetworkFailure](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailurenetworkfailure-1)
-- [k\_ESteamAPICallFailureNone](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailurenone-1)
-- [k\_ESteamAPICallFailureSteamGone](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailuresteamgone-1)
+- [k\_ESteamAPICallFailureInvalidHandle](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailureinvalidhandle)
+- [k\_ESteamAPICallFailureMismatchedCallback](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailuremismatchedcallback)
+- [k\_ESteamAPICallFailureNetworkFailure](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailurenetworkfailure)
+- [k\_ESteamAPICallFailureNone](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailurenone)
+- [k\_ESteamAPICallFailureSteamGone](../wiki/steamApiEnums.steamApiEnums.ESteamAPICallFailure#k_esteamapicallfailuresteamgone)
 
 ## Enumeration members
 

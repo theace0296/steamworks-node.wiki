@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingConfigScope\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfigscope__force32bit-1)
-- [k\_ESteamNetworkingConfig\_Connection](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_connection-1)
-- [k\_ESteamNetworkingConfig\_Global](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_global-1)
-- [k\_ESteamNetworkingConfig\_ListenSocket](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_listensocket-1)
-- [k\_ESteamNetworkingConfig\_SocketsInterface](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_socketsinterface-1)
+- [k\_ESteamNetworkingConfigScope\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfigscope__force32bit)
+- [k\_ESteamNetworkingConfig\_Connection](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_connection)
+- [k\_ESteamNetworkingConfig\_Global](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_global)
+- [k\_ESteamNetworkingConfig\_ListenSocket](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_listensocket)
+- [k\_ESteamNetworkingConfig\_SocketsInterface](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingConfigScope#k_esteamnetworkingconfig_socketsinterface)
 
 ## Enumeration members
 

@@ -6,18 +6,18 @@
 
 ### Enumeration members
 
-- [k\_EChatRoomEnterResponseBanned](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsebanned-1)
-- [k\_EChatRoomEnterResponseClanDisabled](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseclandisabled-1)
-- [k\_EChatRoomEnterResponseCommunityBan](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsecommunityban-1)
-- [k\_EChatRoomEnterResponseDoesntExist](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsedoesntexist-1)
-- [k\_EChatRoomEnterResponseError](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseerror-1)
-- [k\_EChatRoomEnterResponseFull](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsefull-1)
-- [k\_EChatRoomEnterResponseLimited](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponselimited-1)
-- [k\_EChatRoomEnterResponseMemberBlockedYou](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsememberblockedyou-1)
-- [k\_EChatRoomEnterResponseNotAllowed](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsenotallowed-1)
-- [k\_EChatRoomEnterResponseRatelimitExceeded](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseratelimitexceeded-1)
-- [k\_EChatRoomEnterResponseSuccess](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsesuccess-1)
-- [k\_EChatRoomEnterResponseYouBlockedMember](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseyoublockedmember-1)
+- [k\_EChatRoomEnterResponseBanned](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsebanned)
+- [k\_EChatRoomEnterResponseClanDisabled](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseclandisabled)
+- [k\_EChatRoomEnterResponseCommunityBan](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsecommunityban)
+- [k\_EChatRoomEnterResponseDoesntExist](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsedoesntexist)
+- [k\_EChatRoomEnterResponseError](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseerror)
+- [k\_EChatRoomEnterResponseFull](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsefull)
+- [k\_EChatRoomEnterResponseLimited](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponselimited)
+- [k\_EChatRoomEnterResponseMemberBlockedYou](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsememberblockedyou)
+- [k\_EChatRoomEnterResponseNotAllowed](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsenotallowed)
+- [k\_EChatRoomEnterResponseRatelimitExceeded](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseratelimitexceeded)
+- [k\_EChatRoomEnterResponseSuccess](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponsesuccess)
+- [k\_EChatRoomEnterResponseYouBlockedMember](../wiki/steamApiEnums.steamApiEnums.EChatRoomEnterResponse#k_echatroomenterresponseyoublockedmember)
 
 ## Enumeration members
 

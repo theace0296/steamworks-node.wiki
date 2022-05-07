@@ -6,9 +6,9 @@
 
 ### Properties
 
-- [analogAction](../wiki/steamApiStructs.SteamInputActionEvent_t#analogaction-1)
-- [controllerHandle](../wiki/steamApiStructs.SteamInputActionEvent_t#controllerhandle-1)
-- [eEventType](../wiki/steamApiStructs.SteamInputActionEvent_t#eeventtype-1)
+- [analogAction](../wiki/steamApiStructs.SteamInputActionEvent_t#analogaction)
+- [controllerHandle](../wiki/steamApiStructs.SteamInputActionEvent_t#controllerhandle)
+- [eEventType](../wiki/steamApiStructs.SteamInputActionEvent_t#eeventtype)
 
 ## Properties
 

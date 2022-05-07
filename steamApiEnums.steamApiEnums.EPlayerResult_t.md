@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_EPlayerResultAbandoned](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultabandoned-1)
-- [k\_EPlayerResultCompleted](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultcompleted-1)
-- [k\_EPlayerResultFailedToConnect](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultfailedtoconnect-1)
-- [k\_EPlayerResultIncomplete](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultincomplete-1)
-- [k\_EPlayerResultKicked](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultkicked-1)
+- [k\_EPlayerResultAbandoned](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultabandoned)
+- [k\_EPlayerResultCompleted](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultcompleted)
+- [k\_EPlayerResultFailedToConnect](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultfailedtoconnect)
+- [k\_EPlayerResultIncomplete](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultincomplete)
+- [k\_EPlayerResultKicked](../wiki/steamApiEnums.steamApiEnums.EPlayerResult_t#k_eplayerresultkicked)
 
 ## Enumeration members
 

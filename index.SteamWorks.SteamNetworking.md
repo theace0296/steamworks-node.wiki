@@ -1,33 +1,33 @@
 # Interface: SteamNetworking
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamNetworking
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamNetworking
 
 ## Table of contents
 
 ### Properties
 
-- [AcceptP2PSessionWithUser](../wiki/index.SteamWorks.SteamNetworking#acceptp2psessionwithuser-1)
-- [AllowP2PPacketRelay](../wiki/index.SteamWorks.SteamNetworking#allowp2ppacketrelay-1)
-- [CloseP2PChannelWithUser](../wiki/index.SteamWorks.SteamNetworking#closep2pchannelwithuser-1)
-- [CloseP2PSessionWithUser](../wiki/index.SteamWorks.SteamNetworking#closep2psessionwithuser-1)
-- [CreateConnectionSocket](../wiki/index.SteamWorks.SteamNetworking#createconnectionsocket-1)
-- [CreateListenSocket](../wiki/index.SteamWorks.SteamNetworking#createlistensocket-1)
-- [CreateP2PConnectionSocket](../wiki/index.SteamWorks.SteamNetworking#createp2pconnectionsocket-1)
-- [DestroyListenSocket](../wiki/index.SteamWorks.SteamNetworking#destroylistensocket-1)
-- [DestroySocket](../wiki/index.SteamWorks.SteamNetworking#destroysocket-1)
-- [GetListenSocketInfo](../wiki/index.SteamWorks.SteamNetworking#getlistensocketinfo-1)
-- [GetMaxPacketSize](../wiki/index.SteamWorks.SteamNetworking#getmaxpacketsize-1)
-- [GetP2PSessionState](../wiki/index.SteamWorks.SteamNetworking#getp2psessionstate-1)
-- [GetSocketConnectionType](../wiki/index.SteamWorks.SteamNetworking#getsocketconnectiontype-1)
-- [GetSocketInfo](../wiki/index.SteamWorks.SteamNetworking#getsocketinfo-1)
-- [IsDataAvailable](../wiki/index.SteamWorks.SteamNetworking#isdataavailable-1)
-- [IsDataAvailableOnSocket](../wiki/index.SteamWorks.SteamNetworking#isdataavailableonsocket-1)
-- [IsP2PPacketAvailable](../wiki/index.SteamWorks.SteamNetworking#isp2ppacketavailable-1)
-- [ReadP2PPacket](../wiki/index.SteamWorks.SteamNetworking#readp2ppacket-1)
-- [RetrieveData](../wiki/index.SteamWorks.SteamNetworking#retrievedata-1)
-- [RetrieveDataFromSocket](../wiki/index.SteamWorks.SteamNetworking#retrievedatafromsocket-1)
-- [SendDataOnSocket](../wiki/index.SteamWorks.SteamNetworking#senddataonsocket-1)
-- [SendP2PPacket](../wiki/index.SteamWorks.SteamNetworking#sendp2ppacket-1)
+- [AcceptP2PSessionWithUser](../wiki/index.SteamWorks.SteamNetworking#acceptp2psessionwithuser)
+- [AllowP2PPacketRelay](../wiki/index.SteamWorks.SteamNetworking#allowp2ppacketrelay)
+- [CloseP2PChannelWithUser](../wiki/index.SteamWorks.SteamNetworking#closep2pchannelwithuser)
+- [CloseP2PSessionWithUser](../wiki/index.SteamWorks.SteamNetworking#closep2psessionwithuser)
+- [CreateConnectionSocket](../wiki/index.SteamWorks.SteamNetworking#createconnectionsocket)
+- [CreateListenSocket](../wiki/index.SteamWorks.SteamNetworking#createlistensocket)
+- [CreateP2PConnectionSocket](../wiki/index.SteamWorks.SteamNetworking#createp2pconnectionsocket)
+- [DestroyListenSocket](../wiki/index.SteamWorks.SteamNetworking#destroylistensocket)
+- [DestroySocket](../wiki/index.SteamWorks.SteamNetworking#destroysocket)
+- [GetListenSocketInfo](../wiki/index.SteamWorks.SteamNetworking#getlistensocketinfo)
+- [GetMaxPacketSize](../wiki/index.SteamWorks.SteamNetworking#getmaxpacketsize)
+- [GetP2PSessionState](../wiki/index.SteamWorks.SteamNetworking#getp2psessionstate)
+- [GetSocketConnectionType](../wiki/index.SteamWorks.SteamNetworking#getsocketconnectiontype)
+- [GetSocketInfo](../wiki/index.SteamWorks.SteamNetworking#getsocketinfo)
+- [IsDataAvailable](../wiki/index.SteamWorks.SteamNetworking#isdataavailable)
+- [IsDataAvailableOnSocket](../wiki/index.SteamWorks.SteamNetworking#isdataavailableonsocket)
+- [IsP2PPacketAvailable](../wiki/index.SteamWorks.SteamNetworking#isp2ppacketavailable)
+- [ReadP2PPacket](../wiki/index.SteamWorks.SteamNetworking#readp2ppacket)
+- [RetrieveData](../wiki/index.SteamWorks.SteamNetworking#retrievedata)
+- [RetrieveDataFromSocket](../wiki/index.SteamWorks.SteamNetworking#retrievedatafromsocket)
+- [SendDataOnSocket](../wiki/index.SteamWorks.SteamNetworking#senddataonsocket)
+- [SendP2PPacket](../wiki/index.SteamWorks.SteamNetworking#sendp2ppacket)
 
 ## Properties
 

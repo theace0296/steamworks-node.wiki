@@ -1,24 +1,24 @@
 # Interface: Uncategorized
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Uncategorized
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Uncategorized
 
 ## Table of contents
 
 ### Properties
 
-- [AudioPlayback\_Idle](../wiki/index.SteamWorks.Uncategorized#audioplayback_idle-1)
-- [AudioPlayback\_Paused](../wiki/index.SteamWorks.Uncategorized#audioplayback_paused-1)
-- [AudioPlayback\_Playing](../wiki/index.SteamWorks.Uncategorized#audioplayback_playing-1)
-- [AudioPlayback\_Undefined](../wiki/index.SteamWorks.Uncategorized#audioplayback_undefined-1)
-- [CCallbackBase](../wiki/index.SteamWorks.Uncategorized#ccallbackbase-1)
-- [CGameID](../wiki/index.SteamWorks.Uncategorized#cgameid-1)
-- [CSteamAPIContext](../wiki/index.SteamWorks.Uncategorized#csteamapicontext-1)
-- [CSteamID](../wiki/index.SteamWorks.Uncategorized#csteamid-1)
-- [SteamAppTicket](../wiki/index.SteamWorks.Uncategorized#steamappticket-1)
-- [SteamGameCoordinator](../wiki/index.SteamWorks.Uncategorized#steamgamecoordinator-1)
-- [SteamNetworkingConnectionSignaling](../wiki/index.SteamWorks.Uncategorized#steamnetworkingconnectionsignaling-1)
-- [SteamNetworkingFakeUDPPort](../wiki/index.SteamWorks.Uncategorized#steamnetworkingfakeudpport-1)
-- [SteamNetworkingSignalingRecvContext](../wiki/index.SteamWorks.Uncategorized#steamnetworkingsignalingrecvcontext-1)
+- [AudioPlayback\_Idle](../wiki/index.SteamWorks.Uncategorized#audioplayback_idle)
+- [AudioPlayback\_Paused](../wiki/index.SteamWorks.Uncategorized#audioplayback_paused)
+- [AudioPlayback\_Playing](../wiki/index.SteamWorks.Uncategorized#audioplayback_playing)
+- [AudioPlayback\_Undefined](../wiki/index.SteamWorks.Uncategorized#audioplayback_undefined)
+- [CCallbackBase](../wiki/index.SteamWorks.Uncategorized#ccallbackbase)
+- [CGameID](../wiki/index.SteamWorks.Uncategorized#cgameid)
+- [CSteamAPIContext](../wiki/index.SteamWorks.Uncategorized#csteamapicontext)
+- [CSteamID](../wiki/index.SteamWorks.Uncategorized#csteamid)
+- [SteamAppTicket](../wiki/index.SteamWorks.Uncategorized#steamappticket)
+- [SteamGameCoordinator](../wiki/index.SteamWorks.Uncategorized#steamgamecoordinator)
+- [SteamNetworkingConnectionSignaling](../wiki/index.SteamWorks.Uncategorized#steamnetworkingconnectionsignaling)
+- [SteamNetworkingFakeUDPPort](../wiki/index.SteamWorks.Uncategorized#steamnetworkingfakeudpport)
+- [SteamNetworkingSignalingRecvContext](../wiki/index.SteamWorks.Uncategorized#steamnetworkingsignalingrecvcontext)
 
 ## Properties
 

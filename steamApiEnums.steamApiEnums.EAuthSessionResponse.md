@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_EAuthSessionResponseAuthTicketCanceled](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketcanceled-1)
-- [k\_EAuthSessionResponseAuthTicketInvalid](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketinvalid-1)
-- [k\_EAuthSessionResponseAuthTicketInvalidAlreadyUsed](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketinvalidalreadyused-1)
-- [k\_EAuthSessionResponseLoggedInElseWhere](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseloggedinelsewhere-1)
-- [k\_EAuthSessionResponseNoLicenseOrExpired](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsenolicenseorexpired-1)
-- [k\_EAuthSessionResponseOK](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseok-1)
-- [k\_EAuthSessionResponsePublisherIssuedBan](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsepublisherissuedban-1)
-- [k\_EAuthSessionResponseUserNotConnectedToSteam](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseusernotconnectedtosteam-1)
-- [k\_EAuthSessionResponseVACBanned](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsevacbanned-1)
-- [k\_EAuthSessionResponseVACCheckTimedOut](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsevacchecktimedout-1)
+- [k\_EAuthSessionResponseAuthTicketCanceled](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketcanceled)
+- [k\_EAuthSessionResponseAuthTicketInvalid](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketinvalid)
+- [k\_EAuthSessionResponseAuthTicketInvalidAlreadyUsed](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseauthticketinvalidalreadyused)
+- [k\_EAuthSessionResponseLoggedInElseWhere](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseloggedinelsewhere)
+- [k\_EAuthSessionResponseNoLicenseOrExpired](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsenolicenseorexpired)
+- [k\_EAuthSessionResponseOK](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseok)
+- [k\_EAuthSessionResponsePublisherIssuedBan](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsepublisherissuedban)
+- [k\_EAuthSessionResponseUserNotConnectedToSteam](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponseusernotconnectedtosteam)
+- [k\_EAuthSessionResponseVACBanned](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsevacbanned)
+- [k\_EAuthSessionResponseVACCheckTimedOut](../wiki/steamApiEnums.steamApiEnums.EAuthSessionResponse#k_eauthsessionresponsevacchecktimedout)
 
 ## Enumeration members
 

@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_EUGCRead\_Close](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_close-1)
-- [k\_EUGCRead\_ContinueReading](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_continuereading-1)
-- [k\_EUGCRead\_ContinueReadingUntilFinished](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_continuereadinguntilfinished-1)
+- [k\_EUGCRead\_Close](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_close)
+- [k\_EUGCRead\_ContinueReading](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_continuereading)
+- [k\_EUGCRead\_ContinueReadingUntilFinished](../wiki/steamApiEnums.steamApiEnums.EUGCReadAction#k_eugcread_continuereadinguntilfinished)
 
 ## Enumeration members
 

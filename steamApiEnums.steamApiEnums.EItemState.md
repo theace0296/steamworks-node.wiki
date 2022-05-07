@@ -6,13 +6,13 @@
 
 ### Enumeration members
 
-- [k\_EItemStateDownloadPending](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatedownloadpending-1)
-- [k\_EItemStateDownloading](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatedownloading-1)
-- [k\_EItemStateInstalled](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstateinstalled-1)
-- [k\_EItemStateLegacyItem](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatelegacyitem-1)
-- [k\_EItemStateNeedsUpdate](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstateneedsupdate-1)
-- [k\_EItemStateNone](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatenone-1)
-- [k\_EItemStateSubscribed](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatesubscribed-1)
+- [k\_EItemStateDownloadPending](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatedownloadpending)
+- [k\_EItemStateDownloading](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatedownloading)
+- [k\_EItemStateInstalled](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstateinstalled)
+- [k\_EItemStateLegacyItem](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatelegacyitem)
+- [k\_EItemStateNeedsUpdate](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstateneedsupdate)
+- [k\_EItemStateNone](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatenone)
+- [k\_EItemStateSubscribed](../wiki/steamApiEnums.steamApiEnums.EItemState#k_eitemstatesubscribed)
 
 ## Enumeration members
 

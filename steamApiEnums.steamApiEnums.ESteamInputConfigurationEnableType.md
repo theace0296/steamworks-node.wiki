@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamInputConfigurationEnableType\_Generic](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_generic-1)
-- [k\_ESteamInputConfigurationEnableType\_None](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_none-1)
-- [k\_ESteamInputConfigurationEnableType\_Playstation](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_playstation-1)
-- [k\_ESteamInputConfigurationEnableType\_Switch](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_switch-1)
-- [k\_ESteamInputConfigurationEnableType\_Xbox](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_xbox-1)
+- [k\_ESteamInputConfigurationEnableType\_Generic](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_generic)
+- [k\_ESteamInputConfigurationEnableType\_None](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_none)
+- [k\_ESteamInputConfigurationEnableType\_Playstation](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_playstation)
+- [k\_ESteamInputConfigurationEnableType\_Switch](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_switch)
+- [k\_ESteamInputConfigurationEnableType\_Xbox](../wiki/steamApiEnums.steamApiEnums.ESteamInputConfigurationEnableType#k_esteaminputconfigurationenabletype_xbox)
 
 ## Enumeration members
 

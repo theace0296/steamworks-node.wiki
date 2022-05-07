@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ERemoteStorageLocalFileChange\_FileDeleted](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_filedeleted-1)
-- [k\_ERemoteStorageLocalFileChange\_FileUpdated](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_fileupdated-1)
-- [k\_ERemoteStorageLocalFileChange\_Invalid](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_invalid-1)
+- [k\_ERemoteStorageLocalFileChange\_FileDeleted](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_filedeleted)
+- [k\_ERemoteStorageLocalFileChange\_FileUpdated](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_fileupdated)
+- [k\_ERemoteStorageLocalFileChange\_Invalid](../wiki/steamApiEnums.steamApiEnums.ERemoteStorageLocalFileChange#k_eremotestoragelocalfilechange_invalid)
 
 ## Enumeration members
 

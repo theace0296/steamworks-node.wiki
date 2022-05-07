@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamPartyBeaconLocationDataIconURLLarge](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurllarge-1)
-- [k\_ESteamPartyBeaconLocationDataIconURLMedium](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurlmedium-1)
-- [k\_ESteamPartyBeaconLocationDataIconURLSmall](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurlsmall-1)
-- [k\_ESteamPartyBeaconLocationDataInvalid](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdatainvalid-1)
-- [k\_ESteamPartyBeaconLocationDataName](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataname-1)
+- [k\_ESteamPartyBeaconLocationDataIconURLLarge](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurllarge)
+- [k\_ESteamPartyBeaconLocationDataIconURLMedium](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurlmedium)
+- [k\_ESteamPartyBeaconLocationDataIconURLSmall](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataiconurlsmall)
+- [k\_ESteamPartyBeaconLocationDataInvalid](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdatainvalid)
+- [k\_ESteamPartyBeaconLocationDataName](../wiki/steamApiEnums.steamApiEnums.ESteamPartyBeaconLocationData#k_esteampartybeaconlocationdataname)
 
 ## Enumeration members
 

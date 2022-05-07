@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ESteamItemConsumed](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemconsumed-1)
-- [k\_ESteamItemNoTrade](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemnotrade-1)
-- [k\_ESteamItemRemoved](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemremoved-1)
+- [k\_ESteamItemConsumed](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemconsumed)
+- [k\_ESteamItemNoTrade](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemnotrade)
+- [k\_ESteamItemRemoved](../wiki/steamApiEnums.steamApiEnums.ESteamItemFlags#k_esteamitemremoved)
 
 ## Enumeration members
 

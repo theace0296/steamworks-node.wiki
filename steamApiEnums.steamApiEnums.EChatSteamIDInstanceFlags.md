@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EChatAccountInstanceMask](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echataccountinstancemask-1)
-- [k\_EChatInstanceFlagClan](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflagclan-1)
-- [k\_EChatInstanceFlagLobby](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflaglobby-1)
-- [k\_EChatInstanceFlagMMSLobby](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflagmmslobby-1)
+- [k\_EChatAccountInstanceMask](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echataccountinstancemask)
+- [k\_EChatInstanceFlagClan](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflagclan)
+- [k\_EChatInstanceFlagLobby](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflaglobby)
+- [k\_EChatInstanceFlagMMSLobby](../wiki/steamApiEnums.steamApiEnums.EChatSteamIDInstanceFlags#k_echatinstanceflagmmslobby)
 
 ## Enumeration members
 

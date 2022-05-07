@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ELeaderboardDataRequestFriends](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestfriends-1)
-- [k\_ELeaderboardDataRequestGlobal](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestglobal-1)
-- [k\_ELeaderboardDataRequestGlobalAroundUser](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestglobalarounduser-1)
-- [k\_ELeaderboardDataRequestUsers](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestusers-1)
+- [k\_ELeaderboardDataRequestFriends](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestfriends)
+- [k\_ELeaderboardDataRequestGlobal](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestglobal)
+- [k\_ELeaderboardDataRequestGlobalAroundUser](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestglobalarounduser)
+- [k\_ELeaderboardDataRequestUsers](../wiki/steamApiEnums.steamApiEnums.ELeaderboardDataRequest#k_eleaderboarddatarequestusers)
 
 ## Enumeration members
 

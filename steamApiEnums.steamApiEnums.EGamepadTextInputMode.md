@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_EGamepadTextInputModeNormal](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputMode#k_egamepadtextinputmodenormal-1)
-- [k\_EGamepadTextInputModePassword](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputMode#k_egamepadtextinputmodepassword-1)
+- [k\_EGamepadTextInputModeNormal](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputMode#k_egamepadtextinputmodenormal)
+- [k\_EGamepadTextInputModePassword](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputMode#k_egamepadtextinputmodepassword)
 
 ## Enumeration members
 

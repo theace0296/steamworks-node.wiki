@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_EWorkshopFileActionCompleted](../wiki/steamApiEnums.steamApiEnums.EWorkshopFileAction#k_eworkshopfileactioncompleted-1)
-- [k\_EWorkshopFileActionPlayed](../wiki/steamApiEnums.steamApiEnums.EWorkshopFileAction#k_eworkshopfileactionplayed-1)
+- [k\_EWorkshopFileActionCompleted](../wiki/steamApiEnums.steamApiEnums.EWorkshopFileAction#k_eworkshopfileactioncompleted)
+- [k\_EWorkshopFileActionPlayed](../wiki/steamApiEnums.steamApiEnums.EWorkshopFileAction#k_eworkshopfileactionplayed)
 
 ## Enumeration members
 

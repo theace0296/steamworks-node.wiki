@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [AudioPlayback\_Idle](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_idle-1)
-- [AudioPlayback\_Paused](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_paused-1)
-- [AudioPlayback\_Playing](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_playing-1)
-- [AudioPlayback\_Undefined](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_undefined-1)
+- [AudioPlayback\_Idle](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_idle)
+- [AudioPlayback\_Paused](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_paused)
+- [AudioPlayback\_Playing](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_playing)
+- [AudioPlayback\_Undefined](../wiki/steamApiEnums.steamApiEnums.AudioPlayback_Status#audioplayback_undefined)
 
 ## Enumeration members
 

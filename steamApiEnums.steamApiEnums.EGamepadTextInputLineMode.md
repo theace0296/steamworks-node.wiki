@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_EGamepadTextInputLineModeMultipleLines](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputLineMode#k_egamepadtextinputlinemodemultiplelines-1)
-- [k\_EGamepadTextInputLineModeSingleLine](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputLineMode#k_egamepadtextinputlinemodesingleline-1)
+- [k\_EGamepadTextInputLineModeMultipleLines](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputLineMode#k_egamepadtextinputlinemodemultiplelines)
+- [k\_EGamepadTextInputLineModeSingleLine](../wiki/steamApiEnums.steamApiEnums.EGamepadTextInputLineMode#k_egamepadtextinputlinemodesingleline)
 
 ## Enumeration members
 

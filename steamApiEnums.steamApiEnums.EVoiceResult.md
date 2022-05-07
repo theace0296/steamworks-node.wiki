@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_EVoiceResultBufferTooSmall](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultbuffertoosmall-1)
-- [k\_EVoiceResultDataCorrupted](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultdatacorrupted-1)
-- [k\_EVoiceResultNoData](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnodata-1)
-- [k\_EVoiceResultNotInitialized](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnotinitialized-1)
-- [k\_EVoiceResultNotRecording](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnotrecording-1)
-- [k\_EVoiceResultOK](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultok-1)
-- [k\_EVoiceResultReceiverDidNotAnswer](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultreceiverdidnotanswer-1)
-- [k\_EVoiceResultReceiverOutOfDate](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultreceiveroutofdate-1)
-- [k\_EVoiceResultRestricted](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultrestricted-1)
-- [k\_EVoiceResultUnsupportedCodec](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultunsupportedcodec-1)
+- [k\_EVoiceResultBufferTooSmall](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultbuffertoosmall)
+- [k\_EVoiceResultDataCorrupted](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultdatacorrupted)
+- [k\_EVoiceResultNoData](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnodata)
+- [k\_EVoiceResultNotInitialized](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnotinitialized)
+- [k\_EVoiceResultNotRecording](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultnotrecording)
+- [k\_EVoiceResultOK](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultok)
+- [k\_EVoiceResultReceiverDidNotAnswer](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultreceiverdidnotanswer)
+- [k\_EVoiceResultReceiverOutOfDate](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultreceiveroutofdate)
+- [k\_EVoiceResultRestricted](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultrestricted)
+- [k\_EVoiceResultUnsupportedCodec](../wiki/steamApiEnums.steamApiEnums.EVoiceResult#k_evoiceresultunsupportedcodec)
 
 ## Enumeration members
 

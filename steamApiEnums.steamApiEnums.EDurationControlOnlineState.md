@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EDurationControlOnlineState\_Invalid](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_invalid-1)
-- [k\_EDurationControlOnlineState\_Offline](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_offline-1)
-- [k\_EDurationControlOnlineState\_Online](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_online-1)
-- [k\_EDurationControlOnlineState\_OnlineHighPri](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_onlinehighpri-1)
+- [k\_EDurationControlOnlineState\_Invalid](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_invalid)
+- [k\_EDurationControlOnlineState\_Offline](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_offline)
+- [k\_EDurationControlOnlineState\_Online](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_online)
+- [k\_EDurationControlOnlineState\_OnlineHighPri](../wiki/steamApiEnums.steamApiEnums.EDurationControlOnlineState#k_edurationcontrolonlinestate_onlinehighpri)
 
 ## Enumeration members
 

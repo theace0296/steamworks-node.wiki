@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_ESteamControllerLEDFlag\_RestoreUserDefault](../wiki/steamApiEnums.steamApiEnums.ESteamControllerLEDFlag#k_esteamcontrollerledflag_restoreuserdefault-1)
-- [k\_ESteamControllerLEDFlag\_SetColor](../wiki/steamApiEnums.steamApiEnums.ESteamControllerLEDFlag#k_esteamcontrollerledflag_setcolor-1)
+- [k\_ESteamControllerLEDFlag\_RestoreUserDefault](../wiki/steamApiEnums.steamApiEnums.ESteamControllerLEDFlag#k_esteamcontrollerledflag_restoreuserdefault)
+- [k\_ESteamControllerLEDFlag\_SetColor](../wiki/steamApiEnums.steamApiEnums.ESteamControllerLEDFlag#k_esteamcontrollerledflag_setcolor)
 
 ## Enumeration members
 

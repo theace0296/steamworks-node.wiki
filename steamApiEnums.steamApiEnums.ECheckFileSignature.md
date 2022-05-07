@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ECheckFileSignatureFileNotFound](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturefilenotfound-1)
-- [k\_ECheckFileSignatureInvalidSignature](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignatureinvalidsignature-1)
-- [k\_ECheckFileSignatureNoSignaturesFoundForThisApp](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturenosignaturesfoundforthisapp-1)
-- [k\_ECheckFileSignatureNoSignaturesFoundForThisFile](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturenosignaturesfoundforthisfile-1)
-- [k\_ECheckFileSignatureValidSignature](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturevalidsignature-1)
+- [k\_ECheckFileSignatureFileNotFound](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturefilenotfound)
+- [k\_ECheckFileSignatureInvalidSignature](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignatureinvalidsignature)
+- [k\_ECheckFileSignatureNoSignaturesFoundForThisApp](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturenosignaturesfoundforthisapp)
+- [k\_ECheckFileSignatureNoSignaturesFoundForThisFile](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturenosignaturesfoundforthisfile)
+- [k\_ECheckFileSignatureValidSignature](../wiki/steamApiEnums.steamApiEnums.ECheckFileSignature#k_echeckfilesignaturevalidsignature)
 
 ## Enumeration members
 

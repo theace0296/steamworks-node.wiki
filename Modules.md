@@ -4,6 +4,6 @@
 
 ### Modules
 
-- [index](../wiki/index)
+- [Steamworks-Node](../wiki/index)
 - [steamApiEnums](../wiki/steamApiEnums)
 - [steamApiStructs](../wiki/steamApiStructs)

@@ -6,18 +6,18 @@
 
 ### Enumeration members
 
-- [k\_EChatEntryTypeChatMsg](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypechatmsg-1)
-- [k\_EChatEntryTypeDisconnected](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypedisconnected-1)
-- [k\_EChatEntryTypeEmote](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeemote-1)
-- [k\_EChatEntryTypeEntered](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeentered-1)
-- [k\_EChatEntryTypeHistoricalChat](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypehistoricalchat-1)
-- [k\_EChatEntryTypeInvalid](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeinvalid-1)
-- [k\_EChatEntryTypeInviteGame](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeinvitegame-1)
-- [k\_EChatEntryTypeLeftConversation](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeleftconversation-1)
-- [k\_EChatEntryTypeLinkBlocked](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypelinkblocked-1)
-- [k\_EChatEntryTypeTyping](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypetyping-1)
-- [k\_EChatEntryTypeWasBanned](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypewasbanned-1)
-- [k\_EChatEntryTypeWasKicked](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypewaskicked-1)
+- [k\_EChatEntryTypeChatMsg](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypechatmsg)
+- [k\_EChatEntryTypeDisconnected](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypedisconnected)
+- [k\_EChatEntryTypeEmote](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeemote)
+- [k\_EChatEntryTypeEntered](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeentered)
+- [k\_EChatEntryTypeHistoricalChat](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypehistoricalchat)
+- [k\_EChatEntryTypeInvalid](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeinvalid)
+- [k\_EChatEntryTypeInviteGame](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeinvitegame)
+- [k\_EChatEntryTypeLeftConversation](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypeleftconversation)
+- [k\_EChatEntryTypeLinkBlocked](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypelinkblocked)
+- [k\_EChatEntryTypeTyping](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypetyping)
+- [k\_EChatEntryTypeWasBanned](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypewasbanned)
+- [k\_EChatEntryTypeWasKicked](../wiki/steamApiEnums.steamApiEnums.EChatEntryType#k_echatentrytypewaskicked)
 
 ## Enumeration members
 

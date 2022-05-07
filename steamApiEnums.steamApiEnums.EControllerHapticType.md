@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_EControllerHapticType\_Click](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_click-1)
-- [k\_EControllerHapticType\_Off](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_off-1)
-- [k\_EControllerHapticType\_Tick](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_tick-1)
+- [k\_EControllerHapticType\_Click](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_click)
+- [k\_EControllerHapticType\_Off](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_off)
+- [k\_EControllerHapticType\_Tick](../wiki/steamApiEnums.steamApiEnums.EControllerHapticType#k_econtrollerhaptictype_tick)
 
 ## Enumeration members
 

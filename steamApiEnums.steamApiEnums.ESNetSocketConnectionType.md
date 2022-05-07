@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ESNetSocketConnectionTypeNotConnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypenotconnected-1)
-- [k\_ESNetSocketConnectionTypeUDP](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypeudp-1)
-- [k\_ESNetSocketConnectionTypeUDPRelay](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypeudprelay-1)
+- [k\_ESNetSocketConnectionTypeNotConnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypenotconnected)
+- [k\_ESNetSocketConnectionTypeUDP](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypeudp)
+- [k\_ESNetSocketConnectionTypeUDPRelay](../wiki/steamApiEnums.steamApiEnums.ESNetSocketConnectionType#k_esnetsocketconnectiontypeudprelay)
 
 ## Enumeration members
 

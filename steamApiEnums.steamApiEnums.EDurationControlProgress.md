@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EDurationControlProgress\_Full](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_full-1)
-- [k\_EDurationControlProgress\_Half](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_half-1)
-- [k\_EDurationControlProgress\_None](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_none-1)
-- [k\_EDurationControl\_ExitSoon\_3h](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_3h-1)
-- [k\_EDurationControl\_ExitSoon\_5h](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_5h-1)
-- [k\_EDurationControl\_ExitSoon\_Night](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_night-1)
+- [k\_EDurationControlProgress\_Full](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_full)
+- [k\_EDurationControlProgress\_Half](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_half)
+- [k\_EDurationControlProgress\_None](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrolprogress_none)
+- [k\_EDurationControl\_ExitSoon\_3h](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_3h)
+- [k\_EDurationControl\_ExitSoon\_5h](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_5h)
+- [k\_EDurationControl\_ExitSoon\_Night](../wiki/steamApiEnums.steamApiEnums.EDurationControlProgress#k_edurationcontrol_exitsoon_night)
 
 ## Enumeration members
 

@@ -6,10 +6,10 @@
 
 ### Properties
 
-- [bActive](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#bactive-1)
-- [eMode](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#emode-1)
-- [x](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#x-1)
-- [y](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#y-1)
+- [bActive](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#bactive)
+- [eMode](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#emode)
+- [x](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#x)
+- [y](../wiki/steamApiStructs.steamApiStructs.InputAnalogActionData_t#y)
 
 ## Properties
 

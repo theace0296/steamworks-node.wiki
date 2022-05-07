@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [k\_ESteamDeviceFormFactorComputer](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorcomputer-1)
-- [k\_ESteamDeviceFormFactorPhone](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorphone-1)
-- [k\_ESteamDeviceFormFactorTV](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactortv-1)
-- [k\_ESteamDeviceFormFactorTablet](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactortablet-1)
-- [k\_ESteamDeviceFormFactorUnknown](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorunknown-1)
+- [k\_ESteamDeviceFormFactorComputer](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorcomputer)
+- [k\_ESteamDeviceFormFactorPhone](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorphone)
+- [k\_ESteamDeviceFormFactorTV](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactortv)
+- [k\_ESteamDeviceFormFactorTablet](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactortablet)
+- [k\_ESteamDeviceFormFactorUnknown](../wiki/steamApiEnums.steamApiEnums.ESteamDeviceFormFactor#k_esteamdeviceformfactorunknown)
 
 ## Enumeration members
 

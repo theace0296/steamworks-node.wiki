@@ -6,22 +6,22 @@
 
 ### Enumeration members
 
-- [k\_EDenyCheater](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenycheater-1)
-- [k\_EDenyGeneric](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenygeneric-1)
-- [k\_EDenyIncompatibleAnticheat](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyincompatibleanticheat-1)
-- [k\_EDenyIncompatibleSoftware](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyincompatiblesoftware-1)
-- [k\_EDenyInvalid](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyinvalid-1)
-- [k\_EDenyInvalidVersion](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyinvalidversion-1)
-- [k\_EDenyLoggedInElseWhere](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyloggedinelsewhere-1)
-- [k\_EDenyMemoryCorruption](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenymemorycorruption-1)
-- [k\_EDenyNoLicense](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenynolicense-1)
-- [k\_EDenyNotLoggedOn](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenynotloggedon-1)
-- [k\_EDenySteamConnectionError](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamconnectionerror-1)
-- [k\_EDenySteamConnectionLost](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamconnectionlost-1)
-- [k\_EDenySteamOwnerLeftGuestUser](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamownerleftguestuser-1)
-- [k\_EDenySteamResponseTimedOut](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamresponsetimedout-1)
-- [k\_EDenySteamValidationStalled](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamvalidationstalled-1)
-- [k\_EDenyUnknownText](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyunknowntext-1)
+- [k\_EDenyCheater](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenycheater)
+- [k\_EDenyGeneric](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenygeneric)
+- [k\_EDenyIncompatibleAnticheat](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyincompatibleanticheat)
+- [k\_EDenyIncompatibleSoftware](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyincompatiblesoftware)
+- [k\_EDenyInvalid](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyinvalid)
+- [k\_EDenyInvalidVersion](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyinvalidversion)
+- [k\_EDenyLoggedInElseWhere](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyloggedinelsewhere)
+- [k\_EDenyMemoryCorruption](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenymemorycorruption)
+- [k\_EDenyNoLicense](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenynolicense)
+- [k\_EDenyNotLoggedOn](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenynotloggedon)
+- [k\_EDenySteamConnectionError](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamconnectionerror)
+- [k\_EDenySteamConnectionLost](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamconnectionlost)
+- [k\_EDenySteamOwnerLeftGuestUser](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamownerleftguestuser)
+- [k\_EDenySteamResponseTimedOut](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamresponsetimedout)
+- [k\_EDenySteamValidationStalled](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenysteamvalidationstalled)
+- [k\_EDenyUnknownText](../wiki/steamApiEnums.steamApiEnums.EDenyReason#k_edenyunknowntext)
 
 ## Enumeration members
 

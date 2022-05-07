@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_EUserHasLicenseResultDoesNotHaveLicense](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresultdoesnothavelicense-1)
-- [k\_EUserHasLicenseResultHasLicense](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresulthaslicense-1)
-- [k\_EUserHasLicenseResultNoAuth](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresultnoauth-1)
+- [k\_EUserHasLicenseResultDoesNotHaveLicense](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresultdoesnothavelicense)
+- [k\_EUserHasLicenseResultHasLicense](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresulthaslicense)
+- [k\_EUserHasLicenseResultNoAuth](../wiki/steamApiEnums.steamApiEnums.EUserHasLicenseForAppResult#k_euserhaslicenseresultnoauth)
 
 ## Enumeration members
 

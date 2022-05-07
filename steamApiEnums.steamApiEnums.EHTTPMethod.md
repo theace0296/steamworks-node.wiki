@@ -6,14 +6,14 @@
 
 ### Enumeration members
 
-- [k\_EHTTPMethodDELETE](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethoddelete-1)
-- [k\_EHTTPMethodGET](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodget-1)
-- [k\_EHTTPMethodHEAD](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodhead-1)
-- [k\_EHTTPMethodInvalid](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodinvalid-1)
-- [k\_EHTTPMethodOPTIONS](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodoptions-1)
-- [k\_EHTTPMethodPATCH](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodpatch-1)
-- [k\_EHTTPMethodPOST](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodpost-1)
-- [k\_EHTTPMethodPUT](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodput-1)
+- [k\_EHTTPMethodDELETE](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethoddelete)
+- [k\_EHTTPMethodGET](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodget)
+- [k\_EHTTPMethodHEAD](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodhead)
+- [k\_EHTTPMethodInvalid](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodinvalid)
+- [k\_EHTTPMethodOPTIONS](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodoptions)
+- [k\_EHTTPMethodPATCH](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodpatch)
+- [k\_EHTTPMethodPOST](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodpost)
+- [k\_EHTTPMethodPUT](../wiki/steamApiEnums.steamApiEnums.EHTTPMethod#k_ehttpmethodput)
 
 ## Enumeration members
 

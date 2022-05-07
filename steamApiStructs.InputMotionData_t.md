@@ -6,16 +6,16 @@
 
 ### Properties
 
-- [posAccelX](../wiki/steamApiStructs.InputMotionData_t#posaccelx-1)
-- [posAccelY](../wiki/steamApiStructs.InputMotionData_t#posaccely-1)
-- [posAccelZ](../wiki/steamApiStructs.InputMotionData_t#posaccelz-1)
-- [rotQuatW](../wiki/steamApiStructs.InputMotionData_t#rotquatw-1)
-- [rotQuatX](../wiki/steamApiStructs.InputMotionData_t#rotquatx-1)
-- [rotQuatY](../wiki/steamApiStructs.InputMotionData_t#rotquaty-1)
-- [rotQuatZ](../wiki/steamApiStructs.InputMotionData_t#rotquatz-1)
-- [rotVelX](../wiki/steamApiStructs.InputMotionData_t#rotvelx-1)
-- [rotVelY](../wiki/steamApiStructs.InputMotionData_t#rotvely-1)
-- [rotVelZ](../wiki/steamApiStructs.InputMotionData_t#rotvelz-1)
+- [posAccelX](../wiki/steamApiStructs.InputMotionData_t#posaccelx)
+- [posAccelY](../wiki/steamApiStructs.InputMotionData_t#posaccely)
+- [posAccelZ](../wiki/steamApiStructs.InputMotionData_t#posaccelz)
+- [rotQuatW](../wiki/steamApiStructs.InputMotionData_t#rotquatw)
+- [rotQuatX](../wiki/steamApiStructs.InputMotionData_t#rotquatx)
+- [rotQuatY](../wiki/steamApiStructs.InputMotionData_t#rotquaty)
+- [rotQuatZ](../wiki/steamApiStructs.InputMotionData_t#rotquatz)
+- [rotVelX](../wiki/steamApiStructs.InputMotionData_t#rotvelx)
+- [rotVelY](../wiki/steamApiStructs.InputMotionData_t#rotvely)
+- [rotVelZ](../wiki/steamApiStructs.InputMotionData_t#rotvelz)
 
 ## Properties
 

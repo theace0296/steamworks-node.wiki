@@ -6,17 +6,17 @@
 
 ### Enumeration members
 
-- [k\_ESNetSocketStateChallengeHandshake](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatechallengehandshake-1)
-- [k\_ESNetSocketStateConnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateconnected-1)
-- [k\_ESNetSocketStateConnectionBroken](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateconnectionbroken-1)
-- [k\_ESNetSocketStateDisconnecting](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatedisconnecting-1)
-- [k\_ESNetSocketStateInitiated](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateinitiated-1)
-- [k\_ESNetSocketStateInvalid](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateinvalid-1)
-- [k\_ESNetSocketStateLocalCandidatesFound](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatelocalcandidatesfound-1)
-- [k\_ESNetSocketStateLocalDisconnect](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatelocaldisconnect-1)
-- [k\_ESNetSocketStateReceivedRemoteCandidates](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatereceivedremotecandidates-1)
-- [k\_ESNetSocketStateRemoteEndDisconnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateremoteenddisconnected-1)
-- [k\_ESNetSocketStateTimeoutDuringConnect](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatetimeoutduringconnect-1)
+- [k\_ESNetSocketStateChallengeHandshake](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatechallengehandshake)
+- [k\_ESNetSocketStateConnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateconnected)
+- [k\_ESNetSocketStateConnectionBroken](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateconnectionbroken)
+- [k\_ESNetSocketStateDisconnecting](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatedisconnecting)
+- [k\_ESNetSocketStateInitiated](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateinitiated)
+- [k\_ESNetSocketStateInvalid](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateinvalid)
+- [k\_ESNetSocketStateLocalCandidatesFound](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatelocalcandidatesfound)
+- [k\_ESNetSocketStateLocalDisconnect](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatelocaldisconnect)
+- [k\_ESNetSocketStateReceivedRemoteCandidates](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatereceivedremotecandidates)
+- [k\_ESNetSocketStateRemoteEndDisconnected](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstateremoteenddisconnected)
+- [k\_ESNetSocketStateTimeoutDuringConnect](../wiki/steamApiEnums.steamApiEnums.ESNetSocketState#k_esnetsocketstatetimeoutduringconnect)
 
 ## Enumeration members
 

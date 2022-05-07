@@ -6,12 +6,12 @@
 
 ### Properties
 
-- [m\_appData](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_appdata-1)
-- [m\_cbAppData](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_cbappdata-1)
-- [m\_identity](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_identity-1)
-- [m\_nAppID](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_nappid-1)
-- [m\_routing](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_routing-1)
-- [m\_rtime](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_rtime-1)
+- [m\_appData](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_appdata)
+- [m\_cbAppData](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_cbappdata)
+- [m\_identity](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_identity)
+- [m\_nAppID](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_nappid)
+- [m\_routing](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_routing)
+- [m\_rtime](../wiki/steamApiStructs.steamApiStructs.SteamDatagramGameCoordinatorServerLogin#m_rtime)
 
 ## Properties
 

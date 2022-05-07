@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ESteamIPv6ConnectivityState\_Bad](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_bad-1)
-- [k\_ESteamIPv6ConnectivityState\_Good](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_good-1)
-- [k\_ESteamIPv6ConnectivityState\_Unknown](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_unknown-1)
+- [k\_ESteamIPv6ConnectivityState\_Bad](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_bad)
+- [k\_ESteamIPv6ConnectivityState\_Good](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_good)
+- [k\_ESteamIPv6ConnectivityState\_Unknown](../wiki/steamApiEnums.steamApiEnums.ESteamIPv6ConnectivityState#k_esteamipv6connectivitystate_unknown)
 
 ## Enumeration members
 

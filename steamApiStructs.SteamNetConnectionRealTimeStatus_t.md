@@ -6,20 +6,20 @@
 
 ### Properties
 
-- [m\_cbPendingReliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbpendingreliable-1)
-- [m\_cbPendingUnreliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbpendingunreliable-1)
-- [m\_cbSentUnackedReliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbsentunackedreliable-1)
-- [m\_eState](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_estate-1)
-- [m\_flConnectionQualityLocal](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flconnectionqualitylocal-1)
-- [m\_flConnectionQualityRemote](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flconnectionqualityremote-1)
-- [m\_flInBytesPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flinbytespersec-1)
-- [m\_flInPacketsPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flinpacketspersec-1)
-- [m\_flOutBytesPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_floutbytespersec-1)
-- [m\_flOutPacketsPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_floutpacketspersec-1)
-- [m\_nPing](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_nping-1)
-- [m\_nSendRateBytesPerSecond](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_nsendratebytespersecond-1)
-- [m\_usecQueueTime](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_usecqueuetime-1)
-- [reserved](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#reserved-1)
+- [m\_cbPendingReliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbpendingreliable)
+- [m\_cbPendingUnreliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbpendingunreliable)
+- [m\_cbSentUnackedReliable](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_cbsentunackedreliable)
+- [m\_eState](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_estate)
+- [m\_flConnectionQualityLocal](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flconnectionqualitylocal)
+- [m\_flConnectionQualityRemote](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flconnectionqualityremote)
+- [m\_flInBytesPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flinbytespersec)
+- [m\_flInPacketsPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_flinpacketspersec)
+- [m\_flOutBytesPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_floutbytespersec)
+- [m\_flOutPacketsPerSec](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_floutpacketspersec)
+- [m\_nPing](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_nping)
+- [m\_nSendRateBytesPerSecond](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_nsendratebytespersecond)
+- [m\_usecQueueTime](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#m_usecqueuetime)
+- [reserved](../wiki/steamApiStructs.SteamNetConnectionRealTimeStatus_t#reserved)
 
 ## Properties
 

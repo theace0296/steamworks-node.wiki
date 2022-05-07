@@ -6,15 +6,15 @@
 
 ### Enumeration members
 
-- [k\_EPersonaStateAway](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateaway-1)
-- [k\_EPersonaStateBusy](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatebusy-1)
-- [k\_EPersonaStateInvisible](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateinvisible-1)
-- [k\_EPersonaStateLookingToPlay](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatelookingtoplay-1)
-- [k\_EPersonaStateLookingToTrade](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatelookingtotrade-1)
-- [k\_EPersonaStateMax](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatemax-1)
-- [k\_EPersonaStateOffline](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateoffline-1)
-- [k\_EPersonaStateOnline](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateonline-1)
-- [k\_EPersonaStateSnooze](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatesnooze-1)
+- [k\_EPersonaStateAway](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateaway)
+- [k\_EPersonaStateBusy](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatebusy)
+- [k\_EPersonaStateInvisible](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateinvisible)
+- [k\_EPersonaStateLookingToPlay](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatelookingtoplay)
+- [k\_EPersonaStateLookingToTrade](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatelookingtotrade)
+- [k\_EPersonaStateMax](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatemax)
+- [k\_EPersonaStateOffline](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateoffline)
+- [k\_EPersonaStateOnline](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastateonline)
+- [k\_EPersonaStateSnooze](../wiki/steamApiEnums.steamApiEnums.EPersonaState#k_epersonastatesnooze)
 
 ## Enumeration members
 

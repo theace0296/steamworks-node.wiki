@@ -6,18 +6,18 @@
 
 ### Enumeration members
 
-- [k\_EAccountTypeAnonGameServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeanongameserver-1)
-- [k\_EAccountTypeAnonUser](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeanonuser-1)
-- [k\_EAccountTypeChat](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypechat-1)
-- [k\_EAccountTypeClan](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeclan-1)
-- [k\_EAccountTypeConsoleUser](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeconsoleuser-1)
-- [k\_EAccountTypeContentServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypecontentserver-1)
-- [k\_EAccountTypeGameServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypegameserver-1)
-- [k\_EAccountTypeIndividual](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeindividual-1)
-- [k\_EAccountTypeInvalid](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeinvalid-1)
-- [k\_EAccountTypeMax](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypemax-1)
-- [k\_EAccountTypeMultiseat](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypemultiseat-1)
-- [k\_EAccountTypePending](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypepending-1)
+- [k\_EAccountTypeAnonGameServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeanongameserver)
+- [k\_EAccountTypeAnonUser](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeanonuser)
+- [k\_EAccountTypeChat](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypechat)
+- [k\_EAccountTypeClan](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeclan)
+- [k\_EAccountTypeConsoleUser](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeconsoleuser)
+- [k\_EAccountTypeContentServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypecontentserver)
+- [k\_EAccountTypeGameServer](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypegameserver)
+- [k\_EAccountTypeIndividual](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeindividual)
+- [k\_EAccountTypeInvalid](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypeinvalid)
+- [k\_EAccountTypeMax](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypemax)
+- [k\_EAccountTypeMultiseat](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypemultiseat)
+- [k\_EAccountTypePending](../wiki/steamApiEnums.steamApiEnums.EAccountType#k_eaccounttypepending)
 
 ## Enumeration members
 

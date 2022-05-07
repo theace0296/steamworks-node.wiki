@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_ELeaderboardSortMethodAscending](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethodascending-1)
-- [k\_ELeaderboardSortMethodDescending](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethoddescending-1)
-- [k\_ELeaderboardSortMethodNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethodnone-1)
+- [k\_ELeaderboardSortMethodAscending](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethodascending)
+- [k\_ELeaderboardSortMethodDescending](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethoddescending)
+- [k\_ELeaderboardSortMethodNone](../wiki/steamApiEnums.steamApiEnums.ELeaderboardSortMethod#k_eleaderboardsortmethodnone)
 
 ## Enumeration members
 

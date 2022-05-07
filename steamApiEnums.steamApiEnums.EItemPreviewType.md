@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EItemPreviewType\_EnvironmentMap\_HorizontalCross](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_environmentmap_horizontalcross-1)
-- [k\_EItemPreviewType\_EnvironmentMap\_LatLong](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_environmentmap_latlong-1)
-- [k\_EItemPreviewType\_Image](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_image-1)
-- [k\_EItemPreviewType\_ReservedMax](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_reservedmax-1)
-- [k\_EItemPreviewType\_Sketchfab](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_sketchfab-1)
-- [k\_EItemPreviewType\_YouTubeVideo](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_youtubevideo-1)
+- [k\_EItemPreviewType\_EnvironmentMap\_HorizontalCross](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_environmentmap_horizontalcross)
+- [k\_EItemPreviewType\_EnvironmentMap\_LatLong](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_environmentmap_latlong)
+- [k\_EItemPreviewType\_Image](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_image)
+- [k\_EItemPreviewType\_ReservedMax](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_reservedmax)
+- [k\_EItemPreviewType\_Sketchfab](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_sketchfab)
+- [k\_EItemPreviewType\_YouTubeVideo](../wiki/steamApiEnums.steamApiEnums.EItemPreviewType#k_eitempreviewtype_youtubevideo)
 
 ## Enumeration members
 

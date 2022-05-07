@@ -1,17 +1,17 @@
 # Interface: SteamParentalSettings
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamParentalSettings
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamParentalSettings
 
 ## Table of contents
 
 ### Properties
 
-- [BIsAppBlocked](../wiki/index.SteamWorks.SteamParentalSettings#bisappblocked-1)
-- [BIsAppInBlockList](../wiki/index.SteamWorks.SteamParentalSettings#bisappinblocklist-1)
-- [BIsFeatureBlocked](../wiki/index.SteamWorks.SteamParentalSettings#bisfeatureblocked-1)
-- [BIsFeatureInBlockList](../wiki/index.SteamWorks.SteamParentalSettings#bisfeatureinblocklist-1)
-- [BIsParentalLockEnabled](../wiki/index.SteamWorks.SteamParentalSettings#bisparentallockenabled-1)
-- [BIsParentalLockLocked](../wiki/index.SteamWorks.SteamParentalSettings#bisparentallocklocked-1)
+- [BIsAppBlocked](../wiki/index.SteamWorks.SteamParentalSettings#bisappblocked)
+- [BIsAppInBlockList](../wiki/index.SteamWorks.SteamParentalSettings#bisappinblocklist)
+- [BIsFeatureBlocked](../wiki/index.SteamWorks.SteamParentalSettings#bisfeatureblocked)
+- [BIsFeatureInBlockList](../wiki/index.SteamWorks.SteamParentalSettings#bisfeatureinblocklist)
+- [BIsParentalLockEnabled](../wiki/index.SteamWorks.SteamParentalSettings#bisparentallockenabled)
+- [BIsParentalLockLocked](../wiki/index.SteamWorks.SteamParentalSettings#bisparentallocklocked)
 
 ## Properties
 

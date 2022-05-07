@@ -6,21 +6,21 @@
 
 ### Enumeration members
 
-- [k\_EPersonaChangeAvatar](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangeavatar-1)
-- [k\_EPersonaChangeBroadcast](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangebroadcast-1)
-- [k\_EPersonaChangeComeOnline](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangecomeonline-1)
-- [k\_EPersonaChangeGamePlayed](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegameplayed-1)
-- [k\_EPersonaChangeGameServer](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegameserver-1)
-- [k\_EPersonaChangeGoneOffline](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegoneoffline-1)
-- [k\_EPersonaChangeJoinedSource](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangejoinedsource-1)
-- [k\_EPersonaChangeLeftSource](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangeleftsource-1)
-- [k\_EPersonaChangeName](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangename-1)
-- [k\_EPersonaChangeNameFirstSet](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangenamefirstset-1)
-- [k\_EPersonaChangeNickname](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangenickname-1)
-- [k\_EPersonaChangeRelationshipChanged](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangerelationshipchanged-1)
-- [k\_EPersonaChangeRichPresence](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangerichpresence-1)
-- [k\_EPersonaChangeStatus](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangestatus-1)
-- [k\_EPersonaChangeSteamLevel](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangesteamlevel-1)
+- [k\_EPersonaChangeAvatar](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangeavatar)
+- [k\_EPersonaChangeBroadcast](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangebroadcast)
+- [k\_EPersonaChangeComeOnline](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangecomeonline)
+- [k\_EPersonaChangeGamePlayed](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegameplayed)
+- [k\_EPersonaChangeGameServer](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegameserver)
+- [k\_EPersonaChangeGoneOffline](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangegoneoffline)
+- [k\_EPersonaChangeJoinedSource](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangejoinedsource)
+- [k\_EPersonaChangeLeftSource](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangeleftsource)
+- [k\_EPersonaChangeName](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangename)
+- [k\_EPersonaChangeNameFirstSet](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangenamefirstset)
+- [k\_EPersonaChangeNickname](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangenickname)
+- [k\_EPersonaChangeRelationshipChanged](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangerelationshipchanged)
+- [k\_EPersonaChangeRichPresence](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangerichpresence)
+- [k\_EPersonaChangeStatus](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangestatus)
+- [k\_EPersonaChangeSteamLevel](../wiki/steamApiEnums.steamApiEnums.EPersonaChange#k_epersonachangesteamlevel)
 
 ## Enumeration members
 

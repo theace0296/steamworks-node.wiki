@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingAvailability\_Attempting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_attempting-1)
-- [k\_ESteamNetworkingAvailability\_CannotTry](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_cannottry-1)
-- [k\_ESteamNetworkingAvailability\_Current](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_current-1)
-- [k\_ESteamNetworkingAvailability\_Failed](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_failed-1)
-- [k\_ESteamNetworkingAvailability\_NeverTried](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_nevertried-1)
-- [k\_ESteamNetworkingAvailability\_Previously](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_previously-1)
-- [k\_ESteamNetworkingAvailability\_Retrying](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_retrying-1)
-- [k\_ESteamNetworkingAvailability\_Unknown](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_unknown-1)
-- [k\_ESteamNetworkingAvailability\_Waiting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_waiting-1)
-- [k\_ESteamNetworkingAvailability\_\_Force32bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability__force32bit-1)
+- [k\_ESteamNetworkingAvailability\_Attempting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_attempting)
+- [k\_ESteamNetworkingAvailability\_CannotTry](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_cannottry)
+- [k\_ESteamNetworkingAvailability\_Current](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_current)
+- [k\_ESteamNetworkingAvailability\_Failed](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_failed)
+- [k\_ESteamNetworkingAvailability\_NeverTried](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_nevertried)
+- [k\_ESteamNetworkingAvailability\_Previously](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_previously)
+- [k\_ESteamNetworkingAvailability\_Retrying](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_retrying)
+- [k\_ESteamNetworkingAvailability\_Unknown](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_unknown)
+- [k\_ESteamNetworkingAvailability\_Waiting](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability_waiting)
+- [k\_ESteamNetworkingAvailability\_\_Force32bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingAvailability#k_esteamnetworkingavailability__force32bit)
 
 ## Enumeration members
 

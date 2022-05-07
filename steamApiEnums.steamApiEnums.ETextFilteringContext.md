@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_ETextFilteringContextChat](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextchat-1)
-- [k\_ETextFilteringContextGameContent](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextgamecontent-1)
-- [k\_ETextFilteringContextName](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextname-1)
-- [k\_ETextFilteringContextUnknown](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextunknown-1)
+- [k\_ETextFilteringContextChat](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextchat)
+- [k\_ETextFilteringContextGameContent](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextgamecontent)
+- [k\_ETextFilteringContextName](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextname)
+- [k\_ETextFilteringContextUnknown](../wiki/steamApiEnums.steamApiEnums.ETextFilteringContext#k_etextfilteringcontextunknown)
 
 ## Enumeration members
 

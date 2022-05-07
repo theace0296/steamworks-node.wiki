@@ -1,36 +1,36 @@
 # Interface: SteamHTTP
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamHTTP
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamHTTP
 
 ## Table of contents
 
 ### Properties
 
-- [CreateCookieContainer](../wiki/index.SteamWorks.SteamHTTP#createcookiecontainer-1)
-- [CreateHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#createhttprequest-1)
-- [DeferHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#deferhttprequest-1)
-- [GetHTTPDownloadProgressPct](../wiki/index.SteamWorks.SteamHTTP#gethttpdownloadprogresspct-1)
-- [GetHTTPRequestWasTimedOut](../wiki/index.SteamWorks.SteamHTTP#gethttprequestwastimedout-1)
-- [GetHTTPResponseBodyData](../wiki/index.SteamWorks.SteamHTTP#gethttpresponsebodydata-1)
-- [GetHTTPResponseBodySize](../wiki/index.SteamWorks.SteamHTTP#gethttpresponsebodysize-1)
-- [GetHTTPResponseHeaderSize](../wiki/index.SteamWorks.SteamHTTP#gethttpresponseheadersize-1)
-- [GetHTTPResponseHeaderValue](../wiki/index.SteamWorks.SteamHTTP#gethttpresponseheadervalue-1)
-- [GetHTTPStreamingResponseBodyData](../wiki/index.SteamWorks.SteamHTTP#gethttpstreamingresponsebodydata-1)
-- [PrioritizeHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#prioritizehttprequest-1)
-- [ReleaseCookieContainer](../wiki/index.SteamWorks.SteamHTTP#releasecookiecontainer-1)
-- [ReleaseHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#releasehttprequest-1)
-- [SendHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#sendhttprequest-1)
-- [SendHTTPRequestAndStreamResponse](../wiki/index.SteamWorks.SteamHTTP#sendhttprequestandstreamresponse-1)
-- [SetCookie](../wiki/index.SteamWorks.SteamHTTP#setcookie-1)
-- [SetHTTPRequestAbsoluteTimeoutMS](../wiki/index.SteamWorks.SteamHTTP#sethttprequestabsolutetimeoutms-1)
-- [SetHTTPRequestContextValue](../wiki/index.SteamWorks.SteamHTTP#sethttprequestcontextvalue-1)
-- [SetHTTPRequestCookieContainer](../wiki/index.SteamWorks.SteamHTTP#sethttprequestcookiecontainer-1)
-- [SetHTTPRequestGetOrPostParameter](../wiki/index.SteamWorks.SteamHTTP#sethttprequestgetorpostparameter-1)
-- [SetHTTPRequestHeaderValue](../wiki/index.SteamWorks.SteamHTTP#sethttprequestheadervalue-1)
-- [SetHTTPRequestNetworkActivityTimeout](../wiki/index.SteamWorks.SteamHTTP#sethttprequestnetworkactivitytimeout-1)
-- [SetHTTPRequestRawPostBody](../wiki/index.SteamWorks.SteamHTTP#sethttprequestrawpostbody-1)
-- [SetHTTPRequestRequiresVerifiedCertificate](../wiki/index.SteamWorks.SteamHTTP#sethttprequestrequiresverifiedcertificate-1)
-- [SetHTTPRequestUserAgentInfo](../wiki/index.SteamWorks.SteamHTTP#sethttprequestuseragentinfo-1)
+- [CreateCookieContainer](../wiki/index.SteamWorks.SteamHTTP#createcookiecontainer)
+- [CreateHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#createhttprequest)
+- [DeferHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#deferhttprequest)
+- [GetHTTPDownloadProgressPct](../wiki/index.SteamWorks.SteamHTTP#gethttpdownloadprogresspct)
+- [GetHTTPRequestWasTimedOut](../wiki/index.SteamWorks.SteamHTTP#gethttprequestwastimedout)
+- [GetHTTPResponseBodyData](../wiki/index.SteamWorks.SteamHTTP#gethttpresponsebodydata)
+- [GetHTTPResponseBodySize](../wiki/index.SteamWorks.SteamHTTP#gethttpresponsebodysize)
+- [GetHTTPResponseHeaderSize](../wiki/index.SteamWorks.SteamHTTP#gethttpresponseheadersize)
+- [GetHTTPResponseHeaderValue](../wiki/index.SteamWorks.SteamHTTP#gethttpresponseheadervalue)
+- [GetHTTPStreamingResponseBodyData](../wiki/index.SteamWorks.SteamHTTP#gethttpstreamingresponsebodydata)
+- [PrioritizeHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#prioritizehttprequest)
+- [ReleaseCookieContainer](../wiki/index.SteamWorks.SteamHTTP#releasecookiecontainer)
+- [ReleaseHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#releasehttprequest)
+- [SendHTTPRequest](../wiki/index.SteamWorks.SteamHTTP#sendhttprequest)
+- [SendHTTPRequestAndStreamResponse](../wiki/index.SteamWorks.SteamHTTP#sendhttprequestandstreamresponse)
+- [SetCookie](../wiki/index.SteamWorks.SteamHTTP#setcookie)
+- [SetHTTPRequestAbsoluteTimeoutMS](../wiki/index.SteamWorks.SteamHTTP#sethttprequestabsolutetimeoutms)
+- [SetHTTPRequestContextValue](../wiki/index.SteamWorks.SteamHTTP#sethttprequestcontextvalue)
+- [SetHTTPRequestCookieContainer](../wiki/index.SteamWorks.SteamHTTP#sethttprequestcookiecontainer)
+- [SetHTTPRequestGetOrPostParameter](../wiki/index.SteamWorks.SteamHTTP#sethttprequestgetorpostparameter)
+- [SetHTTPRequestHeaderValue](../wiki/index.SteamWorks.SteamHTTP#sethttprequestheadervalue)
+- [SetHTTPRequestNetworkActivityTimeout](../wiki/index.SteamWorks.SteamHTTP#sethttprequestnetworkactivitytimeout)
+- [SetHTTPRequestRawPostBody](../wiki/index.SteamWorks.SteamHTTP#sethttprequestrawpostbody)
+- [SetHTTPRequestRequiresVerifiedCertificate](../wiki/index.SteamWorks.SteamHTTP#sethttprequestrequiresverifiedcertificate)
+- [SetHTTPRequestUserAgentInfo](../wiki/index.SteamWorks.SteamHTTP#sethttprequestuseragentinfo)
 
 ## Properties
 

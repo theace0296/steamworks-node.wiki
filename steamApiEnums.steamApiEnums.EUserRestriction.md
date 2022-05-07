@@ -6,14 +6,14 @@
 
 ### Enumeration members
 
-- [k\_nUserRestrictionAnyChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionanychat-1)
-- [k\_nUserRestrictionGameInvites](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiongameinvites-1)
-- [k\_nUserRestrictionGroupChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiongroupchat-1)
-- [k\_nUserRestrictionNone](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionnone-1)
-- [k\_nUserRestrictionRating](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionrating-1)
-- [k\_nUserRestrictionTrading](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiontrading-1)
-- [k\_nUserRestrictionUnknown](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionunknown-1)
-- [k\_nUserRestrictionVoiceChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionvoicechat-1)
+- [k\_nUserRestrictionAnyChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionanychat)
+- [k\_nUserRestrictionGameInvites](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiongameinvites)
+- [k\_nUserRestrictionGroupChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiongroupchat)
+- [k\_nUserRestrictionNone](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionnone)
+- [k\_nUserRestrictionRating](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionrating)
+- [k\_nUserRestrictionTrading](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictiontrading)
+- [k\_nUserRestrictionUnknown](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionunknown)
+- [k\_nUserRestrictionVoiceChat](../wiki/steamApiEnums.steamApiEnums.EUserRestriction#k_nuserrestrictionvoicechat)
 
 ## Enumeration members
 

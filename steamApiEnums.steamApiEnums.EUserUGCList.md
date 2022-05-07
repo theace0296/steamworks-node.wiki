@@ -6,15 +6,15 @@
 
 ### Enumeration members
 
-- [k\_EUserUGCList\_Favorited](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_favorited-1)
-- [k\_EUserUGCList\_Followed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_followed-1)
-- [k\_EUserUGCList\_Published](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_published-1)
-- [k\_EUserUGCList\_Subscribed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_subscribed-1)
-- [k\_EUserUGCList\_UsedOrPlayed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_usedorplayed-1)
-- [k\_EUserUGCList\_VotedDown](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_voteddown-1)
-- [k\_EUserUGCList\_VotedOn](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_votedon-1)
-- [k\_EUserUGCList\_VotedUp](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_votedup-1)
-- [k\_EUserUGCList\_WillVoteLater](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_willvotelater-1)
+- [k\_EUserUGCList\_Favorited](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_favorited)
+- [k\_EUserUGCList\_Followed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_followed)
+- [k\_EUserUGCList\_Published](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_published)
+- [k\_EUserUGCList\_Subscribed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_subscribed)
+- [k\_EUserUGCList\_UsedOrPlayed](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_usedorplayed)
+- [k\_EUserUGCList\_VotedDown](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_voteddown)
+- [k\_EUserUGCList\_VotedOn](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_votedon)
+- [k\_EUserUGCList\_VotedUp](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_votedup)
+- [k\_EUserUGCList\_WillVoteLater](../wiki/steamApiEnums.steamApiEnums.EUserUGCList#k_euserugclist_willvotelater)
 
 ## Enumeration members
 

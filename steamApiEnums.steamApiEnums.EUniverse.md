@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EUniverseBeta](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversebeta-1)
-- [k\_EUniverseDev](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversedev-1)
-- [k\_EUniverseInternal](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniverseinternal-1)
-- [k\_EUniverseInvalid](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniverseinvalid-1)
-- [k\_EUniverseMax](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversemax-1)
-- [k\_EUniversePublic](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversepublic-1)
+- [k\_EUniverseBeta](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversebeta)
+- [k\_EUniverseDev](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversedev)
+- [k\_EUniverseInternal](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniverseinternal)
+- [k\_EUniverseInvalid](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniverseinvalid)
+- [k\_EUniverseMax](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversemax)
+- [k\_EUniversePublic](../wiki/steamApiEnums.steamApiEnums.EUniverse#k_euniversepublic)
 
 ## Enumeration members
 

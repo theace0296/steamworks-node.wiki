@@ -6,8 +6,8 @@
 
 ### Properties
 
-- [m\_nNumStrings](../wiki/steamApiStructs.steamApiStructs.SteamParamStringArray_t#m_nnumstrings-1)
-- [m\_ppStrings](../wiki/steamApiStructs.steamApiStructs.SteamParamStringArray_t#m_ppstrings-1)
+- [m\_nNumStrings](../wiki/steamApiStructs.steamApiStructs.SteamParamStringArray_t#m_nnumstrings)
+- [m\_ppStrings](../wiki/steamApiStructs.steamApiStructs.SteamParamStringArray_t#m_ppstrings)
 
 ## Properties
 

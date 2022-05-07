@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EP2PSendReliable](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendreliable-1)
-- [k\_EP2PSendReliableWithBuffering](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendreliablewithbuffering-1)
-- [k\_EP2PSendUnreliable](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendunreliable-1)
-- [k\_EP2PSendUnreliableNoDelay](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendunreliablenodelay-1)
+- [k\_EP2PSendReliable](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendreliable)
+- [k\_EP2PSendReliableWithBuffering](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendreliablewithbuffering)
+- [k\_EP2PSendUnreliable](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendunreliable)
+- [k\_EP2PSendUnreliableNoDelay](../wiki/steamApiEnums.steamApiEnums.EP2PSend#k_ep2psendunreliablenodelay)
 
 ## Enumeration members
 

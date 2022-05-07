@@ -6,7 +6,7 @@
 
 ### Properties
 
-- [m\_data](../wiki/steamApiStructs.SteamNetworkPingLocation_t#m_data-1)
+- [m\_data](../wiki/steamApiStructs.SteamNetworkPingLocation_t#m_data)
 
 ## Properties
 

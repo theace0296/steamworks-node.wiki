@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EItemUpdateStatusCommittingChanges](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuscommittingchanges-1)
-- [k\_EItemUpdateStatusInvalid](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusinvalid-1)
-- [k\_EItemUpdateStatusPreparingConfig](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuspreparingconfig-1)
-- [k\_EItemUpdateStatusPreparingContent](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuspreparingcontent-1)
-- [k\_EItemUpdateStatusUploadingContent](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusuploadingcontent-1)
-- [k\_EItemUpdateStatusUploadingPreviewFile](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusuploadingpreviewfile-1)
+- [k\_EItemUpdateStatusCommittingChanges](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuscommittingchanges)
+- [k\_EItemUpdateStatusInvalid](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusinvalid)
+- [k\_EItemUpdateStatusPreparingConfig](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuspreparingconfig)
+- [k\_EItemUpdateStatusPreparingContent](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatuspreparingcontent)
+- [k\_EItemUpdateStatusUploadingContent](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusuploadingcontent)
+- [k\_EItemUpdateStatusUploadingPreviewFile](../wiki/steamApiEnums.steamApiEnums.EItemUpdateStatus#k_eitemupdatestatusuploadingpreviewfile)
 
 ## Enumeration members
 

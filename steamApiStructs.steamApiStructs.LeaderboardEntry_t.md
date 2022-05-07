@@ -6,11 +6,11 @@
 
 ### Properties
 
-- [m\_cDetails](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_cdetails-1)
-- [m\_hUGC](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_hugc-1)
-- [m\_nGlobalRank](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_nglobalrank-1)
-- [m\_nScore](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_nscore-1)
-- [m\_steamIDUser](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_steamiduser-1)
+- [m\_cDetails](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_cdetails)
+- [m\_hUGC](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_hugc)
+- [m\_nGlobalRank](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_nglobalrank)
+- [m\_nScore](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_nscore)
+- [m\_steamIDUser](../wiki/steamApiStructs.steamApiStructs.LeaderboardEntry_t#m_steamiduser)
 
 ## Properties
 

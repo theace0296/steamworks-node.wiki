@@ -1,18 +1,18 @@
 # Interface: SteamRemotePlay
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamRemotePlay
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamRemotePlay
 
 ## Table of contents
 
 ### Properties
 
-- [BGetSessionClientResolution](../wiki/index.SteamWorks.SteamRemotePlay#bgetsessionclientresolution-1)
-- [BSendRemotePlayTogetherInvite](../wiki/index.SteamWorks.SteamRemotePlay#bsendremoteplaytogetherinvite-1)
-- [GetSessionClientFormFactor](../wiki/index.SteamWorks.SteamRemotePlay#getsessionclientformfactor-1)
-- [GetSessionClientName](../wiki/index.SteamWorks.SteamRemotePlay#getsessionclientname-1)
-- [GetSessionCount](../wiki/index.SteamWorks.SteamRemotePlay#getsessioncount-1)
-- [GetSessionID](../wiki/index.SteamWorks.SteamRemotePlay#getsessionid-1)
-- [GetSessionSteamID](../wiki/index.SteamWorks.SteamRemotePlay#getsessionsteamid-1)
+- [BGetSessionClientResolution](../wiki/index.SteamWorks.SteamRemotePlay#bgetsessionclientresolution)
+- [BSendRemotePlayTogetherInvite](../wiki/index.SteamWorks.SteamRemotePlay#bsendremoteplaytogetherinvite)
+- [GetSessionClientFormFactor](../wiki/index.SteamWorks.SteamRemotePlay#getsessionclientformfactor)
+- [GetSessionClientName](../wiki/index.SteamWorks.SteamRemotePlay#getsessionclientname)
+- [GetSessionCount](../wiki/index.SteamWorks.SteamRemotePlay#getsessioncount)
+- [GetSessionID](../wiki/index.SteamWorks.SteamRemotePlay#getsessionid)
+- [GetSessionSteamID](../wiki/index.SteamWorks.SteamRemotePlay#getsessionsteamid)
 
 ## Properties
 

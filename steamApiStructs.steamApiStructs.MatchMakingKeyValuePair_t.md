@@ -6,12 +6,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#constructor-1)
+- [constructor](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#constructor)
 
 ### Properties
 
-- [m\_szKey](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#m_szkey-1)
-- [m\_szValue](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#m_szvalue-1)
+- [m\_szKey](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#m_szkey)
+- [m\_szValue](../wiki/steamApiStructs.steamApiStructs.MatchMakingKeyValuePair_t#m_szvalue)
 
 ## Constructors
 

@@ -6,11 +6,11 @@
 
 ### Properties
 
-- [m\_gameID](../wiki/steamApiStructs.FriendGameInfo_t#m_gameid-1)
-- [m\_steamIDLobby](../wiki/steamApiStructs.FriendGameInfo_t#m_steamidlobby-1)
-- [m\_unGameIP](../wiki/steamApiStructs.FriendGameInfo_t#m_ungameip-1)
-- [m\_usGamePort](../wiki/steamApiStructs.FriendGameInfo_t#m_usgameport-1)
-- [m\_usQueryPort](../wiki/steamApiStructs.FriendGameInfo_t#m_usqueryport-1)
+- [m\_gameID](../wiki/steamApiStructs.FriendGameInfo_t#m_gameid)
+- [m\_steamIDLobby](../wiki/steamApiStructs.FriendGameInfo_t#m_steamidlobby)
+- [m\_unGameIP](../wiki/steamApiStructs.FriendGameInfo_t#m_ungameip)
+- [m\_usGamePort](../wiki/steamApiStructs.FriendGameInfo_t#m_usgameport)
+- [m\_usQueryPort](../wiki/steamApiStructs.FriendGameInfo_t#m_usqueryport)
 
 ## Properties
 

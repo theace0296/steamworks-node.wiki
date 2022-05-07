@@ -8,4 +8,4 @@
 
 ### Classes
 
-- [index](../wiki/index.SteamWorksClass)
+- [SteamWorksClass](../wiki/index.SteamWorksClass)

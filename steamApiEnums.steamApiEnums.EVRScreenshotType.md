@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EVRScreenshotType\_Mono](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_mono-1)
-- [k\_EVRScreenshotType\_MonoCubemap](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_monocubemap-1)
-- [k\_EVRScreenshotType\_MonoPanorama](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_monopanorama-1)
-- [k\_EVRScreenshotType\_None](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_none-1)
-- [k\_EVRScreenshotType\_Stereo](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_stereo-1)
-- [k\_EVRScreenshotType\_StereoPanorama](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_stereopanorama-1)
+- [k\_EVRScreenshotType\_Mono](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_mono)
+- [k\_EVRScreenshotType\_MonoCubemap](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_monocubemap)
+- [k\_EVRScreenshotType\_MonoPanorama](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_monopanorama)
+- [k\_EVRScreenshotType\_None](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_none)
+- [k\_EVRScreenshotType\_Stereo](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_stereo)
+- [k\_EVRScreenshotType\_StereoPanorama](../wiki/steamApiEnums.steamApiEnums.EVRScreenshotType#k_evrscreenshottype_stereopanorama)
 
 ## Enumeration members
 

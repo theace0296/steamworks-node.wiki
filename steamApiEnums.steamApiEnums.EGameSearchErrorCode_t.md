@@ -6,15 +6,15 @@
 
 ### Enumeration members
 
-- [k\_EGameSearchErrorCode\_Failed\_No\_Host\_Available](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_no_host_available-1)
-- [k\_EGameSearchErrorCode\_Failed\_No\_Search\_In\_Progress](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_no_search_in_progress-1)
-- [k\_EGameSearchErrorCode\_Failed\_NotAuthorized](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_notauthorized-1)
-- [k\_EGameSearchErrorCode\_Failed\_Not\_Lobby\_Leader](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_not_lobby_leader-1)
-- [k\_EGameSearchErrorCode\_Failed\_Offline](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_offline-1)
-- [k\_EGameSearchErrorCode\_Failed\_Search\_Already\_In\_Progress](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_search_already_in_progress-1)
-- [k\_EGameSearchErrorCode\_Failed\_Search\_Params\_Invalid](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_search_params_invalid-1)
-- [k\_EGameSearchErrorCode\_Failed\_Unknown\_Error](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_unknown_error-1)
-- [k\_EGameSearchErrorCode\_OK](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_ok-1)
+- [k\_EGameSearchErrorCode\_Failed\_No\_Host\_Available](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_no_host_available)
+- [k\_EGameSearchErrorCode\_Failed\_No\_Search\_In\_Progress](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_no_search_in_progress)
+- [k\_EGameSearchErrorCode\_Failed\_NotAuthorized](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_notauthorized)
+- [k\_EGameSearchErrorCode\_Failed\_Not\_Lobby\_Leader](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_not_lobby_leader)
+- [k\_EGameSearchErrorCode\_Failed\_Offline](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_offline)
+- [k\_EGameSearchErrorCode\_Failed\_Search\_Already\_In\_Progress](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_search_already_in_progress)
+- [k\_EGameSearchErrorCode\_Failed\_Search\_Params\_Invalid](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_search_params_invalid)
+- [k\_EGameSearchErrorCode\_Failed\_Unknown\_Error](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_failed_unknown_error)
+- [k\_EGameSearchErrorCode\_OK](../wiki/steamApiEnums.steamApiEnums.EGameSearchErrorCode_t#k_egamesearcherrorcode_ok)
 
 ## Enumeration members
 

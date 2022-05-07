@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingGetConfigValueResult\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalueresult__force32bit-1)
-- [k\_ESteamNetworkingGetConfigValue\_BadScopeObj](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_badscopeobj-1)
-- [k\_ESteamNetworkingGetConfigValue\_BadValue](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_badvalue-1)
-- [k\_ESteamNetworkingGetConfigValue\_BufferTooSmall](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_buffertoosmall-1)
-- [k\_ESteamNetworkingGetConfigValue\_OK](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_ok-1)
-- [k\_ESteamNetworkingGetConfigValue\_OKInherited](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_okinherited-1)
+- [k\_ESteamNetworkingGetConfigValueResult\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalueresult__force32bit)
+- [k\_ESteamNetworkingGetConfigValue\_BadScopeObj](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_badscopeobj)
+- [k\_ESteamNetworkingGetConfigValue\_BadValue](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_badvalue)
+- [k\_ESteamNetworkingGetConfigValue\_BufferTooSmall](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_buffertoosmall)
+- [k\_ESteamNetworkingGetConfigValue\_OK](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_ok)
+- [k\_ESteamNetworkingGetConfigValue\_OKInherited](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingGetConfigValueResult#k_esteamnetworkinggetconfigvalue_okinherited)
 
 ## Enumeration members
 

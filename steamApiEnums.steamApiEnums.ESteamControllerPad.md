@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_ESteamControllerPad\_Left](../wiki/steamApiEnums.steamApiEnums.ESteamControllerPad#k_esteamcontrollerpad_left-1)
-- [k\_ESteamControllerPad\_Right](../wiki/steamApiEnums.steamApiEnums.ESteamControllerPad#k_esteamcontrollerpad_right-1)
+- [k\_ESteamControllerPad\_Left](../wiki/steamApiEnums.steamApiEnums.ESteamControllerPad#k_esteamcontrollerpad_left)
+- [k\_ESteamControllerPad\_Right](../wiki/steamApiEnums.steamApiEnums.ESteamControllerPad#k_esteamcontrollerpad_right)
 
 ## Enumeration members
 

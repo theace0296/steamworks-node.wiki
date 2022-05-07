@@ -1,32 +1,32 @@
 # Interface: SteamAPI
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamAPI
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamAPI
 
 ## Table of contents
 
 ### Properties
 
-- [GetHSteamPipe](../wiki/index.SteamWorks.SteamAPI#gethsteampipe-1)
-- [GetHSteamUser](../wiki/index.SteamWorks.SteamAPI#gethsteamuser-1)
-- [GetSteamInstallPath](../wiki/index.SteamWorks.SteamAPI#getsteaminstallpath-1)
-- [Init](../wiki/index.SteamWorks.SteamAPI#init-1)
-- [IsSteamRunning](../wiki/index.SteamWorks.SteamAPI#issteamrunning-1)
-- [ManualDispatch\_FreeLastCallback](../wiki/index.SteamWorks.SteamAPI#manualdispatch_freelastcallback-1)
-- [ManualDispatch\_GetAPICallResult](../wiki/index.SteamWorks.SteamAPI#manualdispatch_getapicallresult-1)
-- [ManualDispatch\_GetNextCallback](../wiki/index.SteamWorks.SteamAPI#manualdispatch_getnextcallback-1)
-- [ManualDispatch\_Init](../wiki/index.SteamWorks.SteamAPI#manualdispatch_init-1)
-- [ManualDispatch\_RunFrame](../wiki/index.SteamWorks.SteamAPI#manualdispatch_runframe-1)
-- [RegisterCallResult](../wiki/index.SteamWorks.SteamAPI#registercallresult-1)
-- [RegisterCallback](../wiki/index.SteamWorks.SteamAPI#registercallback-1)
-- [ReleaseCurrentThreadMemory](../wiki/index.SteamWorks.SteamAPI#releasecurrentthreadmemory-1)
-- [RestartAppIfNecessary](../wiki/index.SteamWorks.SteamAPI#restartappifnecessary-1)
-- [RunCallbacks](../wiki/index.SteamWorks.SteamAPI#runcallbacks-1)
-- [SetMiniDumpComment](../wiki/index.SteamWorks.SteamAPI#setminidumpcomment-1)
-- [SetTryCatchCallbacks](../wiki/index.SteamWorks.SteamAPI#settrycatchcallbacks-1)
-- [Shutdown](../wiki/index.SteamWorks.SteamAPI#shutdown-1)
-- [UnregisterCallResult](../wiki/index.SteamWorks.SteamAPI#unregistercallresult-1)
-- [UnregisterCallback](../wiki/index.SteamWorks.SteamAPI#unregistercallback-1)
-- [WriteMiniDump](../wiki/index.SteamWorks.SteamAPI#writeminidump-1)
+- [GetHSteamPipe](../wiki/index.SteamWorks.SteamAPI#gethsteampipe)
+- [GetHSteamUser](../wiki/index.SteamWorks.SteamAPI#gethsteamuser)
+- [GetSteamInstallPath](../wiki/index.SteamWorks.SteamAPI#getsteaminstallpath)
+- [Init](../wiki/index.SteamWorks.SteamAPI#init)
+- [IsSteamRunning](../wiki/index.SteamWorks.SteamAPI#issteamrunning)
+- [ManualDispatch\_FreeLastCallback](../wiki/index.SteamWorks.SteamAPI#manualdispatch_freelastcallback)
+- [ManualDispatch\_GetAPICallResult](../wiki/index.SteamWorks.SteamAPI#manualdispatch_getapicallresult)
+- [ManualDispatch\_GetNextCallback](../wiki/index.SteamWorks.SteamAPI#manualdispatch_getnextcallback)
+- [ManualDispatch\_Init](../wiki/index.SteamWorks.SteamAPI#manualdispatch_init)
+- [ManualDispatch\_RunFrame](../wiki/index.SteamWorks.SteamAPI#manualdispatch_runframe)
+- [RegisterCallResult](../wiki/index.SteamWorks.SteamAPI#registercallresult)
+- [RegisterCallback](../wiki/index.SteamWorks.SteamAPI#registercallback)
+- [ReleaseCurrentThreadMemory](../wiki/index.SteamWorks.SteamAPI#releasecurrentthreadmemory)
+- [RestartAppIfNecessary](../wiki/index.SteamWorks.SteamAPI#restartappifnecessary)
+- [RunCallbacks](../wiki/index.SteamWorks.SteamAPI#runcallbacks)
+- [SetMiniDumpComment](../wiki/index.SteamWorks.SteamAPI#setminidumpcomment)
+- [SetTryCatchCallbacks](../wiki/index.SteamWorks.SteamAPI#settrycatchcallbacks)
+- [Shutdown](../wiki/index.SteamWorks.SteamAPI#shutdown)
+- [UnregisterCallResult](../wiki/index.SteamWorks.SteamAPI#unregistercallresult)
+- [UnregisterCallback](../wiki/index.SteamWorks.SteamAPI#unregistercallback)
+- [WriteMiniDump](../wiki/index.SteamWorks.SteamAPI#writeminidump)
 
 ## Properties
 

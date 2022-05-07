@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EBeginAuthSessionResultDuplicateRequest](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultduplicaterequest-1)
-- [k\_EBeginAuthSessionResultExpiredTicket](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultexpiredticket-1)
-- [k\_EBeginAuthSessionResultGameMismatch](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultgamemismatch-1)
-- [k\_EBeginAuthSessionResultInvalidTicket](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultinvalidticket-1)
-- [k\_EBeginAuthSessionResultInvalidVersion](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultinvalidversion-1)
-- [k\_EBeginAuthSessionResultOK](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultok-1)
+- [k\_EBeginAuthSessionResultDuplicateRequest](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultduplicaterequest)
+- [k\_EBeginAuthSessionResultExpiredTicket](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultexpiredticket)
+- [k\_EBeginAuthSessionResultGameMismatch](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultgamemismatch)
+- [k\_EBeginAuthSessionResultInvalidTicket](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultinvalidticket)
+- [k\_EBeginAuthSessionResultInvalidVersion](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultinvalidversion)
+- [k\_EBeginAuthSessionResultOK](../wiki/steamApiEnums.steamApiEnums.EBeginAuthSessionResult#k_ebeginauthsessionresultok)
 
 ## Enumeration members
 

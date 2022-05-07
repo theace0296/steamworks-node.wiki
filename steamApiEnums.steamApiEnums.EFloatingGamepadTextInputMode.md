@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EFloatingGamepadTextInputModeModeEmail](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodeemail-1)
-- [k\_EFloatingGamepadTextInputModeModeMultipleLines](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodemultiplelines-1)
-- [k\_EFloatingGamepadTextInputModeModeNumeric](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodenumeric-1)
-- [k\_EFloatingGamepadTextInputModeModeSingleLine](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodesingleline-1)
+- [k\_EFloatingGamepadTextInputModeModeEmail](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodeemail)
+- [k\_EFloatingGamepadTextInputModeModeMultipleLines](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodemultiplelines)
+- [k\_EFloatingGamepadTextInputModeModeNumeric](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodenumeric)
+- [k\_EFloatingGamepadTextInputModeModeSingleLine](../wiki/steamApiEnums.steamApiEnums.EFloatingGamepadTextInputMode#k_efloatinggamepadtextinputmodemodesingleline)
 
 ## Enumeration members
 

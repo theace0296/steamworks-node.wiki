@@ -6,8 +6,8 @@
 
 ### Properties
 
-- [bActive](../wiki/steamApiStructs.steamApiStructs.InputDigitalActionData_t#bactive-1)
-- [bState](../wiki/steamApiStructs.steamApiStructs.InputDigitalActionData_t#bstate-1)
+- [bActive](../wiki/steamApiStructs.steamApiStructs.InputDigitalActionData_t#bactive)
+- [bState](../wiki/steamApiStructs.steamApiStructs.InputDigitalActionData_t#bstate)
 
 ## Properties
 

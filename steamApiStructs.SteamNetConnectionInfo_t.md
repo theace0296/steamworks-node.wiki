@@ -6,19 +6,19 @@
 
 ### Properties
 
-- [m\_\_pad1](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m__pad1-1)
-- [m\_addrRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_addrremote-1)
-- [m\_eEndReason](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_eendreason-1)
-- [m\_eState](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_estate-1)
-- [m\_hListenSocket](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_hlistensocket-1)
-- [m\_idPOPRelay](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_idpoprelay-1)
-- [m\_idPOPRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_idpopremote-1)
-- [m\_identityRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_identityremote-1)
-- [m\_nFlags](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_nflags-1)
-- [m\_nUserData](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_nuserdata-1)
-- [m\_szConnectionDescription](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_szconnectiondescription-1)
-- [m\_szEndDebug](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_szenddebug-1)
-- [reserved](../wiki/steamApiStructs.SteamNetConnectionInfo_t#reserved-1)
+- [m\_\_pad1](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m__pad1)
+- [m\_addrRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_addrremote)
+- [m\_eEndReason](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_eendreason)
+- [m\_eState](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_estate)
+- [m\_hListenSocket](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_hlistensocket)
+- [m\_idPOPRelay](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_idpoprelay)
+- [m\_idPOPRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_idpopremote)
+- [m\_identityRemote](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_identityremote)
+- [m\_nFlags](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_nflags)
+- [m\_nUserData](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_nuserdata)
+- [m\_szConnectionDescription](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_szconnectiondescription)
+- [m\_szEndDebug](../wiki/steamApiStructs.SteamNetConnectionInfo_t#m_szenddebug)
+- [reserved](../wiki/steamApiStructs.SteamNetConnectionInfo_t#reserved)
 
 ## Properties
 

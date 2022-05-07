@@ -1,23 +1,23 @@
 # Interface: SteamParties
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamParties
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamParties
 
 ## Table of contents
 
 ### Properties
 
-- [CancelReservation](../wiki/index.SteamWorks.SteamParties#cancelreservation-1)
-- [ChangeNumOpenSlots](../wiki/index.SteamWorks.SteamParties#changenumopenslots-1)
-- [CreateBeacon](../wiki/index.SteamWorks.SteamParties#createbeacon-1)
-- [DestroyBeacon](../wiki/index.SteamWorks.SteamParties#destroybeacon-1)
-- [GetAvailableBeaconLocations](../wiki/index.SteamWorks.SteamParties#getavailablebeaconlocations-1)
-- [GetBeaconByIndex](../wiki/index.SteamWorks.SteamParties#getbeaconbyindex-1)
-- [GetBeaconDetails](../wiki/index.SteamWorks.SteamParties#getbeacondetails-1)
-- [GetBeaconLocationData](../wiki/index.SteamWorks.SteamParties#getbeaconlocationdata-1)
-- [GetNumActiveBeacons](../wiki/index.SteamWorks.SteamParties#getnumactivebeacons-1)
-- [GetNumAvailableBeaconLocations](../wiki/index.SteamWorks.SteamParties#getnumavailablebeaconlocations-1)
-- [JoinParty](../wiki/index.SteamWorks.SteamParties#joinparty-1)
-- [OnReservationCompleted](../wiki/index.SteamWorks.SteamParties#onreservationcompleted-1)
+- [CancelReservation](../wiki/index.SteamWorks.SteamParties#cancelreservation)
+- [ChangeNumOpenSlots](../wiki/index.SteamWorks.SteamParties#changenumopenslots)
+- [CreateBeacon](../wiki/index.SteamWorks.SteamParties#createbeacon)
+- [DestroyBeacon](../wiki/index.SteamWorks.SteamParties#destroybeacon)
+- [GetAvailableBeaconLocations](../wiki/index.SteamWorks.SteamParties#getavailablebeaconlocations)
+- [GetBeaconByIndex](../wiki/index.SteamWorks.SteamParties#getbeaconbyindex)
+- [GetBeaconDetails](../wiki/index.SteamWorks.SteamParties#getbeacondetails)
+- [GetBeaconLocationData](../wiki/index.SteamWorks.SteamParties#getbeaconlocationdata)
+- [GetNumActiveBeacons](../wiki/index.SteamWorks.SteamParties#getnumactivebeacons)
+- [GetNumAvailableBeaconLocations](../wiki/index.SteamWorks.SteamParties#getnumavailablebeaconlocations)
+- [JoinParty](../wiki/index.SteamWorks.SteamParties#joinparty)
+- [OnReservationCompleted](../wiki/index.SteamWorks.SteamParties#onreservationcompleted)
 
 ## Properties
 

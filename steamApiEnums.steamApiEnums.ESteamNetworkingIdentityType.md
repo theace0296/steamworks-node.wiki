@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingIdentityType\_GenericBytes](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_genericbytes-1)
-- [k\_ESteamNetworkingIdentityType\_GenericString](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_genericstring-1)
-- [k\_ESteamNetworkingIdentityType\_GoogleStadia](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_googlestadia-1)
-- [k\_ESteamNetworkingIdentityType\_IPAddress](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_ipaddress-1)
-- [k\_ESteamNetworkingIdentityType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_invalid-1)
-- [k\_ESteamNetworkingIdentityType\_SonyPSN](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_sonypsn-1)
-- [k\_ESteamNetworkingIdentityType\_SteamID](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_steamid-1)
-- [k\_ESteamNetworkingIdentityType\_UnknownType](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_unknowntype-1)
-- [k\_ESteamNetworkingIdentityType\_XboxPairwiseID](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_xboxpairwiseid-1)
-- [k\_ESteamNetworkingIdentityType\_\_Force32bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype__force32bit-1)
+- [k\_ESteamNetworkingIdentityType\_GenericBytes](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_genericbytes)
+- [k\_ESteamNetworkingIdentityType\_GenericString](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_genericstring)
+- [k\_ESteamNetworkingIdentityType\_GoogleStadia](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_googlestadia)
+- [k\_ESteamNetworkingIdentityType\_IPAddress](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_ipaddress)
+- [k\_ESteamNetworkingIdentityType\_Invalid](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_invalid)
+- [k\_ESteamNetworkingIdentityType\_SonyPSN](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_sonypsn)
+- [k\_ESteamNetworkingIdentityType\_SteamID](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_steamid)
+- [k\_ESteamNetworkingIdentityType\_UnknownType](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_unknowntype)
+- [k\_ESteamNetworkingIdentityType\_XboxPairwiseID](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype_xboxpairwiseid)
+- [k\_ESteamNetworkingIdentityType\_\_Force32bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingIdentityType#k_esteamnetworkingidentitytype__force32bit)
 
 ## Enumeration members
 

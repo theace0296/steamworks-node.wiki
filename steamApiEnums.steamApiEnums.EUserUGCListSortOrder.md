@@ -6,13 +6,13 @@
 
 ### Enumeration members
 
-- [k\_EUserUGCListSortOrder\_CreationOrderAsc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_creationorderasc-1)
-- [k\_EUserUGCListSortOrder\_CreationOrderDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_creationorderdesc-1)
-- [k\_EUserUGCListSortOrder\_ForModeration](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_formoderation-1)
-- [k\_EUserUGCListSortOrder\_LastUpdatedDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_lastupdateddesc-1)
-- [k\_EUserUGCListSortOrder\_SubscriptionDateDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_subscriptiondatedesc-1)
-- [k\_EUserUGCListSortOrder\_TitleAsc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_titleasc-1)
-- [k\_EUserUGCListSortOrder\_VoteScoreDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_votescoredesc-1)
+- [k\_EUserUGCListSortOrder\_CreationOrderAsc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_creationorderasc)
+- [k\_EUserUGCListSortOrder\_CreationOrderDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_creationorderdesc)
+- [k\_EUserUGCListSortOrder\_ForModeration](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_formoderation)
+- [k\_EUserUGCListSortOrder\_LastUpdatedDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_lastupdateddesc)
+- [k\_EUserUGCListSortOrder\_SubscriptionDateDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_subscriptiondatedesc)
+- [k\_EUserUGCListSortOrder\_TitleAsc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_titleasc)
+- [k\_EUserUGCListSortOrder\_VoteScoreDesc](../wiki/steamApiEnums.steamApiEnums.EUserUGCListSortOrder#k_euserugclistsortorder_votescoredesc)
 
 ## Enumeration members
 

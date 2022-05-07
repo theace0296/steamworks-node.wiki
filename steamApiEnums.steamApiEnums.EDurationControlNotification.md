@@ -6,14 +6,14 @@
 
 ### Enumeration members
 
-- [k\_EDurationControlNotification\_1Hour](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_1hour-1)
-- [k\_EDurationControlNotification\_3Hours](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_3hours-1)
-- [k\_EDurationControlNotification\_ExitSoon\_3h](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_3h-1)
-- [k\_EDurationControlNotification\_ExitSoon\_5h](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_5h-1)
-- [k\_EDurationControlNotification\_ExitSoon\_Night](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_night-1)
-- [k\_EDurationControlNotification\_HalfProgress](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_halfprogress-1)
-- [k\_EDurationControlNotification\_NoProgress](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_noprogress-1)
-- [k\_EDurationControlNotification\_None](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_none-1)
+- [k\_EDurationControlNotification\_1Hour](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_1hour)
+- [k\_EDurationControlNotification\_3Hours](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_3hours)
+- [k\_EDurationControlNotification\_ExitSoon\_3h](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_3h)
+- [k\_EDurationControlNotification\_ExitSoon\_5h](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_5h)
+- [k\_EDurationControlNotification\_ExitSoon\_Night](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_exitsoon_night)
+- [k\_EDurationControlNotification\_HalfProgress](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_halfprogress)
+- [k\_EDurationControlNotification\_NoProgress](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_noprogress)
+- [k\_EDurationControlNotification\_None](../wiki/steamApiEnums.steamApiEnums.EDurationControlNotification#k_edurationcontrolnotification_none)
 
 ## Enumeration members
 

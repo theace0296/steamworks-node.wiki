@@ -6,12 +6,12 @@
 
 ### Enumeration members
 
-- [k\_EP2PSessionErrorDestinationNotLoggedIn\_DELETED](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrordestinationnotloggedin_deleted-1)
-- [k\_EP2PSessionErrorMax](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrormax-1)
-- [k\_EP2PSessionErrorNoRightsToApp](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornorightstoapp-1)
-- [k\_EP2PSessionErrorNone](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornone-1)
-- [k\_EP2PSessionErrorNotRunningApp\_DELETED](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornotrunningapp_deleted-1)
-- [k\_EP2PSessionErrorTimeout](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrortimeout-1)
+- [k\_EP2PSessionErrorDestinationNotLoggedIn\_DELETED](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrordestinationnotloggedin_deleted)
+- [k\_EP2PSessionErrorMax](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrormax)
+- [k\_EP2PSessionErrorNoRightsToApp](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornorightstoapp)
+- [k\_EP2PSessionErrorNone](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornone)
+- [k\_EP2PSessionErrorNotRunningApp\_DELETED](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrornotrunningapp_deleted)
+- [k\_EP2PSessionErrorTimeout](../wiki/steamApiEnums.steamApiEnums.EP2PSessionError#k_ep2psessionerrortimeout)
 
 ## Enumeration members
 

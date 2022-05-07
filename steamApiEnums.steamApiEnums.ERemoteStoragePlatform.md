@@ -6,15 +6,15 @@
 
 ### Enumeration members
 
-- [k\_ERemoteStoragePlatformAll](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformall-1)
-- [k\_ERemoteStoragePlatformAndroid](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformandroid-1)
-- [k\_ERemoteStoragePlatformIOS](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformios-1)
-- [k\_ERemoteStoragePlatformLinux](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformlinux-1)
-- [k\_ERemoteStoragePlatformNone](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformnone-1)
-- [k\_ERemoteStoragePlatformOSX](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformosx-1)
-- [k\_ERemoteStoragePlatformPS3](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformps3-1)
-- [k\_ERemoteStoragePlatformSwitch](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformswitch-1)
-- [k\_ERemoteStoragePlatformWindows](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformwindows-1)
+- [k\_ERemoteStoragePlatformAll](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformall)
+- [k\_ERemoteStoragePlatformAndroid](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformandroid)
+- [k\_ERemoteStoragePlatformIOS](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformios)
+- [k\_ERemoteStoragePlatformLinux](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformlinux)
+- [k\_ERemoteStoragePlatformNone](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformnone)
+- [k\_ERemoteStoragePlatformOSX](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformosx)
+- [k\_ERemoteStoragePlatformPS3](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformps3)
+- [k\_ERemoteStoragePlatformSwitch](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformswitch)
+- [k\_ERemoteStoragePlatformWindows](../wiki/steamApiEnums.steamApiEnums.ERemoteStoragePlatform#k_eremotestorageplatformwindows)
 
 ## Enumeration members
 

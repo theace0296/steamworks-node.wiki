@@ -6,10 +6,10 @@
 
 ### Properties
 
-- [m\_iDefinition](../wiki/steamApiStructs.SteamItemDetails_t#m_idefinition-1)
-- [m\_itemId](../wiki/steamApiStructs.SteamItemDetails_t#m_itemid-1)
-- [m\_unFlags](../wiki/steamApiStructs.SteamItemDetails_t#m_unflags-1)
-- [m\_unQuantity](../wiki/steamApiStructs.SteamItemDetails_t#m_unquantity-1)
+- [m\_iDefinition](../wiki/steamApiStructs.SteamItemDetails_t#m_idefinition)
+- [m\_itemId](../wiki/steamApiStructs.SteamItemDetails_t#m_itemid)
+- [m\_unFlags](../wiki/steamApiStructs.SteamItemDetails_t#m_unflags)
+- [m\_unQuantity](../wiki/steamApiStructs.SteamItemDetails_t#m_unquantity)
 
 ## Properties
 

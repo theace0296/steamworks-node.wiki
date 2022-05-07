@@ -6,16 +6,16 @@
 
 ### Enumeration members
 
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Bug](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_bug-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Debug](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_debug-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Error](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_error-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Everything](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_everything-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Important](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_important-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Msg](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_msg-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_None](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_none-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Verbose](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_verbose-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_Warning](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_warning-1)
-- [k\_ESteamNetworkingSocketsDebugOutputType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype__force32bit-1)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Bug](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_bug)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Debug](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_debug)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Error](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_error)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Everything](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_everything)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Important](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_important)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Msg](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_msg)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_None](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_none)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Verbose](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_verbose)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_Warning](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype_warning)
+- [k\_ESteamNetworkingSocketsDebugOutputType\_\_Force32Bit](../wiki/steamApiEnums.steamApiEnums.ESteamNetworkingSocketsDebugOutputType#k_esteamnetworkingsocketsdebugoutputtype__force32bit)
 
 ## Enumeration members
 

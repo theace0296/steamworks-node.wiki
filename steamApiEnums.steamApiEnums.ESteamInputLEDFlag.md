@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [k\_ESteamInputLEDFlag\_RestoreUserDefault](../wiki/steamApiEnums.steamApiEnums.ESteamInputLEDFlag#k_esteaminputledflag_restoreuserdefault-1)
-- [k\_ESteamInputLEDFlag\_SetColor](../wiki/steamApiEnums.steamApiEnums.ESteamInputLEDFlag#k_esteaminputledflag_setcolor-1)
+- [k\_ESteamInputLEDFlag\_RestoreUserDefault](../wiki/steamApiEnums.steamApiEnums.ESteamInputLEDFlag#k_esteaminputledflag_restoreuserdefault)
+- [k\_ESteamInputLEDFlag\_SetColor](../wiki/steamApiEnums.steamApiEnums.ESteamInputLEDFlag#k_esteaminputledflag_setcolor)
 
 ## Enumeration members
 

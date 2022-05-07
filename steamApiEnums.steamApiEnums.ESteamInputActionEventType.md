@@ -6,8 +6,8 @@
 
 ### Enumeration members
 
-- [ESteamInputActionEventType\_AnalogAction](../wiki/steamApiEnums.steamApiEnums.ESteamInputActionEventType#esteaminputactioneventtype_analogaction-1)
-- [ESteamInputActionEventType\_DigitalAction](../wiki/steamApiEnums.steamApiEnums.ESteamInputActionEventType#esteaminputactioneventtype_digitalaction-1)
+- [ESteamInputActionEventType\_AnalogAction](../wiki/steamApiEnums.steamApiEnums.ESteamInputActionEventType#esteaminputactioneventtype_analogaction)
+- [ESteamInputActionEventType\_DigitalAction](../wiki/steamApiEnums.steamApiEnums.ESteamInputActionEventType#esteaminputactioneventtype_digitalaction)
 
 ## Enumeration members
 

@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_EControllerHapticLocation\_Both](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_both-1)
-- [k\_EControllerHapticLocation\_Left](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_left-1)
-- [k\_EControllerHapticLocation\_Right](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_right-1)
+- [k\_EControllerHapticLocation\_Both](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_both)
+- [k\_EControllerHapticLocation\_Left](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_left)
+- [k\_EControllerHapticLocation\_Right](../wiki/steamApiEnums.steamApiEnums.EControllerHapticLocation#k_econtrollerhapticlocation_right)
 
 ## Enumeration members
 

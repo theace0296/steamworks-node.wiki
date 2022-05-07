@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [k\_EWorkshopVoteAgainst](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvoteagainst-1)
-- [k\_EWorkshopVoteFor](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvotefor-1)
-- [k\_EWorkshopVoteLater](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvotelater-1)
-- [k\_EWorkshopVoteUnvoted](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvoteunvoted-1)
+- [k\_EWorkshopVoteAgainst](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvoteagainst)
+- [k\_EWorkshopVoteFor](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvotefor)
+- [k\_EWorkshopVoteLater](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvotelater)
+- [k\_EWorkshopVoteUnvoted](../wiki/steamApiEnums.steamApiEnums.EWorkshopVote#k_eworkshopvoteunvoted)
 
 ## Enumeration members
 

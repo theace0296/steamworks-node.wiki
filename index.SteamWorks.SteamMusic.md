@@ -1,20 +1,20 @@
 # Interface: SteamMusic
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamMusic
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamMusic
 
 ## Table of contents
 
 ### Properties
 
-- [BIsEnabled](../wiki/index.SteamWorks.SteamMusic#bisenabled-1)
-- [BIsPlaying](../wiki/index.SteamWorks.SteamMusic#bisplaying-1)
-- [GetPlaybackStatus](../wiki/index.SteamWorks.SteamMusic#getplaybackstatus-1)
-- [GetVolume](../wiki/index.SteamWorks.SteamMusic#getvolume-1)
-- [Pause](../wiki/index.SteamWorks.SteamMusic#pause-1)
-- [Play](../wiki/index.SteamWorks.SteamMusic#play-1)
-- [PlayNext](../wiki/index.SteamWorks.SteamMusic#playnext-1)
-- [PlayPrevious](../wiki/index.SteamWorks.SteamMusic#playprevious-1)
-- [SetVolume](../wiki/index.SteamWorks.SteamMusic#setvolume-1)
+- [BIsEnabled](../wiki/index.SteamWorks.SteamMusic#bisenabled)
+- [BIsPlaying](../wiki/index.SteamWorks.SteamMusic#bisplaying)
+- [GetPlaybackStatus](../wiki/index.SteamWorks.SteamMusic#getplaybackstatus)
+- [GetVolume](../wiki/index.SteamWorks.SteamMusic#getvolume)
+- [Pause](../wiki/index.SteamWorks.SteamMusic#pause)
+- [Play](../wiki/index.SteamWorks.SteamMusic#play)
+- [PlayNext](../wiki/index.SteamWorks.SteamMusic#playnext)
+- [PlayPrevious](../wiki/index.SteamWorks.SteamMusic#playprevious)
+- [SetVolume](../wiki/index.SteamWorks.SteamMusic#setvolume)
 
 ## Properties
 

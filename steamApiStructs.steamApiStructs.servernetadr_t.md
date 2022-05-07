@@ -6,22 +6,22 @@
 
 ### Constructors
 
-- [constructor](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#constructor-1)
+- [constructor](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#constructor)
 
 ### Properties
 
-- [GetConnectionAddressString](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getconnectionaddressstring-1)
-- [GetConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getconnectionport-1)
-- [GetIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getip-1)
-- [GetQueryAddressString](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getqueryaddressstring-1)
-- [GetQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getqueryport-1)
-- [Init](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#init-1)
-- [SetConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setconnectionport-1)
-- [SetIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setip-1)
-- [SetQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setqueryport-1)
-- [m\_unIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_unip-1)
-- [m\_usConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_usconnectionport-1)
-- [m\_usQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_usqueryport-1)
+- [GetConnectionAddressString](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getconnectionaddressstring)
+- [GetConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getconnectionport)
+- [GetIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getip)
+- [GetQueryAddressString](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getqueryaddressstring)
+- [GetQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#getqueryport)
+- [Init](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#init)
+- [SetConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setconnectionport)
+- [SetIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setip)
+- [SetQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#setqueryport)
+- [m\_unIP](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_unip)
+- [m\_usConnectionPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_usconnectionport)
+- [m\_usQueryPort](../wiki/steamApiStructs.steamApiStructs.servernetadr_t#m_usqueryport)
 
 ## Constructors
 

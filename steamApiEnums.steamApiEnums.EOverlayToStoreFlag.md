@@ -6,9 +6,9 @@
 
 ### Enumeration members
 
-- [k\_EOverlayToStoreFlag\_AddToCart](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_addtocart-1)
-- [k\_EOverlayToStoreFlag\_AddToCartAndShow](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_addtocartandshow-1)
-- [k\_EOverlayToStoreFlag\_None](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_none-1)
+- [k\_EOverlayToStoreFlag\_AddToCart](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_addtocart)
+- [k\_EOverlayToStoreFlag\_AddToCartAndShow](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_addtocartandshow)
+- [k\_EOverlayToStoreFlag\_None](../wiki/steamApiEnums.steamApiEnums.EOverlayToStoreFlag#k_eoverlaytostoreflag_none)
 
 ## Enumeration members
 

@@ -6,14 +6,14 @@
 
 ### Properties
 
-- [m\_bConnecting](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_bconnecting-1)
-- [m\_bConnectionActive](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_bconnectionactive-1)
-- [m\_bUsingRelay](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_busingrelay-1)
-- [m\_eP2PSessionError](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_ep2psessionerror-1)
-- [m\_nBytesQueuedForSend](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nbytesqueuedforsend-1)
-- [m\_nPacketsQueuedForSend](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_npacketsqueuedforsend-1)
-- [m\_nRemoteIP](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nremoteip-1)
-- [m\_nRemotePort](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nremoteport-1)
+- [m\_bConnecting](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_bconnecting)
+- [m\_bConnectionActive](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_bconnectionactive)
+- [m\_bUsingRelay](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_busingrelay)
+- [m\_eP2PSessionError](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_ep2psessionerror)
+- [m\_nBytesQueuedForSend](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nbytesqueuedforsend)
+- [m\_nPacketsQueuedForSend](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_npacketsqueuedforsend)
+- [m\_nRemoteIP](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nremoteip)
+- [m\_nRemotePort](../wiki/steamApiStructs.steamApiStructs.P2PSessionState_t#m_nremoteport)
 
 ## Properties
 

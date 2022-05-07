@@ -6,15 +6,15 @@
 
 ### Enumeration members
 
-- [k\_EFriendRelationshipBlocked](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipblocked-1)
-- [k\_EFriendRelationshipFriend](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipfriend-1)
-- [k\_EFriendRelationshipIgnored](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipignored-1)
-- [k\_EFriendRelationshipIgnoredFriend](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipignoredfriend-1)
-- [k\_EFriendRelationshipMax](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipmax-1)
-- [k\_EFriendRelationshipNone](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipnone-1)
-- [k\_EFriendRelationshipRequestInitiator](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshiprequestinitiator-1)
-- [k\_EFriendRelationshipRequestRecipient](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshiprequestrecipient-1)
-- [k\_EFriendRelationshipSuggested\_DEPRECATED](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipsuggested_deprecated-1)
+- [k\_EFriendRelationshipBlocked](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipblocked)
+- [k\_EFriendRelationshipFriend](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipfriend)
+- [k\_EFriendRelationshipIgnored](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipignored)
+- [k\_EFriendRelationshipIgnoredFriend](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipignoredfriend)
+- [k\_EFriendRelationshipMax](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipmax)
+- [k\_EFriendRelationshipNone](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipnone)
+- [k\_EFriendRelationshipRequestInitiator](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshiprequestinitiator)
+- [k\_EFriendRelationshipRequestRecipient](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshiprequestrecipient)
+- [k\_EFriendRelationshipSuggested\_DEPRECATED](../wiki/steamApiEnums.steamApiEnums.EFriendRelationship#k_efriendrelationshipsuggested_deprecated)
 
 ## Enumeration members
 

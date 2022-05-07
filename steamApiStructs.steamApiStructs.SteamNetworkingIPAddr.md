@@ -6,21 +6,21 @@
 
 ### Properties
 
-- [Clear](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#clear-1)
-- [GetFakeIPType](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#getfakeiptype-1)
-- [GetIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#getipv4-1)
-- [IsFakeIP](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isfakeip-1)
-- [IsIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isipv4-1)
-- [IsIPv6AllZeros](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isipv6allzeros-1)
-- [IsLocalHost](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#islocalhost-1)
-- [ParseString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#parsestring-1)
-- [SetIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv4-1)
-- [SetIPv6](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv6-1)
-- [SetIPv6LocalHost](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv6localhost-1)
-- [ToString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#tostring-1)
-- [k\_cchMaxString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#k_cchmaxstring-1)
-- [m\_ipv6](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#m_ipv6-1)
-- [m\_port](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#m_port-1)
+- [Clear](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#clear)
+- [GetFakeIPType](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#getfakeiptype)
+- [GetIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#getipv4)
+- [IsFakeIP](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isfakeip)
+- [IsIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isipv4)
+- [IsIPv6AllZeros](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#isipv6allzeros)
+- [IsLocalHost](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#islocalhost)
+- [ParseString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#parsestring)
+- [SetIPv4](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv4)
+- [SetIPv6](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv6)
+- [SetIPv6LocalHost](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#setipv6localhost)
+- [ToString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#tostring)
+- [k\_cchMaxString](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#k_cchmaxstring)
+- [m\_ipv6](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#m_ipv6)
+- [m\_port](../wiki/steamApiStructs.steamApiStructs.SteamNetworkingIPAddr#m_port)
 
 ## Properties
 

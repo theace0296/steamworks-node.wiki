@@ -1,25 +1,25 @@
 # Interface: Structs
 
-[index](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Structs
+[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Structs
 
 ## Table of contents
 
 ### Properties
 
-- [FriendGameInfo\_t](../wiki/index.SteamWorks.Structs#friendgameinfo_t-1)
-- [InputAnalogActionData\_t](../wiki/index.SteamWorks.Structs#inputanalogactiondata_t-1)
-- [InputDigitalActionData\_t](../wiki/index.SteamWorks.Structs#inputdigitalactiondata_t-1)
-- [InputMotionData\_t](../wiki/index.SteamWorks.Structs#inputmotiondata_t-1)
-- [LeaderboardEntry\_t](../wiki/index.SteamWorks.Structs#leaderboardentry_t-1)
-- [P2PSessionState\_t](../wiki/index.SteamWorks.Structs#p2psessionstate_t-1)
-- [SteamIPAddress\_t](../wiki/index.SteamWorks.Structs#steamipaddress_t-1)
-- [SteamInputActionEvent\_t](../wiki/index.SteamWorks.Structs#steaminputactionevent_t-1)
-- [SteamItemDetails\_t](../wiki/index.SteamWorks.Structs#steamitemdetails_t-1)
-- [SteamNetworkingIPAddrRender](../wiki/index.SteamWorks.Structs#steamnetworkingipaddrrender-1)
-- [SteamNetworkingIdentityRender](../wiki/index.SteamWorks.Structs#steamnetworkingidentityrender-1)
-- [SteamParamStringArray\_t](../wiki/index.SteamWorks.Structs#steamparamstringarray_t-1)
-- [SteamPartyBeaconLocation\_t](../wiki/index.SteamWorks.Structs#steampartybeaconlocation_t-1)
-- [SteamUGCDetails\_t](../wiki/index.SteamWorks.Structs#steamugcdetails_t-1)
+- [FriendGameInfo\_t](../wiki/index.SteamWorks.Structs#friendgameinfo_t)
+- [InputAnalogActionData\_t](../wiki/index.SteamWorks.Structs#inputanalogactiondata_t)
+- [InputDigitalActionData\_t](../wiki/index.SteamWorks.Structs#inputdigitalactiondata_t)
+- [InputMotionData\_t](../wiki/index.SteamWorks.Structs#inputmotiondata_t)
+- [LeaderboardEntry\_t](../wiki/index.SteamWorks.Structs#leaderboardentry_t)
+- [P2PSessionState\_t](../wiki/index.SteamWorks.Structs#p2psessionstate_t)
+- [SteamIPAddress\_t](../wiki/index.SteamWorks.Structs#steamipaddress_t)
+- [SteamInputActionEvent\_t](../wiki/index.SteamWorks.Structs#steaminputactionevent_t)
+- [SteamItemDetails\_t](../wiki/index.SteamWorks.Structs#steamitemdetails_t)
+- [SteamNetworkingIPAddrRender](../wiki/index.SteamWorks.Structs#steamnetworkingipaddrrender)
+- [SteamNetworkingIdentityRender](../wiki/index.SteamWorks.Structs#steamnetworkingidentityrender)
+- [SteamParamStringArray\_t](../wiki/index.SteamWorks.Structs#steamparamstringarray_t)
+- [SteamPartyBeaconLocation\_t](../wiki/index.SteamWorks.Structs#steampartybeaconlocation_t)
+- [SteamUGCDetails\_t](../wiki/index.SteamWorks.Structs#steamugcdetails_t)
 
 ## Properties
 

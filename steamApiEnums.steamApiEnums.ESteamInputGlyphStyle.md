@@ -6,11 +6,11 @@
 
 ### Enumeration members
 
-- [ESteamInputGlyphStyle\_Dark](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_dark-1)
-- [ESteamInputGlyphStyle\_Knockout](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_knockout-1)
-- [ESteamInputGlyphStyle\_Light](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_light-1)
-- [ESteamInputGlyphStyle\_NeutralColorABXY](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_neutralcolorabxy-1)
-- [ESteamInputGlyphStyle\_SolidABXY](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_solidabxy-1)
+- [ESteamInputGlyphStyle\_Dark](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_dark)
+- [ESteamInputGlyphStyle\_Knockout](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_knockout)
+- [ESteamInputGlyphStyle\_Light](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_light)
+- [ESteamInputGlyphStyle\_NeutralColorABXY](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_neutralcolorabxy)
+- [ESteamInputGlyphStyle\_SolidABXY](../wiki/steamApiEnums.steamApiEnums.ESteamInputGlyphStyle#esteaminputglyphstyle_solidabxy)
 
 ## Enumeration members
 
