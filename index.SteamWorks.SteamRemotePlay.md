@@ -1,6 +1,6 @@
 # Interface: SteamRemotePlay
 
-[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamRemotePlay
+[Steamworks](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamRemotePlay
 
 ## Table of contents
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[index.d.ts:1171](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1171)
+[index.d.ts:1171](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1171)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1172](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1172)
+[index.d.ts:1172](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1172)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1170](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1170)
+[index.d.ts:1170](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1170)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1169](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1169)
+[index.d.ts:1169](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1169)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1166](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1166)
+[index.d.ts:1166](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1166)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1167](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1167)
+[index.d.ts:1167](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1167)
 
 ___
 
@@ -138,4 +138,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:1168](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1168)
+[index.d.ts:1168](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1168)

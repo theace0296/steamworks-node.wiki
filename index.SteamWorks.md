@@ -1,6 +1,6 @@
 # Namespace: SteamWorksNamespace
 
-[Steamworks-Node](../wiki/index).SteamWorksNamespace
+[Steamworks](../wiki/index).SteamWorksNamespace
 
 ## Table of contents
 

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[steamApiEnums.d.ts:358](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L358)
+[steamApiEnums.d.ts:358](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L358)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:357](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L357)
+[steamApiEnums.d.ts:357](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L357)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:359](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L359)
+[steamApiEnums.d.ts:359](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L359)

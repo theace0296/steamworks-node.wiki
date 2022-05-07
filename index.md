@@ -1,4 +1,4 @@
-# Module: Steamworks-Node
+# Module: Steamworks
 
 ## Table of contents
 

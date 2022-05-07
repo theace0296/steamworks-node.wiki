@@ -1,6 +1,6 @@
 # Interface: Structs
 
-[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Structs
+[Steamworks](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).Structs
 
 ## Table of contents
 
@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[index.d.ts:274](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L274)
+[index.d.ts:274](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L274)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:281](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L281)
+[index.d.ts:281](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L281)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:282](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L282)
+[index.d.ts:282](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L282)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:283](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L283)
+[index.d.ts:283](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L283)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:276](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L276)
+[index.d.ts:276](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L276)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:277](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L277)
+[index.d.ts:277](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L277)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:273](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L273)
+[index.d.ts:273](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L273)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:284](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L284)
+[index.d.ts:284](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L284)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:280](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L280)
+[index.d.ts:280](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L280)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:286](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L286)
+[index.d.ts:286](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L286)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:285](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L285)
+[index.d.ts:285](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L285)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:278](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L278)
+[index.d.ts:278](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L278)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:275](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L275)
+[index.d.ts:275](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L275)
 
 ___
 
@@ -175,4 +175,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:279](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L279)
+[index.d.ts:279](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L279)

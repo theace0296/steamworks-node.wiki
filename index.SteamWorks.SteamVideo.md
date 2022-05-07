@@ -1,6 +1,6 @@
 # Interface: SteamVideo
 
-[Steamworks-Node](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamVideo
+[Steamworks](../wiki/index).[SteamWorksNamespace](../wiki/index.SteamWorks).SteamVideo
 
 ## Table of contents
 
@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[index.d.ts:1105](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1105)
+[index.d.ts:1105](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1105)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1106](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1106)
+[index.d.ts:1106](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1106)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1103](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1103)
+[index.d.ts:1103](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1103)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:1104](https://github.com/theace0296/steamworks-node/blob/1cb8b90/index.d.ts#L1104)
+[index.d.ts:1104](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L1104)

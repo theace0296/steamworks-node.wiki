@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[steamApiStructs.d.ts:85](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L85)
+[steamApiStructs.d.ts:85](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L85)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:84](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L84)
+[steamApiStructs.d.ts:84](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L84)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:87](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L87)
+[steamApiStructs.d.ts:87](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L87)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:86](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L86)
+[steamApiStructs.d.ts:86](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L86)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:88](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L88)
+[steamApiStructs.d.ts:88](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L88)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:89](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L89)
+[steamApiStructs.d.ts:89](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L89)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:90](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L90)
+[steamApiStructs.d.ts:90](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L90)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:91](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L91)
+[steamApiStructs.d.ts:91](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L91)

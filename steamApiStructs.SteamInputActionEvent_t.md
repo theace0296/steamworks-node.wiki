@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[steamApiStructs.d.ts:122](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L122)
+[steamApiStructs.d.ts:122](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L122)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:120](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L120)
+[steamApiStructs.d.ts:120](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L120)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:121](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiStructs.d.ts#L121)
+[steamApiStructs.d.ts:121](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L121)

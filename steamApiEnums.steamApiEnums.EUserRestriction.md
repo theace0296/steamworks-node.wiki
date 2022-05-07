@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[steamApiEnums.d.ts:410](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L410)
+[steamApiEnums.d.ts:410](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L410)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:414](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L414)
+[steamApiEnums.d.ts:414](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L414)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:412](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L412)
+[steamApiEnums.d.ts:412](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L412)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:408](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L408)
+[steamApiEnums.d.ts:408](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L408)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:413](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L413)
+[steamApiEnums.d.ts:413](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L413)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:415](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L415)
+[steamApiEnums.d.ts:415](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L415)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:409](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L409)
+[steamApiEnums.d.ts:409](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L409)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:411](https://github.com/theace0296/steamworks-node/blob/1cb8b90/steamApiEnums.d.ts#L411)
+[steamApiEnums.d.ts:411](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L411)

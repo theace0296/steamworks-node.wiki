@@ -1,10 +1,10 @@
-## Steamworks-Node - v1.0.0
+## Steamworks - v1.0.0
 
 - [Home](../wiki/Home)
 
 ### Modules
 
-- [Steamworks-Node](../wiki/index)
+- [Steamworks](../wiki/index)
 - [steamApiEnums](../wiki/steamApiEnums)
 - [steamApiStructs](../wiki/steamApiStructs)
 
