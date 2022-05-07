@@ -1,0 +1,9 @@
+.vs
+.vscode
+bin
+build
+node_modules
+sdk
+steam
+swig
+wiki
