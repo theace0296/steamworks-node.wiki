@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[index.d.ts:826](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L826)
+[index.d.ts:826](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L826)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:827](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L827)
+[index.d.ts:827](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L827)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:828](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L828)
+[index.d.ts:828](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L828)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:834](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L834)
+[index.d.ts:834](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L834)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:830](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L830)
+[index.d.ts:830](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L830)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:829](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L829)
+[index.d.ts:829](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L829)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:832](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L832)
+[index.d.ts:832](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L832)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:831](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L831)
+[index.d.ts:831](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L831)
 
 ___
 
@@ -176,4 +176,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:833](https://github.com/theace0296/steamworks-node/blob/ec59a72/index.d.ts#L833)
+[index.d.ts:833](https://github.com/theace0296/steamworks-node/blob/1a0acbd/index.d.ts#L833)

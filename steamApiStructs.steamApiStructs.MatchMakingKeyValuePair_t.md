@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[steamApiStructs.d.ts:22](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L22)
+[steamApiStructs.d.ts:22](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L22)
 
 ## Properties
 
@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[steamApiStructs.d.ts:20](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L20)
+[steamApiStructs.d.ts:20](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L20)
 
 ___
 
@@ -41,4 +41,4 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:21](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L21)
+[steamApiStructs.d.ts:21](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L21)

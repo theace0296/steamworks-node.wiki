@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[steamApiStructs.d.ts:139](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L139)
+[steamApiStructs.d.ts:139](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L139)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:138](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L138)
+[steamApiStructs.d.ts:138](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L138)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:140](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L140)
+[steamApiStructs.d.ts:140](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L140)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:128](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L128)
+[steamApiStructs.d.ts:128](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L128)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:127](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L127)
+[steamApiStructs.d.ts:127](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L127)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:137](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L137)
+[steamApiStructs.d.ts:137](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L137)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:150](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L150)
+[steamApiStructs.d.ts:150](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L150)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:142](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L142)
+[steamApiStructs.d.ts:142](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L142)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:143](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L143)
+[steamApiStructs.d.ts:143](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L143)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:130](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L130)
+[steamApiStructs.d.ts:130](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L130)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:129](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L129)
+[steamApiStructs.d.ts:129](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L129)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:145](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L145)
+[steamApiStructs.d.ts:145](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L145)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:146](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L146)
+[steamApiStructs.d.ts:146](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L146)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:126](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L126)
+[steamApiStructs.d.ts:126](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L126)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:144](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L144)
+[steamApiStructs.d.ts:144](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L144)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:132](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L132)
+[steamApiStructs.d.ts:132](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L132)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:141](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L141)
+[steamApiStructs.d.ts:141](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L141)
 
 ___
 
@@ -211,7 +211,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:131](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L131)
+[steamApiStructs.d.ts:131](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L131)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:147](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L147)
+[steamApiStructs.d.ts:147](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L147)
 
 ___
 
@@ -231,7 +231,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:136](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L136)
+[steamApiStructs.d.ts:136](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L136)
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:134](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L134)
+[steamApiStructs.d.ts:134](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L134)
 
 ___
 
@@ -251,7 +251,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:135](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L135)
+[steamApiStructs.d.ts:135](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L135)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:133](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L133)
+[steamApiStructs.d.ts:133](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L133)
 
 ___
 
@@ -271,7 +271,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:151](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L151)
+[steamApiStructs.d.ts:151](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L151)
 
 ___
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:149](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L149)
+[steamApiStructs.d.ts:149](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L149)
 
 ___
 
@@ -291,4 +291,4 @@ ___
 
 #### Defined in
 
-[steamApiStructs.d.ts:148](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiStructs.d.ts#L148)
+[steamApiStructs.d.ts:148](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiStructs.d.ts#L148)

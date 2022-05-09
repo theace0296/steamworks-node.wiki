@@ -1,3 +1,4 @@
+![npm](https://img.shields.io/npm/v/@theace0296/steamworks?label=%40theace0296%2Fsteamworks)  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/theace0296/steamworks-node)
 # @theace0296/steamworks
 A wrapper library to call the Steamworks API from nodeJS.
 
@@ -10,8 +11,11 @@ After installing, run the initialization script:
 ```
 npx steamworks-init
 ```
+This step will authenticate and download the Steamworks SDK, if you already have the Steamworks SDK on your computer, you can set the `STEAMWORKS_SDK_PATH` environment variable to the location of the Steamworks SDK. 
 
-# Usage
+# [Docs](https://github.com/theace0296/steamworks-node/wiki)
+
+# Basic Usage
 ```js
 const steamworks = require('@theace0296/steamworks');
 // The constructor of steamworks's default export calls the Steam API Init function.
@@ -44,6 +48,3 @@ const {
   console.error('Steamworks API failed to Initialize!');
 })();
 ```
-
-# Call Result and Callback Functions
-Functions listed as 'Call Results' or 'Callbacks' in the Steam API docs return a Promise whose resolved value is the corresponding result.

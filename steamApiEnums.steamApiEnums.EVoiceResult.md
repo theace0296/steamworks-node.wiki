@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[steamApiEnums.d.ts:148](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L148)
+[steamApiEnums.d.ts:148](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L148)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:149](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L149)
+[steamApiEnums.d.ts:149](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L149)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:147](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L147)
+[steamApiEnums.d.ts:147](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L147)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:145](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L145)
+[steamApiEnums.d.ts:145](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L145)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:146](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L146)
+[steamApiEnums.d.ts:146](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L146)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:144](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L144)
+[steamApiEnums.d.ts:144](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L144)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:153](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L153)
+[steamApiEnums.d.ts:153](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L153)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:152](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L152)
+[steamApiEnums.d.ts:152](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L152)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:150](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L150)
+[steamApiEnums.d.ts:150](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L150)
 
 ___
 
@@ -115,4 +115,4 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:151](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L151)
+[steamApiEnums.d.ts:151](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L151)

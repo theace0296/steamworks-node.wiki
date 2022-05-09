@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[steamApiEnums.d.ts:522](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L522)
+[steamApiEnums.d.ts:522](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L522)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:520](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L520)
+[steamApiEnums.d.ts:520](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L520)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:518](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L518)
+[steamApiEnums.d.ts:518](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L518)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:521](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L521)
+[steamApiEnums.d.ts:521](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L521)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[steamApiEnums.d.ts:519](https://github.com/theace0296/steamworks-node/blob/ec59a72/steamApiEnums.d.ts#L519)
+[steamApiEnums.d.ts:519](https://github.com/theace0296/steamworks-node/blob/1a0acbd/steamApiEnums.d.ts#L519)
