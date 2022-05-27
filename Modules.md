@@ -2,8 +2,10 @@
 
 ## Table of contents
 
-### Modules
+### Namespaces
 
-- [Steamworks](../wiki/index)
-- [steamApiEnums](../wiki/steamApiEnums)
-- [steamApiStructs](../wiki/steamApiStructs)
+- [SteamWorksNamespace](../wiki/SteamWorks)
+
+### Classes
+
+- [Steamworks](../wiki/Steamworks)
