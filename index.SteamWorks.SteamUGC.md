@@ -1532,17 +1532,16 @@ ___
 
 ### StartPlaytimeTracking
 
-• **StartPlaytimeTracking**: (`pvecPublishedFileID`: `number`[], `unNumPublishedFileIDs`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
+• **StartPlaytimeTracking**: (`unNumPublishedFileIDs`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
 
 #### Type declaration
 
-▸ (`pvecPublishedFileID`, `unNumPublishedFileIDs`): `Promise`<{ `m_eResult`: `EResult`  }\>
+▸ (`unNumPublishedFileIDs`): `Promise`<{ `m_eResult`: `EResult`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `pvecPublishedFileID` | `number`[] |
 | `unNumPublishedFileIDs` | `number` |
 
 ##### Returns
@@ -1557,17 +1556,16 @@ ___
 
 ### StopPlaytimeTracking
 
-• **StopPlaytimeTracking**: (`pvecPublishedFileID`: `number`[], `unNumPublishedFileIDs`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
+• **StopPlaytimeTracking**: (`unNumPublishedFileIDs`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
 
 #### Type declaration
 
-▸ (`pvecPublishedFileID`, `unNumPublishedFileIDs`): `Promise`<{ `m_eResult`: `EResult`  }\>
+▸ (`unNumPublishedFileIDs`): `Promise`<{ `m_eResult`: `EResult`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `pvecPublishedFileID` | `number`[] |
 | `unNumPublishedFileIDs` | `number` |
 
 ##### Returns

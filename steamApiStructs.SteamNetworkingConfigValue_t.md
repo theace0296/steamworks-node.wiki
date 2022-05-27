@@ -94,7 +94,7 @@ ___
 
 ### SetPtr
 
-• **SetPtr**: (`eVal`: `ESteamNetworkingConfigValue`, `data`: `undefined`) => `undefined`
+• **SetPtr**: (`eVal`: `ESteamNetworkingConfigValue`, `data`: `unknown`) => `undefined`
 
 #### Type declaration
 
@@ -105,7 +105,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `eVal` | `ESteamNetworkingConfigValue` |
-| `data` | `undefined` |
+| `data` | `unknown` |
 
 ##### Returns
 
@@ -119,7 +119,7 @@ ___
 
 ### SetString
 
-• **SetString**: (`eVal`: `ESteamNetworkingConfigValue`, `data`: `unknown`) => `undefined`
+• **SetString**: (`eVal`: `ESteamNetworkingConfigValue`, `data`: `string`) => `undefined`
 
 #### Type declaration
 
@@ -130,7 +130,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `eVal` | `ESteamNetworkingConfigValue` |
-| `data` | `unknown` |
+| `data` | `string` |
 
 ##### Returns
 

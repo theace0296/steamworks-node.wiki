@@ -302,7 +302,7 @@ ___
 
 ### ParseString
 
-• **ParseString**: (`pszStr`: `unknown`) => `boolean`
+• **ParseString**: (`pszStr`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -312,7 +312,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pszStr` | `unknown` |
+| `pszStr` | `string` |
 
 ##### Returns
 
@@ -351,7 +351,7 @@ ___
 
 ### SetGenericString
 
-• **SetGenericString**: (`pszString`: `unknown`) => `boolean`
+• **SetGenericString**: (`pszString`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -361,7 +361,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pszString` | `unknown` |
+| `pszString` | `string` |
 
 ##### Returns
 
@@ -538,7 +538,7 @@ ___
 
 ### SetXboxPairwiseID
 
-• **SetXboxPairwiseID**: (`pszString`: `unknown`) => `boolean`
+• **SetXboxPairwiseID**: (`pszString`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -548,7 +548,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pszString` | `unknown` |
+| `pszString` | `string` |
 
 ##### Returns
 

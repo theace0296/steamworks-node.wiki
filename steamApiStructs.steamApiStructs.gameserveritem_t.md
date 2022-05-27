@@ -63,7 +63,7 @@ ___
 
 ### SetName
 
-• **SetName**: (`pName`: `unknown`) => `undefined`
+• **SetName**: (`pName`: `string`) => `undefined`
 
 #### Type declaration
 
@@ -73,7 +73,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pName` | `unknown` |
+| `pName` | `string` |
 
 ##### Returns
 

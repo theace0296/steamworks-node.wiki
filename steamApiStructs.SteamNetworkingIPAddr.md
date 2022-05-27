@@ -152,7 +152,7 @@ ___
 
 ### ParseString
 
-• **ParseString**: (`pszStr`: `unknown`) => `boolean`
+• **ParseString**: (`pszStr`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -162,7 +162,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pszStr` | `unknown` |
+| `pszStr` | `string` |
 
 ##### Returns
 
@@ -201,7 +201,7 @@ ___
 
 ### SetIPv6
 
-• **SetIPv6**: (`ipv6`: `number`, `nPort`: `number`) => `undefined`
+• **SetIPv6**: (`ipv6`: `unknown`, `nPort`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -211,7 +211,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ipv6` | `number` |
+| `ipv6` | `unknown` |
 | `nPort` | `number` |
 
 ##### Returns
