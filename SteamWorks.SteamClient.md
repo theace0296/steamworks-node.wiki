@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[index.d.ts:1963](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1963)
+[index.d.ts:1988](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1988)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1984](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1984)
+[index.d.ts:2009](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2009)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1964](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1964)
+[index.d.ts:1989](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1989)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1965](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1965)
+[index.d.ts:1990](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1990)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1962](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1962)
+[index.d.ts:1987](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1987)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1982](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1982)
+[index.d.ts:2007](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2007)
 
 ___
 
@@ -194,7 +194,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1988](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1988)
+[index.d.ts:2013](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2013)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1977](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1977)
+[index.d.ts:2002](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2002)
 
 ___
 
@@ -246,7 +246,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1986](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1986)
+[index.d.ts:2011](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2011)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1970](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1970)
+[index.d.ts:1995](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1995)
 
 ___
 
@@ -298,7 +298,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1981](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1981)
+[index.d.ts:2006](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2006)
 
 ___
 
@@ -324,7 +324,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1968](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1968)
+[index.d.ts:1993](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1993)
 
 ___
 
@@ -350,7 +350,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1976](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1976)
+[index.d.ts:2001](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2001)
 
 ___
 
@@ -376,7 +376,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1974](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1974)
+[index.d.ts:1999](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1999)
 
 ___
 
@@ -402,7 +402,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1991](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1991)
+[index.d.ts:2016](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2016)
 
 ___
 
@@ -428,7 +428,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1985](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1985)
+[index.d.ts:2010](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2010)
 
 ___
 
@@ -454,7 +454,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1995](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1995)
+[index.d.ts:2020](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2020)
 
 ___
 
@@ -480,7 +480,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1992](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1992)
+[index.d.ts:2017](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2017)
 
 ___
 
@@ -506,7 +506,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1972](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1972)
+[index.d.ts:1997](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1997)
 
 ___
 
@@ -532,7 +532,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1973](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1973)
+[index.d.ts:1998](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1998)
 
 ___
 
@@ -558,7 +558,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1989](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1989)
+[index.d.ts:2014](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2014)
 
 ___
 
@@ -584,7 +584,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1990](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1990)
+[index.d.ts:2015](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2015)
 
 ___
 
@@ -610,7 +610,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1978](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1978)
+[index.d.ts:2003](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2003)
 
 ___
 
@@ -636,7 +636,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1994](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1994)
+[index.d.ts:2019](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2019)
 
 ___
 
@@ -662,7 +662,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1996](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1996)
+[index.d.ts:2021](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2021)
 
 ___
 
@@ -688,7 +688,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1997](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1997)
+[index.d.ts:2022](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2022)
 
 ___
 
@@ -714,7 +714,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1979](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1979)
+[index.d.ts:2004](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2004)
 
 ___
 
@@ -740,7 +740,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1980](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1980)
+[index.d.ts:2005](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2005)
 
 ___
 
@@ -766,7 +766,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1987](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1987)
+[index.d.ts:2012](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2012)
 
 ___
 
@@ -792,7 +792,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1967](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1967)
+[index.d.ts:1992](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1992)
 
 ___
 
@@ -818,7 +818,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1975](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1975)
+[index.d.ts:2000](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2000)
 
 ___
 
@@ -843,7 +843,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1971](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1971)
+[index.d.ts:1996](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1996)
 
 ___
 
@@ -869,7 +869,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1993](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1993)
+[index.d.ts:2018](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2018)
 
 ___
 
@@ -894,7 +894,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1966](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1966)
+[index.d.ts:1991](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1991)
 
 ___
 
@@ -919,7 +919,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:1969](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1969)
+[index.d.ts:1994](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L1994)
 
 ___
 
@@ -943,4 +943,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:1983](https://github.com/theace0296/steamworks-node/blob/89c5658/index.d.ts#L1983)
+[index.d.ts:2008](https://github.com/theace0296/steamworks-node/blob/d8e9325/index.d.ts#L2008)
