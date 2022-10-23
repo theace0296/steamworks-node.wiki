@@ -23,7 +23,7 @@
 
 ### CancelReservation
 
-• **CancelReservation**: (`ulBeacon`: `number`, `steamIDUser`: `unknown`) => `undefined`
+• **CancelReservation**: (`ulBeacon`: `bigint`, `steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -33,8 +33,8 @@
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeacon` | `number` |
-| `steamIDUser` | `unknown` |
+| `ulBeacon` | `bigint` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -42,13 +42,13 @@
 
 #### Defined in
 
-[index.d.ts:2353](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2353)
+[index.d.ts:2377](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2377)
 
 ___
 
 ### ChangeNumOpenSlots
 
-• **ChangeNumOpenSlots**: (`ulBeacon`: `number`, `unOpenSlots`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
+• **ChangeNumOpenSlots**: (`ulBeacon`: `bigint`, `unOpenSlots`: `number`) => `Promise`<{ `m_eResult`: `EResult`  }\>
 
 #### Type declaration
 
@@ -58,7 +58,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeacon` | `number` |
+| `ulBeacon` | `bigint` |
 | `unOpenSlots` | `number` |
 
 ##### Returns
@@ -67,17 +67,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2354](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2354)
+[index.d.ts:2378](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2378)
 
 ___
 
 ### CreateBeacon
 
-• **CreateBeacon**: (`unOpenSlots`: `number`, `pBeaconLocation`: `SteamPartyBeaconLocation_t`, `pchConnectString`: `string`, `pchMetadata`: `string`) => `Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `number`  }\>
+• **CreateBeacon**: (`unOpenSlots`: `number`, `pBeaconLocation`: `SteamPartyBeaconLocation_t`, `pchConnectString`: `string`, `pchMetadata`: `string`) => `Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unOpenSlots`, `pBeaconLocation`, `pchConnectString`, `pchMetadata`): `Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `number`  }\>
+▸ (`unOpenSlots`, `pBeaconLocation`, `pchConnectString`, `pchMetadata`): `Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `bigint`  }\>
 
 ##### Parameters
 
@@ -90,17 +90,17 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_ulBeaconID`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2351](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2351)
+[index.d.ts:2375](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2375)
 
 ___
 
 ### DestroyBeacon
 
-• **DestroyBeacon**: (`ulBeacon`: `number`) => `boolean`
+• **DestroyBeacon**: (`ulBeacon`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -110,7 +110,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeacon` | `number` |
+| `ulBeacon` | `bigint` |
 
 ##### Returns
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2355](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2355)
+[index.d.ts:2379](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2379)
 
 ___
 
@@ -143,17 +143,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2350](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2350)
+[index.d.ts:2374](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2374)
 
 ___
 
 ### GetBeaconByIndex
 
-• **GetBeaconByIndex**: (`unIndex`: `number`) => `number`
+• **GetBeaconByIndex**: (`unIndex`: `number`) => `bigint`
 
 #### Type declaration
 
-▸ (`unIndex`): `number`
+▸ (`unIndex`): `bigint`
 
 ##### Parameters
 
@@ -163,17 +163,17 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2346](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2346)
+[index.d.ts:2370](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2370)
 
 ___
 
 ### GetBeaconDetails
 
-• **GetBeaconDetails**: (`ulBeaconID`: `number`, `pSteamIDBeaconOwner`: `unknown`, `pLocation`: `SteamPartyBeaconLocation_t`, `pchMetadata`: `string`, `cchMetadata`: `number`) => `boolean`
+• **GetBeaconDetails**: (`ulBeaconID`: `bigint`, `pSteamIDBeaconOwner`: `unknown`, `pLocation`: `SteamPartyBeaconLocation_t`, `pchMetadata`: `string`, `cchMetadata`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -183,7 +183,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeaconID` | `number` |
+| `ulBeaconID` | `bigint` |
 | `pSteamIDBeaconOwner` | `unknown` |
 | `pLocation` | `SteamPartyBeaconLocation_t` |
 | `pchMetadata` | `string` |
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2347](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2347)
+[index.d.ts:2371](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2371)
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2356](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2356)
+[index.d.ts:2380](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2380)
 
 ___
 
@@ -240,7 +240,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2345](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2345)
+[index.d.ts:2369](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2369)
 
 ___
 
@@ -264,37 +264,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2349](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2349)
+[index.d.ts:2373](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2373)
 
 ___
 
 ### JoinParty
 
-• **JoinParty**: (`ulBeaconID`: `number`) => `Promise`<{ `m_SteamIDBeaconOwner`: `unknown` ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `number`  }\>
+• **JoinParty**: (`ulBeaconID`: `bigint`) => `Promise`<{ `m_SteamIDBeaconOwner`: [`CSteamID`](../wiki/SteamWorks.CSteamID) ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`ulBeaconID`): `Promise`<{ `m_SteamIDBeaconOwner`: `unknown` ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `number`  }\>
+▸ (`ulBeaconID`): `Promise`<{ `m_SteamIDBeaconOwner`: [`CSteamID`](../wiki/SteamWorks.CSteamID) ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeaconID` | `number` |
+| `ulBeaconID` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_SteamIDBeaconOwner`: `unknown` ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `number`  }\>
+`Promise`<{ `m_SteamIDBeaconOwner`: [`CSteamID`](../wiki/SteamWorks.CSteamID) ; `m_eResult`: `EResult` ; `m_rgchConnectString`: `string` ; `m_ulBeaconID`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2348](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2348)
+[index.d.ts:2372](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2372)
 
 ___
 
 ### OnReservationCompleted
 
-• **OnReservationCompleted**: (`ulBeacon`: `number`, `steamIDUser`: `unknown`) => `undefined`
+• **OnReservationCompleted**: (`ulBeacon`: `bigint`, `steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -304,8 +304,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ulBeacon` | `number` |
-| `steamIDUser` | `unknown` |
+| `ulBeacon` | `bigint` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -313,4 +313,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2352](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2352)
+[index.d.ts:2376](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2376)

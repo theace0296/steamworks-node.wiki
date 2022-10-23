@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[index.d.ts:2780](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2780)
+[index.d.ts:2804](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2804)
 
 ___
 
@@ -91,13 +91,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2781](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2781)
+[index.d.ts:2805](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2805)
 
 ___
 
 ### CheckResultSteamID
 
-• **CheckResultSteamID**: (`resultHandle`: `number`, `steamIDExpected`: `unknown`) => `boolean`
+• **CheckResultSteamID**: (`resultHandle`: `number`, `steamIDExpected`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -108,7 +108,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `resultHandle` | `number` |
-| `steamIDExpected` | `unknown` |
+| `steamIDExpected` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -116,13 +116,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2772](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2772)
+[index.d.ts:2796](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2796)
 
 ___
 
 ### ConsumeItem
 
-• **ConsumeItem**: (`pResultHandle`: `unknown`, `itemConsume`: `number`, `unQuantity`: `number`) => `boolean`
+• **ConsumeItem**: (`pResultHandle`: `unknown`, `itemConsume`: `bigint`, `unQuantity`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -133,7 +133,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pResultHandle` | `unknown` |
-| `itemConsume` | `number` |
+| `itemConsume` | `bigint` |
 | `unQuantity` | `number` |
 
 ##### Returns
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2782](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2782)
+[index.d.ts:2806](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2806)
 
 ___
 
@@ -169,7 +169,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2777](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2777)
+[index.d.ts:2801](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2801)
 
 ___
 
@@ -193,7 +193,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2773](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2773)
+[index.d.ts:2797](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2797)
 
 ___
 
@@ -223,7 +223,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2783](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2783)
+[index.d.ts:2807](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2807)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2778](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2778)
+[index.d.ts:2802](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2802)
 
 ___
 
@@ -274,13 +274,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2774](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2774)
+[index.d.ts:2798](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2798)
 
 ___
 
 ### GetEligiblePromoItemDefinitionIDs
 
-• **GetEligiblePromoItemDefinitionIDs**: (`steamID`: `unknown`, `pItemDefIDs`: `unknown`, `punItemDefIDsArraySize`: `number`) => `boolean`
+• **GetEligiblePromoItemDefinitionIDs**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pItemDefIDs`: `unknown`, `punItemDefIDsArraySize`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -290,7 +290,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pItemDefIDs` | `unknown` |
 | `punItemDefIDsArraySize` | `number` |
 
@@ -300,7 +300,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2792](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2792)
+[index.d.ts:2816](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2816)
 
 ___
 
@@ -325,7 +325,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2789](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2789)
+[index.d.ts:2813](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2813)
 
 ___
 
@@ -352,13 +352,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2790](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2790)
+[index.d.ts:2814](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2814)
 
 ___
 
 ### GetItemPrice
 
-• **GetItemPrice**: (`iDefinition`: `number`, `pCurrentPrice`: `number`, `pBasePrice`: `number`) => `boolean`
+• **GetItemPrice**: (`iDefinition`: `number`, `pCurrentPrice`: `bigint`, `pBasePrice`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -369,8 +369,8 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `iDefinition` | `number` |
-| `pCurrentPrice` | `number` |
-| `pBasePrice` | `number` |
+| `pCurrentPrice` | `bigint` |
+| `pBasePrice` | `bigint` |
 
 ##### Returns
 
@@ -378,7 +378,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2797](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2797)
+[index.d.ts:2821](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2821)
 
 ___
 
@@ -404,13 +404,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2775](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2775)
+[index.d.ts:2799](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2799)
 
 ___
 
 ### GetItemsWithPrices
 
-• **GetItemsWithPrices**: (`pArrayItemDefs`: `unknown`, `pCurrentPrices`: `number`, `pBasePrices`: `number`, `unArrayLength`: `number`) => `boolean`
+• **GetItemsWithPrices**: (`pArrayItemDefs`: `unknown`, `pCurrentPrices`: `bigint`, `pBasePrices`: `bigint`, `unArrayLength`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -421,8 +421,8 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pArrayItemDefs` | `unknown` |
-| `pCurrentPrices` | `number` |
-| `pBasePrices` | `number` |
+| `pCurrentPrices` | `bigint` |
+| `pBasePrices` | `bigint` |
 | `unArrayLength` | `number` |
 
 ##### Returns
@@ -431,7 +431,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2796](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2796)
+[index.d.ts:2820](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2820)
 
 ___
 
@@ -449,7 +449,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2795](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2795)
+[index.d.ts:2819](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2819)
 
 ___
 
@@ -477,7 +477,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2770](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2770)
+[index.d.ts:2794](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2794)
 
 ___
 
@@ -503,7 +503,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2769](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2769)
+[index.d.ts:2793](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2793)
 
 ___
 
@@ -527,7 +527,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2768](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2768)
+[index.d.ts:2792](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2792)
 
 ___
 
@@ -551,7 +551,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2771](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2771)
+[index.d.ts:2795](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2795)
 
 ___
 
@@ -575,7 +575,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2779](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2779)
+[index.d.ts:2803](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2803)
 
 ___
 
@@ -600,7 +600,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2802](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2802)
+[index.d.ts:2826](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2826)
 
 ___
 
@@ -618,13 +618,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2788](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2788)
+[index.d.ts:2812](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2812)
 
 ___
 
 ### RemoveProperty
 
-• **RemoveProperty**: (`handle`: `number`, `nItemID`: `number`, `pchPropertyName`: `string`) => `boolean`
+• **RemoveProperty**: (`handle`: `bigint`, `nItemID`: `bigint`, `pchPropertyName`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -634,8 +634,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handle` | `number` |
-| `nItemID` | `number` |
+| `handle` | `bigint` |
+| `nItemID` | `bigint` |
 | `pchPropertyName` | `string` |
 
 ##### Returns
@@ -644,31 +644,31 @@ ___
 
 #### Defined in
 
-[index.d.ts:2799](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2799)
+[index.d.ts:2823](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2823)
 
 ___
 
 ### RequestEligiblePromoItemDefinitionsIDs
 
-• **RequestEligiblePromoItemDefinitionsIDs**: (`steamID`: `unknown`) => `Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: `unknown`  }\>
+• **RequestEligiblePromoItemDefinitionsIDs**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamID`): `Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: `unknown`  }\>
+▸ (`steamID`): `Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: `unknown`  }\>
+`Promise`<{ `m_bCachedData`: `boolean` ; `m_numEligiblePromoItemDefs`: `number` ; `m_result`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2791](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2791)
+[index.d.ts:2815](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2815)
 
 ___
 
@@ -686,7 +686,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2794](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2794)
+[index.d.ts:2818](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2818)
 
 ___
 
@@ -704,7 +704,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2785](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2785)
+[index.d.ts:2809](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2809)
 
 ___
 
@@ -730,13 +730,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2776](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2776)
+[index.d.ts:2800](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2800)
 
 ___
 
 ### SetProperty
 
-• **SetProperty**: (`handle`: `number`, `nItemID`: `number`, `pchPropertyName`: `string`, `pchPropertyValue`: `string`) => `boolean`
+• **SetProperty**: (`handle`: `bigint`, `nItemID`: `bigint`, `pchPropertyName`: `string`, `pchPropertyValue`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -746,8 +746,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handle` | `number` |
-| `nItemID` | `number` |
+| `handle` | `bigint` |
+| `nItemID` | `bigint` |
 | `pchPropertyName` | `string` |
 | `pchPropertyValue` | `string` |
 
@@ -757,17 +757,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2800](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2800)
+[index.d.ts:2824](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2824)
 
 ___
 
 ### StartPurchase
 
-• **StartPurchase**: (`pArrayItemDefs`: `unknown`, `punArrayQuantity`: `number`, `unArrayLength`: `number`) => `Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `number` ; `m_ulTransID`: `number`  }\>
+• **StartPurchase**: (`pArrayItemDefs`: `unknown`, `punArrayQuantity`: `number`, `unArrayLength`: `number`) => `Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `bigint` ; `m_ulTransID`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`pArrayItemDefs`, `punArrayQuantity`, `unArrayLength`): `Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `number` ; `m_ulTransID`: `number`  }\>
+▸ (`pArrayItemDefs`, `punArrayQuantity`, `unArrayLength`): `Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `bigint` ; `m_ulTransID`: `bigint`  }\>
 
 ##### Parameters
 
@@ -779,35 +779,35 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `number` ; `m_ulTransID`: `number`  }\>
+`Promise`<{ `m_result`: `EResult` ; `m_ulOrderID`: `bigint` ; `m_ulTransID`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2793](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2793)
+[index.d.ts:2817](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2817)
 
 ___
 
 ### StartUpdateProperties
 
-• **StartUpdateProperties**: () => `number`
+• **StartUpdateProperties**: () => `bigint`
 
 #### Type declaration
 
-▸ (): `number`
+▸ (): `bigint`
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2798](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2798)
+[index.d.ts:2822](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2822)
 
 ___
 
 ### SubmitUpdateProperties
 
-• **SubmitUpdateProperties**: (`handle`: `number`, `pResultHandle`: `unknown`) => `boolean`
+• **SubmitUpdateProperties**: (`handle`: `bigint`, `pResultHandle`: `unknown`) => `boolean`
 
 #### Type declaration
 
@@ -817,7 +817,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handle` | `number` |
+| `handle` | `bigint` |
 | `pResultHandle` | `unknown` |
 
 ##### Returns
@@ -826,13 +826,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2801](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2801)
+[index.d.ts:2825](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2825)
 
 ___
 
 ### TradeItems
 
-• **TradeItems**: (`pResultHandle`: `unknown`, `steamIDTradePartner`: `unknown`, `pArrayGive`: `unknown`, `pArrayGiveQuantity`: `number`, `nArrayGiveLength`: `number`, `pArrayGet`: `unknown`, `pArrayGetQuantity`: `number`, `nArrayGetLength`: `number`) => `boolean`
+• **TradeItems**: (`pResultHandle`: `unknown`, `steamIDTradePartner`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pArrayGive`: `unknown`, `pArrayGiveQuantity`: `number`, `nArrayGiveLength`: `number`, `pArrayGet`: `unknown`, `pArrayGetQuantity`: `number`, `nArrayGetLength`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -843,7 +843,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pResultHandle` | `unknown` |
-| `steamIDTradePartner` | `unknown` |
+| `steamIDTradePartner` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pArrayGive` | `unknown` |
 | `pArrayGiveQuantity` | `number` |
 | `nArrayGiveLength` | `number` |
@@ -857,13 +857,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2787](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2787)
+[index.d.ts:2811](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2811)
 
 ___
 
 ### TransferItemQuantity
 
-• **TransferItemQuantity**: (`pResultHandle`: `unknown`, `itemIdSource`: `number`, `unQuantity`: `number`, `itemIdDest`: `number`) => `boolean`
+• **TransferItemQuantity**: (`pResultHandle`: `unknown`, `itemIdSource`: `bigint`, `unQuantity`: `number`, `itemIdDest`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -874,9 +874,9 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pResultHandle` | `unknown` |
-| `itemIdSource` | `number` |
+| `itemIdSource` | `bigint` |
 | `unQuantity` | `number` |
-| `itemIdDest` | `number` |
+| `itemIdDest` | `bigint` |
 
 ##### Returns
 
@@ -884,7 +884,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2784](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2784)
+[index.d.ts:2808](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2808)
 
 ___
 
@@ -909,4 +909,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2786](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2786)
+[index.d.ts:2810](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2810)

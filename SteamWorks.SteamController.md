@@ -45,7 +45,7 @@
 
 ### ActivateActionSet
 
-• **ActivateActionSet**: (`controllerHandle`: `number`, `actionSetHandle`: `number`) => `undefined`
+• **ActivateActionSet**: (`controllerHandle`: `bigint`, `actionSetHandle`: `bigint`) => `undefined`
 
 #### Type declaration
 
@@ -55,8 +55,8 @@
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `actionSetHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `actionSetHandle` | `bigint` |
 
 ##### Returns
 
@@ -64,13 +64,13 @@
 
 #### Defined in
 
-[index.d.ts:2605](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2605)
+[index.d.ts:2629](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2629)
 
 ___
 
 ### ActivateActionSetLayer
 
-• **ActivateActionSetLayer**: (`controllerHandle`: `number`, `actionSetLayerHandle`: `number`) => `undefined`
+• **ActivateActionSetLayer**: (`controllerHandle`: `bigint`, `actionSetLayerHandle`: `bigint`) => `undefined`
 
 #### Type declaration
 
@@ -80,8 +80,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `actionSetLayerHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `actionSetLayerHandle` | `bigint` |
 
 ##### Returns
 
@@ -89,13 +89,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2607](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2607)
+[index.d.ts:2631](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2631)
 
 ___
 
 ### DeactivateActionSetLayer
 
-• **DeactivateActionSetLayer**: (`controllerHandle`: `number`, `actionSetLayerHandle`: `number`) => `undefined`
+• **DeactivateActionSetLayer**: (`controllerHandle`: `bigint`, `actionSetLayerHandle`: `bigint`) => `undefined`
 
 #### Type declaration
 
@@ -105,8 +105,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `actionSetLayerHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `actionSetLayerHandle` | `bigint` |
 
 ##### Returns
 
@@ -114,13 +114,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2608](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2608)
+[index.d.ts:2632](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2632)
 
 ___
 
 ### DeactivateAllActionSetLayers
 
-• **DeactivateAllActionSetLayers**: (`controllerHandle`: `number`) => `undefined`
+• **DeactivateAllActionSetLayers**: (`controllerHandle`: `bigint`) => `undefined`
 
 #### Type declaration
 
@@ -130,7 +130,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 
 ##### Returns
 
@@ -138,13 +138,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2609](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2609)
+[index.d.ts:2633](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2633)
 
 ___
 
 ### GetActionOriginFromXboxOrigin
 
-• **GetActionOriginFromXboxOrigin**: (`controllerHandle`: `number`, `eOrigin`: `EXboxOrigin`) => `EControllerActionOrigin`
+• **GetActionOriginFromXboxOrigin**: (`controllerHandle`: `bigint`, `eOrigin`: `EXboxOrigin`) => `EControllerActionOrigin`
 
 #### Type declaration
 
@@ -154,7 +154,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `eOrigin` | `EXboxOrigin` |
 
 ##### Returns
@@ -163,17 +163,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2631](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2631)
+[index.d.ts:2655](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2655)
 
 ___
 
 ### GetActionSetHandle
 
-• **GetActionSetHandle**: (`pszActionSetName`: `string`) => `number`
+• **GetActionSetHandle**: (`pszActionSetName`: `string`) => `bigint`
 
 #### Type declaration
 
-▸ (`pszActionSetName`): `number`
+▸ (`pszActionSetName`): `bigint`
 
 ##### Parameters
 
@@ -183,17 +183,17 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2604](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2604)
+[index.d.ts:2628](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2628)
 
 ___
 
 ### GetActiveActionSetLayers
 
-• **GetActiveActionSetLayers**: (`controllerHandle`: `number`, `handlesOut`: `unknown`) => `number`
+• **GetActiveActionSetLayers**: (`controllerHandle`: `bigint`, `handlesOut`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -203,7 +203,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `handlesOut` | `unknown` |
 
 ##### Returns
@@ -212,13 +212,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2610](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2610)
+[index.d.ts:2634](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2634)
 
 ___
 
 ### GetAnalogActionData
 
-• **GetAnalogActionData**: (`controllerHandle`: `number`, `analogActionHandle`: `number`) => `InputAnalogActionData_t`
+• **GetAnalogActionData**: (`controllerHandle`: `bigint`, `analogActionHandle`: `bigint`) => `InputAnalogActionData_t`
 
 #### Type declaration
 
@@ -228,8 +228,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `analogActionHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `analogActionHandle` | `bigint` |
 
 ##### Returns
 
@@ -237,17 +237,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2615](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2615)
+[index.d.ts:2639](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2639)
 
 ___
 
 ### GetAnalogActionHandle
 
-• **GetAnalogActionHandle**: (`pszActionName`: `string`) => `number`
+• **GetAnalogActionHandle**: (`pszActionName`: `string`) => `bigint`
 
 #### Type declaration
 
-▸ (`pszActionName`): `number`
+▸ (`pszActionName`): `bigint`
 
 ##### Parameters
 
@@ -257,17 +257,17 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2614](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2614)
+[index.d.ts:2638](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2638)
 
 ___
 
 ### GetAnalogActionOrigins
 
-• **GetAnalogActionOrigins**: (`controllerHandle`: `number`, `actionSetHandle`: `number`, `analogActionHandle`: `number`, `originsOut`: `unknown`) => `number`
+• **GetAnalogActionOrigins**: (`controllerHandle`: `bigint`, `actionSetHandle`: `bigint`, `analogActionHandle`: `bigint`, `originsOut`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -277,9 +277,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `actionSetHandle` | `number` |
-| `analogActionHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `actionSetHandle` | `bigint` |
+| `analogActionHandle` | `bigint` |
 | `originsOut` | `unknown` |
 
 ##### Returns
@@ -288,7 +288,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2616](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2616)
+[index.d.ts:2640](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2640)
 
 ___
 
@@ -312,13 +312,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2603](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2603)
+[index.d.ts:2627](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2627)
 
 ___
 
 ### GetControllerBindingRevision
 
-• **GetControllerBindingRevision**: (`controllerHandle`: `number`, `pMajor`: `number`, `pMinor`: `number`) => `boolean`
+• **GetControllerBindingRevision**: (`controllerHandle`: `bigint`, `pMajor`: `number`, `pMinor`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -328,7 +328,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `pMajor` | `number` |
 | `pMinor` | `number` |
 
@@ -338,17 +338,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2633](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2633)
+[index.d.ts:2657](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2657)
 
 ___
 
 ### GetControllerForGamepadIndex
 
-• **GetControllerForGamepadIndex**: (`nIndex`: `number`) => `number`
+• **GetControllerForGamepadIndex**: (`nIndex`: `number`) => `bigint`
 
 #### Type declaration
 
-▸ (`nIndex`): `number`
+▸ (`nIndex`): `bigint`
 
 ##### Parameters
 
@@ -358,41 +358,41 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2627](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2627)
+[index.d.ts:2651](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2651)
 
 ___
 
 ### GetCurrentActionSet
 
-• **GetCurrentActionSet**: (`controllerHandle`: `number`) => `number`
+• **GetCurrentActionSet**: (`controllerHandle`: `bigint`) => `bigint`
 
 #### Type declaration
 
-▸ (`controllerHandle`): `number`
+▸ (`controllerHandle`): `bigint`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2606](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2606)
+[index.d.ts:2630](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2630)
 
 ___
 
 ### GetDigitalActionData
 
-• **GetDigitalActionData**: (`controllerHandle`: `number`, `digitalActionHandle`: `number`) => `InputDigitalActionData_t`
+• **GetDigitalActionData**: (`controllerHandle`: `bigint`, `digitalActionHandle`: `bigint`) => `InputDigitalActionData_t`
 
 #### Type declaration
 
@@ -402,8 +402,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `digitalActionHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `digitalActionHandle` | `bigint` |
 
 ##### Returns
 
@@ -411,17 +411,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2612](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2612)
+[index.d.ts:2636](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2636)
 
 ___
 
 ### GetDigitalActionHandle
 
-• **GetDigitalActionHandle**: (`pszActionName`: `string`) => `number`
+• **GetDigitalActionHandle**: (`pszActionName`: `string`) => `bigint`
 
 #### Type declaration
 
-▸ (`pszActionName`): `number`
+▸ (`pszActionName`): `bigint`
 
 ##### Parameters
 
@@ -431,17 +431,17 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2611](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2611)
+[index.d.ts:2635](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2635)
 
 ___
 
 ### GetDigitalActionOrigins
 
-• **GetDigitalActionOrigins**: (`controllerHandle`: `number`, `actionSetHandle`: `number`, `digitalActionHandle`: `number`, `originsOut`: `unknown`) => `number`
+• **GetDigitalActionOrigins**: (`controllerHandle`: `bigint`, `actionSetHandle`: `bigint`, `digitalActionHandle`: `bigint`, `originsOut`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -451,9 +451,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `actionSetHandle` | `number` |
-| `digitalActionHandle` | `number` |
+| `controllerHandle` | `bigint` |
+| `actionSetHandle` | `bigint` |
+| `digitalActionHandle` | `bigint` |
 | `originsOut` | `unknown` |
 
 ##### Returns
@@ -462,13 +462,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2613](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2613)
+[index.d.ts:2637](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2637)
 
 ___
 
 ### GetGamepadIndexForController
 
-• **GetGamepadIndexForController**: (`ulControllerHandle`: `number`) => `number`
+• **GetGamepadIndexForController**: (`ulControllerHandle`: `bigint`) => `number`
 
 #### Type declaration
 
@@ -478,7 +478,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ulControllerHandle` | `number` |
+| `ulControllerHandle` | `bigint` |
 
 ##### Returns
 
@@ -486,7 +486,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2628](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2628)
+[index.d.ts:2652](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2652)
 
 ___
 
@@ -510,7 +510,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2617](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2617)
+[index.d.ts:2641](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2641)
 
 ___
 
@@ -534,13 +534,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2630](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2630)
+[index.d.ts:2654](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2654)
 
 ___
 
 ### GetInputTypeForHandle
 
-• **GetInputTypeForHandle**: (`controllerHandle`: `number`) => `ESteamInputType`
+• **GetInputTypeForHandle**: (`controllerHandle`: `bigint`) => `ESteamInputType`
 
 #### Type declaration
 
@@ -550,7 +550,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 
 ##### Returns
 
@@ -558,13 +558,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2626](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2626)
+[index.d.ts:2650](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2650)
 
 ___
 
 ### GetMotionData
 
-• **GetMotionData**: (`controllerHandle`: `number`) => `InputMotionData_t`
+• **GetMotionData**: (`controllerHandle`: `bigint`) => `InputMotionData_t`
 
 #### Type declaration
 
@@ -574,7 +574,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 
 ##### Returns
 
@@ -582,7 +582,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2620](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2620)
+[index.d.ts:2644](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2644)
 
 ___
 
@@ -606,7 +606,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2618](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2618)
+[index.d.ts:2642](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2642)
 
 ___
 
@@ -630,7 +630,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2629](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2629)
+[index.d.ts:2653](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2653)
 
 ___
 
@@ -648,7 +648,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2600](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2600)
+[index.d.ts:2624](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2624)
 
 ___
 
@@ -666,13 +666,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2602](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2602)
+[index.d.ts:2626](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2626)
 
 ___
 
 ### SetLEDColor
 
-• **SetLEDColor**: (`controllerHandle`: `number`, `nColorR`: `number`, `nColorG`: `number`, `nColorB`: `number`, `nFlags`: `number`) => `undefined`
+• **SetLEDColor**: (`controllerHandle`: `bigint`, `nColorR`: `number`, `nColorG`: `number`, `nColorB`: `number`, `nFlags`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -682,7 +682,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `nColorR` | `number` |
 | `nColorG` | `number` |
 | `nColorB` | `number` |
@@ -694,13 +694,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2624](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2624)
+[index.d.ts:2648](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2648)
 
 ___
 
 ### ShowBindingPanel
 
-• **ShowBindingPanel**: (`controllerHandle`: `number`) => `boolean`
+• **ShowBindingPanel**: (`controllerHandle`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -710,7 +710,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 
 ##### Returns
 
@@ -718,7 +718,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2625](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2625)
+[index.d.ts:2649](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2649)
 
 ___
 
@@ -736,13 +736,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2601](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2601)
+[index.d.ts:2625](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2625)
 
 ___
 
 ### StopAnalogActionMomentum
 
-• **StopAnalogActionMomentum**: (`controllerHandle`: `number`, `eAction`: `number`) => `undefined`
+• **StopAnalogActionMomentum**: (`controllerHandle`: `bigint`, `eAction`: `bigint`) => `undefined`
 
 #### Type declaration
 
@@ -752,8 +752,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
-| `eAction` | `number` |
+| `controllerHandle` | `bigint` |
+| `eAction` | `bigint` |
 
 ##### Returns
 
@@ -761,7 +761,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2619](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2619)
+[index.d.ts:2643](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2643)
 
 ___
 
@@ -786,13 +786,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2632](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2632)
+[index.d.ts:2656](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2656)
 
 ___
 
 ### TriggerHapticPulse
 
-• **TriggerHapticPulse**: (`controllerHandle`: `number`, `eTargetPad`: `ESteamControllerPad`, `usDurationMicroSec`: `number`) => `undefined`
+• **TriggerHapticPulse**: (`controllerHandle`: `bigint`, `eTargetPad`: `ESteamControllerPad`, `usDurationMicroSec`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -802,7 +802,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `eTargetPad` | `ESteamControllerPad` |
 | `usDurationMicroSec` | `number` |
 
@@ -812,13 +812,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2621](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2621)
+[index.d.ts:2645](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2645)
 
 ___
 
 ### TriggerRepeatedHapticPulse
 
-• **TriggerRepeatedHapticPulse**: (`controllerHandle`: `number`, `eTargetPad`: `ESteamControllerPad`, `usDurationMicroSec`: `number`, `usOffMicroSec`: `number`, `unRepeat`: `number`, `nFlags`: `number`) => `undefined`
+• **TriggerRepeatedHapticPulse**: (`controllerHandle`: `bigint`, `eTargetPad`: `ESteamControllerPad`, `usDurationMicroSec`: `number`, `usOffMicroSec`: `number`, `unRepeat`: `number`, `nFlags`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -828,7 +828,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `eTargetPad` | `ESteamControllerPad` |
 | `usDurationMicroSec` | `number` |
 | `usOffMicroSec` | `number` |
@@ -841,13 +841,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2622](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2622)
+[index.d.ts:2646](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2646)
 
 ___
 
 ### TriggerVibration
 
-• **TriggerVibration**: (`controllerHandle`: `number`, `usLeftSpeed`: `number`, `usRightSpeed`: `number`) => `undefined`
+• **TriggerVibration**: (`controllerHandle`: `bigint`, `usLeftSpeed`: `number`, `usRightSpeed`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -857,7 +857,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `controllerHandle` | `number` |
+| `controllerHandle` | `bigint` |
 | `usLeftSpeed` | `number` |
 | `usRightSpeed` | `number` |
 
@@ -867,4 +867,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2623](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2623)
+[index.d.ts:2647](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2647)

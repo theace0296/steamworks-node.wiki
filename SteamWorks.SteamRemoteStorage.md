@@ -82,79 +82,79 @@
 
 #### Defined in
 
-[index.d.ts:2513](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2513)
+[index.d.ts:2537](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2537)
 
 ___
 
 ### CommitPublishedFileUpdate
 
-• **CommitPublishedFileUpdate**: (`updateHandle`: `number`) => `Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **CommitPublishedFileUpdate**: (`updateHandle`: `bigint`) => `Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`updateHandle`): `Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`updateHandle`): `Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_bUserNeedsToAcceptWorkshopLegalAgreement`: `boolean` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2494](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2494)
+[index.d.ts:2518](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2518)
 
 ___
 
 ### CreatePublishedFileUpdateRequest
 
-• **CreatePublishedFileUpdateRequest**: (`unPublishedFileId`: `number`) => `number`
+• **CreatePublishedFileUpdateRequest**: (`unPublishedFileId`: `bigint`) => `bigint`
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `number`
+▸ (`unPublishedFileId`): `bigint`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2487](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2487)
+[index.d.ts:2511](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2511)
 
 ___
 
 ### DeletePublishedFile
 
-• **DeletePublishedFile**: (`unPublishedFileId`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **DeletePublishedFile**: (`unPublishedFileId`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2496](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2496)
+[index.d.ts:2520](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2520)
 
 ___
 
@@ -172,17 +172,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2514](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2514)
+[index.d.ts:2538](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2538)
 
 ___
 
 ### EnumeratePublishedFilesByUserAction
 
-• **EnumeratePublishedFilesByUserAction**: (`eAction`: `EWorkshopFileAction`, `unStartIndex`: `number`) => `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeUpdated`: `number`  }\>
+• **EnumeratePublishedFilesByUserAction**: (`eAction`: `EWorkshopFileAction`, `unStartIndex`: `number`) => `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeUpdated`: `unknown`  }\>
 
 #### Type declaration
 
-▸ (`eAction`, `unStartIndex`): `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeUpdated`: `number`  }\>
+▸ (`eAction`, `unStartIndex`): `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeUpdated`: `unknown`  }\>
 
 ##### Parameters
 
@@ -193,21 +193,21 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeUpdated`: `number`  }\>
+`Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeUpdated`: `unknown`  }\>
 
 #### Defined in
 
-[index.d.ts:2508](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2508)
+[index.d.ts:2532](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2532)
 
 ___
 
 ### EnumeratePublishedWorkshopFiles
 
-• **EnumeratePublishedWorkshopFiles**: (`eEnumerationType`: `EWorkshopEnumerationType`, `unStartIndex`: `number`, `unCount`: `number`, `unDays`: `number`, `pTags`: `SteamParamStringArray_t`, `pUserTags`: `SteamParamStringArray_t`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgScore`: `number` ; `m_unStartIndex`: `number`  }\>
+• **EnumeratePublishedWorkshopFiles**: (`eEnumerationType`: `EWorkshopEnumerationType`, `unStartIndex`: `number`, `unCount`: `number`, `unDays`: `number`, `pTags`: `SteamParamStringArray_t`, `pUserTags`: `SteamParamStringArray_t`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgScore`: `unknown` ; `m_unStartIndex`: `number`  }\>
 
 #### Type declaration
 
-▸ (`eEnumerationType`, `unStartIndex`, `unCount`, `unDays`, `pTags`, `pUserTags`): `Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgScore`: `number` ; `m_unStartIndex`: `number`  }\>
+▸ (`eEnumerationType`, `unStartIndex`, `unCount`, `unDays`, `pTags`, `pUserTags`): `Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgScore`: `unknown` ; `m_unStartIndex`: `number`  }\>
 
 ##### Parameters
 
@@ -222,21 +222,21 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgScore`: `number` ; `m_unStartIndex`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nAppId`: `number` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgScore`: `unknown` ; `m_unStartIndex`: `number`  }\>
 
 #### Defined in
 
-[index.d.ts:2509](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2509)
+[index.d.ts:2533](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2533)
 
 ___
 
 ### EnumerateUserPublishedFiles
 
-• **EnumerateUserPublishedFiles**: (`unStartIndex`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+• **EnumerateUserPublishedFiles**: (`unStartIndex`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 #### Type declaration
 
-▸ (`unStartIndex`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+▸ (`unStartIndex`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 ##### Parameters
 
@@ -246,48 +246,48 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 #### Defined in
 
-[index.d.ts:2497](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2497)
+[index.d.ts:2521](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2521)
 
 ___
 
 ### EnumerateUserSharedWorkshopFiles
 
-• **EnumerateUserSharedWorkshopFiles**: (`steamId`: `unknown`, `unStartIndex`: `number`, `pRequiredTags`: `SteamParamStringArray_t`, `pExcludedTags`: `SteamParamStringArray_t`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+• **EnumerateUserSharedWorkshopFiles**: (`steamId`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `unStartIndex`: `number`, `pRequiredTags`: `SteamParamStringArray_t`, `pExcludedTags`: `SteamParamStringArray_t`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 #### Type declaration
 
-▸ (`steamId`, `unStartIndex`, `pRequiredTags`, `pExcludedTags`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+▸ (`steamId`, `unStartIndex`, `pRequiredTags`, `pExcludedTags`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamId` | `unknown` |
+| `steamId` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `unStartIndex` | `number` |
 | `pRequiredTags` | `SteamParamStringArray_t` |
 | `pExcludedTags` | `SteamParamStringArray_t` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[]  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[]  }\>
 
 #### Defined in
 
-[index.d.ts:2505](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2505)
+[index.d.ts:2529](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2529)
 
 ___
 
 ### EnumerateUserSubscribedFiles
 
-• **EnumerateUserSubscribedFiles**: (`unStartIndex`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeSubscribed`: `number`  }\>
+• **EnumerateUserSubscribedFiles**: (`unStartIndex`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeSubscribed`: `unknown`  }\>
 
 #### Type declaration
 
-▸ (`unStartIndex`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeSubscribed`: `number`  }\>
+▸ (`unStartIndex`): `Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeSubscribed`: `unknown`  }\>
 
 ##### Parameters
 
@@ -297,11 +297,11 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `number`[] ; `m_rgRTimeSubscribed`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nResultsReturned`: `number` ; `m_nTotalResultCount`: `number` ; `m_rgPublishedFileId`: `bigint`[] ; `m_rgRTimeSubscribed`: `unknown`  }\>
 
 #### Defined in
 
-[index.d.ts:2499](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2499)
+[index.d.ts:2523](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2523)
 
 ___
 
@@ -325,7 +325,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2462](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2462)
+[index.d.ts:2486](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2486)
 
 ___
 
@@ -349,7 +349,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2469](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2469)
+[index.d.ts:2493](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2493)
 
 ___
 
@@ -373,7 +373,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2461](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2461)
+[index.d.ts:2485](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2485)
 
 ___
 
@@ -397,7 +397,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2470](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2470)
+[index.d.ts:2494](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2494)
 
 ___
 
@@ -423,17 +423,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2457](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2457)
+[index.d.ts:2481](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2481)
 
 ___
 
 ### FileReadAsync
 
-• **FileReadAsync**: (`pchFile`: `string`, `nOffset`: `number`, `cubToRead`: `number`) => `Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `number` ; `m_nOffset`: `number`  }\>
+• **FileReadAsync**: (`pchFile`: `string`, `nOffset`: `number`, `cubToRead`: `number`) => `Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `bigint` ; `m_nOffset`: `number`  }\>
 
 #### Type declaration
 
-▸ (`pchFile`, `nOffset`, `cubToRead`): `Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `number` ; `m_nOffset`: `number`  }\>
+▸ (`pchFile`, `nOffset`, `cubToRead`): `Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `bigint` ; `m_nOffset`: `number`  }\>
 
 ##### Parameters
 
@@ -445,17 +445,17 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `number` ; `m_nOffset`: `number`  }\>
+`Promise`<{ `m_cubRead`: `number` ; `m_eResult`: `EResult` ; `m_hFileReadAsync`: `bigint` ; `m_nOffset`: `number`  }\>
 
 #### Defined in
 
-[index.d.ts:2459](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2459)
+[index.d.ts:2483](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2483)
 
 ___
 
 ### FileReadAsyncComplete
 
-• **FileReadAsyncComplete**: (`hReadCall`: `number`, `pvBuffer`: `unknown`, `cubToRead`: `number`) => `boolean`
+• **FileReadAsyncComplete**: (`hReadCall`: `bigint`, `pvBuffer`: `unknown`, `cubToRead`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -465,7 +465,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hReadCall` | `number` |
+| `hReadCall` | `bigint` |
 | `pvBuffer` | `unknown` |
 | `cubToRead` | `number` |
 
@@ -475,17 +475,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2460](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2460)
+[index.d.ts:2484](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2484)
 
 ___
 
 ### FileShare
 
-• **FileShare**: (`pchFile`: `string`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_rgchFilename`: `string`  }\>
+• **FileShare**: (`pchFile`: `string`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_rgchFilename`: `string`  }\>
 
 #### Type declaration
 
-▸ (`pchFile`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_rgchFilename`: `string`  }\>
+▸ (`pchFile`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_rgchFilename`: `string`  }\>
 
 ##### Parameters
 
@@ -495,11 +495,11 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_rgchFilename`: `string`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_rgchFilename`: `string`  }\>
 
 #### Defined in
 
-[index.d.ts:2463](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2463)
+[index.d.ts:2487](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2487)
 
 ___
 
@@ -525,7 +525,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2456](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2456)
+[index.d.ts:2480](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2480)
 
 ___
 
@@ -551,13 +551,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2458](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2458)
+[index.d.ts:2482](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2482)
 
 ___
 
 ### FileWriteStreamCancel
 
-• **FileWriteStreamCancel**: (`writeHandle`: `number`) => `boolean`
+• **FileWriteStreamCancel**: (`writeHandle`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -567,7 +567,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `writeHandle` | `number` |
+| `writeHandle` | `bigint` |
 
 ##### Returns
 
@@ -575,13 +575,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2468](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2468)
+[index.d.ts:2492](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2492)
 
 ___
 
 ### FileWriteStreamClose
 
-• **FileWriteStreamClose**: (`writeHandle`: `number`) => `boolean`
+• **FileWriteStreamClose**: (`writeHandle`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -591,7 +591,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `writeHandle` | `number` |
+| `writeHandle` | `bigint` |
 
 ##### Returns
 
@@ -599,17 +599,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2467](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2467)
+[index.d.ts:2491](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2491)
 
 ___
 
 ### FileWriteStreamOpen
 
-• **FileWriteStreamOpen**: (`pchFile`: `string`) => `number`
+• **FileWriteStreamOpen**: (`pchFile`: `string`) => `bigint`
 
 #### Type declaration
 
-▸ (`pchFile`): `number`
+▸ (`pchFile`): `bigint`
 
 ##### Parameters
 
@@ -619,17 +619,17 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2465](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2465)
+[index.d.ts:2489](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2489)
 
 ___
 
 ### FileWriteStreamWriteChunk
 
-• **FileWriteStreamWriteChunk**: (`writeHandle`: `number`, `pvData`: `unknown`, `cubData`: `number`) => `boolean`
+• **FileWriteStreamWriteChunk**: (`writeHandle`: `bigint`, `pvData`: `unknown`, `cubData`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -639,7 +639,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `writeHandle` | `number` |
+| `writeHandle` | `bigint` |
 | `pvData` | `unknown` |
 | `cubData` | `number` |
 
@@ -649,7 +649,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2466](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2466)
+[index.d.ts:2490](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2490)
 
 ___
 
@@ -667,17 +667,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2484](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2484)
+[index.d.ts:2508](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2508)
 
 ___
 
 ### GetCachedUGCHandle
 
-• **GetCachedUGCHandle**: (`iCachedContent`: `number`) => `number`
+• **GetCachedUGCHandle**: (`iCachedContent`: `number`) => `bigint`
 
 #### Type declaration
 
-▸ (`iCachedContent`): `number`
+▸ (`iCachedContent`): `bigint`
 
 ##### Parameters
 
@@ -687,11 +687,11 @@ ___
 
 ##### Returns
 
-`number`
+`bigint`
 
 #### Defined in
 
-[index.d.ts:2485](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2485)
+[index.d.ts:2509](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2509)
 
 ___
 
@@ -709,7 +709,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2474](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2474)
+[index.d.ts:2498](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2498)
 
 ___
 
@@ -734,7 +734,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2475](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2475)
+[index.d.ts:2499](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2499)
 
 ___
 
@@ -758,7 +758,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2471](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2471)
+[index.d.ts:2495](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2495)
 
 ___
 
@@ -782,7 +782,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2472](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2472)
+[index.d.ts:2496](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2496)
 
 ___
 
@@ -808,7 +808,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2512](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2512)
+[index.d.ts:2536](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2536)
 
 ___
 
@@ -826,62 +826,62 @@ ___
 
 #### Defined in
 
-[index.d.ts:2511](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2511)
+[index.d.ts:2535](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2535)
 
 ___
 
 ### GetPublishedFileDetails
 
-• **GetPublishedFileDetails**: (`unPublishedFileId`: `number`, `unMaxSecondsOld`: `number`) => `Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `number` ; `m_hPreviewFile`: `number` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `number` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `number`  }\>
+• **GetPublishedFileDetails**: (`unPublishedFileId`: `bigint`, `unMaxSecondsOld`: `number`) => `Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `bigint` ; `m_hPreviewFile`: `bigint` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `bigint` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`, `unMaxSecondsOld`): `Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `number` ; `m_hPreviewFile`: `number` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `number` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `number`  }\>
+▸ (`unPublishedFileId`, `unMaxSecondsOld`): `Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `bigint` ; `m_hPreviewFile`: `bigint` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `bigint` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 | `unMaxSecondsOld` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `number` ; `m_hPreviewFile`: `number` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `number` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `number`  }\>
+`Promise`<{ `m_bAcceptedForUse`: `boolean` ; `m_bBanned`: `boolean` ; `m_bTagsTruncated`: `boolean` ; `m_eFileType`: `EWorkshopFileType` ; `m_eResult`: `EResult` ; `m_eVisibility`: `ERemoteStoragePublishedFileVisibility` ; `m_hFile`: `bigint` ; `m_hPreviewFile`: `bigint` ; `m_nConsumerAppID`: `number` ; `m_nCreatorAppID`: `number` ; `m_nFileSize`: `number` ; `m_nPreviewFileSize`: `number` ; `m_nPublishedFileId`: `bigint` ; `m_pchFileName`: `string` ; `m_rgchDescription`: `string` ; `m_rgchTags`: `string` ; `m_rgchTitle`: `string` ; `m_rgchURL`: `string` ; `m_rtimeCreated`: `number` ; `m_rtimeUpdated`: `number` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2495](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2495)
+[index.d.ts:2519](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2519)
 
 ___
 
 ### GetPublishedItemVoteDetails
 
-• **GetPublishedItemVoteDetails**: (`unPublishedFileId`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+• **GetPublishedItemVoteDetails**: (`unPublishedFileId`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2502](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2502)
+[index.d.ts:2526](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2526)
 
 ___
 
 ### GetQuota
 
-• **GetQuota**: (`pnTotalBytes`: `number`, `puAvailableBytes`: `number`) => `boolean`
+• **GetQuota**: (`pnTotalBytes`: `bigint`, `puAvailableBytes`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -891,8 +891,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pnTotalBytes` | `number` |
-| `puAvailableBytes` | `number` |
+| `pnTotalBytes` | `bigint` |
+| `puAvailableBytes` | `bigint` |
 
 ##### Returns
 
@@ -900,7 +900,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2476](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2476)
+[index.d.ts:2500](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2500)
 
 ___
 
@@ -924,13 +924,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2473](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2473)
+[index.d.ts:2497](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2497)
 
 ___
 
 ### GetUGCDetails
 
-• **GetUGCDetails**: (`hContent`: `number`, `pnAppID`: `unknown`, `ppchName`: `unknown`, `pnFileSizeInBytes`: `number`, `pSteamIDOwner`: `unknown`) => `boolean`
+• **GetUGCDetails**: (`hContent`: `bigint`, `pnAppID`: `unknown`, `ppchName`: `unknown`, `pnFileSizeInBytes`: `number`, `pSteamIDOwner`: `unknown`) => `boolean`
 
 #### Type declaration
 
@@ -940,7 +940,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hContent` | `number` |
+| `hContent` | `bigint` |
 | `pnAppID` | `unknown` |
 | `ppchName` | `unknown` |
 | `pnFileSizeInBytes` | `number` |
@@ -952,13 +952,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2482](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2482)
+[index.d.ts:2506](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2506)
 
 ___
 
 ### GetUGCDownloadProgress
 
-• **GetUGCDownloadProgress**: (`hContent`: `number`, `pnBytesDownloaded`: `number`, `pnBytesExpected`: `number`) => `boolean`
+• **GetUGCDownloadProgress**: (`hContent`: `bigint`, `pnBytesDownloaded`: `number`, `pnBytesExpected`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -968,7 +968,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hContent` | `number` |
+| `hContent` | `bigint` |
 | `pnBytesDownloaded` | `number` |
 | `pnBytesExpected` | `number` |
 
@@ -978,31 +978,31 @@ ___
 
 #### Defined in
 
-[index.d.ts:2481](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2481)
+[index.d.ts:2505](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2505)
 
 ___
 
 ### GetUserPublishedItemVoteDetails
 
-• **GetUserPublishedItemVoteDetails**: (`unPublishedFileId`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+• **GetUserPublishedItemVoteDetails**: (`unPublishedFileId`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_fScore`: `number` ; `m_nReports`: `number` ; `m_nVotesAgainst`: `number` ; `m_nVotesFor`: `number` ; `m_unPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2504](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2504)
+[index.d.ts:2528](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2528)
 
 ___
 
@@ -1020,7 +1020,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2477](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2477)
+[index.d.ts:2501](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2501)
 
 ___
 
@@ -1038,7 +1038,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2478](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2478)
+[index.d.ts:2502](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2502)
 
 ___
 
@@ -1070,7 +1070,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2506](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2506)
+[index.d.ts:2530](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2530)
 
 ___
 
@@ -1101,7 +1101,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2486](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2486)
+[index.d.ts:2510](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2510)
 
 ___
 
@@ -1125,7 +1125,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2479](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2479)
+[index.d.ts:2503](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2503)
 
 ___
 
@@ -1150,113 +1150,113 @@ ___
 
 #### Defined in
 
-[index.d.ts:2464](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2464)
+[index.d.ts:2488](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2488)
 
 ___
 
 ### SetUserPublishedFileAction
 
-• **SetUserPublishedFileAction**: (`unPublishedFileId`: `number`, `eAction`: `EWorkshopFileAction`) => `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **SetUserPublishedFileAction**: (`unPublishedFileId`: `bigint`, `eAction`: `EWorkshopFileAction`) => `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`, `eAction`): `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`, `eAction`): `Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 | `eAction` | `EWorkshopFileAction` |
 
 ##### Returns
 
-`Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eAction`: `EWorkshopFileAction` ; `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2507](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2507)
+[index.d.ts:2531](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2531)
 
 ___
 
 ### SubscribePublishedFile
 
-• **SubscribePublishedFile**: (`unPublishedFileId`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **SubscribePublishedFile**: (`unPublishedFileId`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2498](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2498)
+[index.d.ts:2522](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2522)
 
 ___
 
 ### UGCDownload
 
-• **UGCDownload**: (`hContent`: `number`, `unPriority`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+• **UGCDownload**: (`hContent`: `bigint`, `unPriority`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`hContent`, `unPriority`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+▸ (`hContent`, `unPriority`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hContent` | `number` |
+| `hContent` | `bigint` |
 | `unPriority` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2480](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2480)
+[index.d.ts:2504](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2504)
 
 ___
 
 ### UGCDownloadToLocation
 
-• **UGCDownloadToLocation**: (`hContent`: `number`, `pchLocation`: `string`, `unPriority`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+• **UGCDownloadToLocation**: (`hContent`: `bigint`, `pchLocation`: `string`, `unPriority`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`hContent`, `pchLocation`, `unPriority`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+▸ (`hContent`, `pchLocation`, `unPriority`): `Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hContent` | `number` |
+| `hContent` | `bigint` |
 | `pchLocation` | `string` |
 | `unPriority` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `number` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_hFile`: `bigint` ; `m_nAppID`: `number` ; `m_nSizeInBytes`: `number` ; `m_pchFileName`: `string` ; `m_ulSteamIDOwner`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2510](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2510)
+[index.d.ts:2534](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2534)
 
 ___
 
 ### UGCRead
 
-• **UGCRead**: (`hContent`: `number`, `pvData`: `unknown`, `cubDataToRead`: `number`, `cOffset`: `number`, `eAction`: `EUGCReadAction`) => `number`
+• **UGCRead**: (`hContent`: `bigint`, `pvData`: `unknown`, `cubDataToRead`: `number`, `cOffset`: `number`, `eAction`: `EUGCReadAction`) => `number`
 
 #### Type declaration
 
@@ -1266,7 +1266,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hContent` | `number` |
+| `hContent` | `bigint` |
 | `pvData` | `unknown` |
 | `cubDataToRead` | `number` |
 | `cOffset` | `number` |
@@ -1278,37 +1278,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2483](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2483)
+[index.d.ts:2507](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2507)
 
 ___
 
 ### UnsubscribePublishedFile
 
-• **UnsubscribePublishedFile**: (`unPublishedFileId`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **UnsubscribePublishedFile**: (`unPublishedFileId`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2500](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2500)
+[index.d.ts:2524](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2524)
 
 ___
 
 ### UpdatePublishedFileDescription
 
-• **UpdatePublishedFileDescription**: (`updateHandle`: `number`, `pchDescription`: `string`) => `boolean`
+• **UpdatePublishedFileDescription**: (`updateHandle`: `bigint`, `pchDescription`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1318,7 +1318,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pchDescription` | `string` |
 
 ##### Returns
@@ -1327,13 +1327,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2491](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2491)
+[index.d.ts:2515](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2515)
 
 ___
 
 ### UpdatePublishedFileFile
 
-• **UpdatePublishedFileFile**: (`updateHandle`: `number`, `pchFile`: `string`) => `boolean`
+• **UpdatePublishedFileFile**: (`updateHandle`: `bigint`, `pchFile`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1343,7 +1343,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pchFile` | `string` |
 
 ##### Returns
@@ -1352,13 +1352,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2488](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2488)
+[index.d.ts:2512](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2512)
 
 ___
 
 ### UpdatePublishedFilePreviewFile
 
-• **UpdatePublishedFilePreviewFile**: (`updateHandle`: `number`, `pchPreviewFile`: `string`) => `boolean`
+• **UpdatePublishedFilePreviewFile**: (`updateHandle`: `bigint`, `pchPreviewFile`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1368,7 +1368,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pchPreviewFile` | `string` |
 
 ##### Returns
@@ -1377,13 +1377,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2489](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2489)
+[index.d.ts:2513](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2513)
 
 ___
 
 ### UpdatePublishedFileSetChangeDescription
 
-• **UpdatePublishedFileSetChangeDescription**: (`updateHandle`: `number`, `pchChangeDescription`: `string`) => `boolean`
+• **UpdatePublishedFileSetChangeDescription**: (`updateHandle`: `bigint`, `pchChangeDescription`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1393,7 +1393,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pchChangeDescription` | `string` |
 
 ##### Returns
@@ -1402,13 +1402,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2501](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2501)
+[index.d.ts:2525](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2525)
 
 ___
 
 ### UpdatePublishedFileTags
 
-• **UpdatePublishedFileTags**: (`updateHandle`: `number`, `pTags`: `SteamParamStringArray_t`) => `boolean`
+• **UpdatePublishedFileTags**: (`updateHandle`: `bigint`, `pTags`: `SteamParamStringArray_t`) => `boolean`
 
 #### Type declaration
 
@@ -1418,7 +1418,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pTags` | `SteamParamStringArray_t` |
 
 ##### Returns
@@ -1427,13 +1427,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2493](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2493)
+[index.d.ts:2517](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2517)
 
 ___
 
 ### UpdatePublishedFileTitle
 
-• **UpdatePublishedFileTitle**: (`updateHandle`: `number`, `pchTitle`: `string`) => `boolean`
+• **UpdatePublishedFileTitle**: (`updateHandle`: `bigint`, `pchTitle`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1443,7 +1443,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `pchTitle` | `string` |
 
 ##### Returns
@@ -1452,13 +1452,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2490](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2490)
+[index.d.ts:2514](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2514)
 
 ___
 
 ### UpdatePublishedFileVisibility
 
-• **UpdatePublishedFileVisibility**: (`updateHandle`: `number`, `eVisibility`: `ERemoteStoragePublishedFileVisibility`) => `boolean`
+• **UpdatePublishedFileVisibility**: (`updateHandle`: `bigint`, `eVisibility`: `ERemoteStoragePublishedFileVisibility`) => `boolean`
 
 #### Type declaration
 
@@ -1468,7 +1468,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `updateHandle` | `number` |
+| `updateHandle` | `bigint` |
 | `eVisibility` | `ERemoteStoragePublishedFileVisibility` |
 
 ##### Returns
@@ -1477,29 +1477,29 @@ ___
 
 #### Defined in
 
-[index.d.ts:2492](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2492)
+[index.d.ts:2516](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2516)
 
 ___
 
 ### UpdateUserPublishedItemVote
 
-• **UpdateUserPublishedItemVote**: (`unPublishedFileId`: `number`, `bVoteUp`: `boolean`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+• **UpdateUserPublishedItemVote**: (`unPublishedFileId`: `bigint`, `bVoteUp`: `boolean`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`unPublishedFileId`, `bVoteUp`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+▸ (`unPublishedFileId`, `bVoteUp`): `Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `unPublishedFileId` | `number` |
+| `unPublishedFileId` | `bigint` |
 | `bVoteUp` | `boolean` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nPublishedFileId`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2503](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2503)
+[index.d.ts:2527](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2527)

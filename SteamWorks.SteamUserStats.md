@@ -50,26 +50,26 @@
 
 ### AttachLeaderboardUGC
 
-• **AttachLeaderboardUGC**: (`hSteamLeaderboard`: `number`, `hUGC`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `number`  }\>
+• **AttachLeaderboardUGC**: (`hSteamLeaderboard`: `bigint`, `hUGC`: `bigint`) => `Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`hSteamLeaderboard`, `hUGC`): `Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `number`  }\>
+▸ (`hSteamLeaderboard`, `hUGC`): `Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
-| `hUGC` | `number` |
+| `hSteamLeaderboard` | `bigint` |
+| `hUGC` | `bigint` |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2388](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2388)
+[index.d.ts:2412](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2412)
 
 ___
 
@@ -93,70 +93,70 @@ ___
 
 #### Defined in
 
-[index.d.ts:2365](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2365)
+[index.d.ts:2389](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2389)
 
 ___
 
 ### DownloadLeaderboardEntries
 
-• **DownloadLeaderboardEntries**: (`hSteamLeaderboard`: `number`, `eLeaderboardDataRequest`: `ELeaderboardDataRequest`, `nRangeStart`: `number`, `nRangeEnd`: `number`) => `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+• **DownloadLeaderboardEntries**: (`hSteamLeaderboard`: `bigint`, `eLeaderboardDataRequest`: `ELeaderboardDataRequest`, `nRangeStart`: `number`, `nRangeEnd`: `number`) => `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`hSteamLeaderboard`, `eLeaderboardDataRequest`, `nRangeStart`, `nRangeEnd`): `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+▸ (`hSteamLeaderboard`, `eLeaderboardDataRequest`, `nRangeStart`, `nRangeEnd`): `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 | `eLeaderboardDataRequest` | `ELeaderboardDataRequest` |
 | `nRangeStart` | `number` |
 | `nRangeEnd` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+`Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2384](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2384)
+[index.d.ts:2408](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2408)
 
 ___
 
 ### DownloadLeaderboardEntriesForUsers
 
-• **DownloadLeaderboardEntriesForUsers**: (`hSteamLeaderboard`: `number`, `prgUsers`: `unknown`, `cUsers`: `number`) => `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+• **DownloadLeaderboardEntriesForUsers**: (`hSteamLeaderboard`: `bigint`, `prgUsers`: `unknown`, `cUsers`: `number`) => `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`hSteamLeaderboard`, `prgUsers`, `cUsers`): `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+▸ (`hSteamLeaderboard`, `prgUsers`, `cUsers`): `Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 | `prgUsers` | `unknown` |
 | `cUsers` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_hSteamLeaderboardEntries`: `number`  }\>
+`Promise`<{ `m_cEntryCount`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_hSteamLeaderboardEntries`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2385](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2385)
+[index.d.ts:2409](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2409)
 
 ___
 
 ### FindLeaderboard
 
-• **FindLeaderboard**: (`pchLeaderboardName`: `string`) => `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+• **FindLeaderboard**: (`pchLeaderboardName`: `string`) => `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`pchLeaderboardName`): `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+▸ (`pchLeaderboardName`): `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 ##### Parameters
 
@@ -166,21 +166,21 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+`Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2379](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2379)
+[index.d.ts:2403](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2403)
 
 ___
 
 ### FindOrCreateLeaderboard
 
-• **FindOrCreateLeaderboard**: (`pchLeaderboardName`: `string`, `eLeaderboardSortMethod`: `ELeaderboardSortMethod`, `eLeaderboardDisplayType`: `ELeaderboardDisplayType`) => `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+• **FindOrCreateLeaderboard**: (`pchLeaderboardName`: `string`, `eLeaderboardSortMethod`: `ELeaderboardSortMethod`, `eLeaderboardDisplayType`: `ELeaderboardDisplayType`) => `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`pchLeaderboardName`, `eLeaderboardSortMethod`, `eLeaderboardDisplayType`): `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+▸ (`pchLeaderboardName`, `eLeaderboardSortMethod`, `eLeaderboardDisplayType`): `Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 ##### Parameters
 
@@ -192,11 +192,11 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `number`  }\>
+`Promise`<{ `m_bLeaderboardFound`: `number` ; `m_hSteamLeaderboard`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2378](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2378)
+[index.d.ts:2402](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2402)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2363](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2363)
+[index.d.ts:2387](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2387)
 
 ___
 
@@ -246,7 +246,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2393](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2393)
+[index.d.ts:2417](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2417)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2366](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2366)
+[index.d.ts:2390](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2390)
 
 ___
 
@@ -297,7 +297,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2369](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2369)
+[index.d.ts:2393](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2393)
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2368](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2368)
+[index.d.ts:2392](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2392)
 
 ___
 
@@ -345,7 +345,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2372](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2372)
+[index.d.ts:2396](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2396)
 
 ___
 
@@ -371,13 +371,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2397](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2397)
+[index.d.ts:2421](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2421)
 
 ___
 
 ### GetDownloadedLeaderboardEntry
 
-• **GetDownloadedLeaderboardEntry**: (`hSteamLeaderboardEntries`: `number`, `index`: `number`, `pLeaderboardEntry`: `LeaderboardEntry_t`, `pDetails`: `number`, `cDetailsMax`: `number`) => `boolean`
+• **GetDownloadedLeaderboardEntry**: (`hSteamLeaderboardEntries`: `bigint`, `index`: `number`, `pLeaderboardEntry`: `LeaderboardEntry_t`, `pDetails`: `number`, `cDetailsMax`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -387,7 +387,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboardEntries` | `number` |
+| `hSteamLeaderboardEntries` | `bigint` |
 | `index` | `number` |
 | `pLeaderboardEntry` | `LeaderboardEntry_t` |
 | `pDetails` | `number` |
@@ -399,13 +399,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2386](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2386)
+[index.d.ts:2410](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2410)
 
 ___
 
 ### GetGlobalStat
 
-• **GetGlobalStat**: (`pchStatName`: `string`, `pData`: `number`) => `boolean`
+• **GetGlobalStat**: (`pchStatName`: `string`, `pData`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -416,7 +416,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pchStatName` | `string` |
-| `pData` | `number` |
+| `pData` | `bigint` |
 
 ##### Returns
 
@@ -424,13 +424,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2395](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2395)
+[index.d.ts:2419](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2419)
 
 ___
 
 ### GetGlobalStatHistory
 
-• **GetGlobalStatHistory**: (`pchStatName`: `string`, `pData`: `number`, `cubData`: `number`) => `number`
+• **GetGlobalStatHistory**: (`pchStatName`: `string`, `pData`: `bigint`, `cubData`: `number`) => `number`
 
 #### Type declaration
 
@@ -441,7 +441,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pchStatName` | `string` |
-| `pData` | `number` |
+| `pData` | `bigint` |
 | `cubData` | `number` |
 
 ##### Returns
@@ -450,13 +450,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2396](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2396)
+[index.d.ts:2420](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2420)
 
 ___
 
 ### GetLeaderboardDisplayType
 
-• **GetLeaderboardDisplayType**: (`hSteamLeaderboard`: `number`) => `ELeaderboardDisplayType`
+• **GetLeaderboardDisplayType**: (`hSteamLeaderboard`: `bigint`) => `ELeaderboardDisplayType`
 
 #### Type declaration
 
@@ -466,7 +466,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 
 ##### Returns
 
@@ -474,13 +474,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2383](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2383)
+[index.d.ts:2407](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2407)
 
 ___
 
 ### GetLeaderboardEntryCount
 
-• **GetLeaderboardEntryCount**: (`hSteamLeaderboard`: `number`) => `number`
+• **GetLeaderboardEntryCount**: (`hSteamLeaderboard`: `bigint`) => `number`
 
 #### Type declaration
 
@@ -490,7 +490,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 
 ##### Returns
 
@@ -498,13 +498,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2381](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2381)
+[index.d.ts:2405](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2405)
 
 ___
 
 ### GetLeaderboardName
 
-• **GetLeaderboardName**: (`hSteamLeaderboard`: `number`) => `string`
+• **GetLeaderboardName**: (`hSteamLeaderboard`: `bigint`) => `string`
 
 #### Type declaration
 
@@ -514,7 +514,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 
 ##### Returns
 
@@ -522,13 +522,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2380](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2380)
+[index.d.ts:2404](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2404)
 
 ___
 
 ### GetLeaderboardSortMethod
 
-• **GetLeaderboardSortMethod**: (`hSteamLeaderboard`: `number`) => `ELeaderboardSortMethod`
+• **GetLeaderboardSortMethod**: (`hSteamLeaderboard`: `bigint`) => `ELeaderboardSortMethod`
 
 #### Type declaration
 
@@ -538,7 +538,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 
 ##### Returns
 
@@ -546,7 +546,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2382](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2382)
+[index.d.ts:2406](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2406)
 
 ___
 
@@ -573,7 +573,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2391](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2391)
+[index.d.ts:2415](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2415)
 
 ___
 
@@ -601,7 +601,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2392](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2392)
+[index.d.ts:2416](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2416)
 
 ___
 
@@ -619,7 +619,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2371](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2371)
+[index.d.ts:2395](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2395)
 
 ___
 
@@ -637,7 +637,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2389](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2389)
+[index.d.ts:2413](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2413)
 
 ___
 
@@ -662,13 +662,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2360](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2360)
+[index.d.ts:2384](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2384)
 
 ___
 
 ### GetUserAchievement
 
-• **GetUserAchievement**: (`steamIDUser`: `unknown`, `pchName`: `string`, `pbAchieved`: `unknown`) => `boolean`
+• **GetUserAchievement**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchName`: `string`, `pbAchieved`: `unknown`) => `boolean`
 
 #### Type declaration
 
@@ -678,7 +678,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchName` | `string` |
 | `pbAchieved` | `unknown` |
 
@@ -688,13 +688,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2375](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2375)
+[index.d.ts:2399](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2399)
 
 ___
 
 ### GetUserAchievementAndUnlockTime
 
-• **GetUserAchievementAndUnlockTime**: (`steamIDUser`: `unknown`, `pchName`: `string`, `pbAchieved`: `unknown`, `punUnlockTime`: `number`) => `boolean`
+• **GetUserAchievementAndUnlockTime**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchName`: `string`, `pbAchieved`: `unknown`, `punUnlockTime`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -704,7 +704,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchName` | `string` |
 | `pbAchieved` | `unknown` |
 | `punUnlockTime` | `number` |
@@ -715,13 +715,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2376](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2376)
+[index.d.ts:2400](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2400)
 
 ___
 
 ### GetUserStat
 
-• **GetUserStat**: (`steamIDUser`: `unknown`, `pchName`: `string`, `pData`: `number`) => `boolean`
+• **GetUserStat**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchName`: `string`, `pData`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -731,7 +731,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchName` | `string` |
 | `pData` | `number` |
 
@@ -741,7 +741,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2374](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2374)
+[index.d.ts:2398](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2398)
 
 ___
 
@@ -767,7 +767,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2370](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2370)
+[index.d.ts:2394](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2394)
 
 ___
 
@@ -785,35 +785,35 @@ ___
 
 #### Defined in
 
-[index.d.ts:2359](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2359)
+[index.d.ts:2383](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2383)
 
 ___
 
 ### RequestGlobalAchievementPercentages
 
-• **RequestGlobalAchievementPercentages**: () => `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+• **RequestGlobalAchievementPercentages**: () => `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (): `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+▸ (): `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2390](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2390)
+[index.d.ts:2414](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2414)
 
 ___
 
 ### RequestGlobalStats
 
-• **RequestGlobalStats**: (`nHistoryDays`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+• **RequestGlobalStats**: (`nHistoryDays`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`nHistoryDays`): `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+▸ (`nHistoryDays`): `Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 ##### Parameters
 
@@ -823,35 +823,35 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nGameID`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2394](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2394)
+[index.d.ts:2418](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2418)
 
 ___
 
 ### RequestUserStats
 
-• **RequestUserStats**: (`steamIDUser`: `unknown`) => `Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: `unknown`  }\>
+• **RequestUserStats**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamIDUser`): `Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: `unknown`  }\>
+▸ (`steamIDUser`): `Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: `unknown`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2373](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2373)
+[index.d.ts:2397](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2397)
 
 ___
 
@@ -875,7 +875,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2377](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2377)
+[index.d.ts:2401](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2401)
 
 ___
 
@@ -899,7 +899,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2364](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2364)
+[index.d.ts:2388](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2388)
 
 ___
 
@@ -924,7 +924,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2361](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2361)
+[index.d.ts:2385](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2385)
 
 ___
 
@@ -942,7 +942,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2367](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2367)
+[index.d.ts:2391](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2391)
 
 ___
 
@@ -968,32 +968,32 @@ ___
 
 #### Defined in
 
-[index.d.ts:2362](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2362)
+[index.d.ts:2386](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2386)
 
 ___
 
 ### UploadLeaderboardScore
 
-• **UploadLeaderboardScore**: (`hSteamLeaderboard`: `number`, `eLeaderboardUploadScoreMethod`: `ELeaderboardUploadScoreMethod`, `nScore`: `number`, `pScoreDetails`: `number`, `cScoreDetailsCount`: `number`) => `Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
+• **UploadLeaderboardScore**: (`hSteamLeaderboard`: `bigint`, `eLeaderboardUploadScoreMethod`: `ELeaderboardUploadScoreMethod`, `nScore`: `number`, `pScoreDetails`: `unknown`, `cScoreDetailsCount`: `number`) => `Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
 
 #### Type declaration
 
-▸ (`hSteamLeaderboard`, `eLeaderboardUploadScoreMethod`, `nScore`, `pScoreDetails`, `cScoreDetailsCount`): `Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
+▸ (`hSteamLeaderboard`, `eLeaderboardUploadScoreMethod`, `nScore`, `pScoreDetails`, `cScoreDetailsCount`): `Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `hSteamLeaderboard` | `number` |
+| `hSteamLeaderboard` | `bigint` |
 | `eLeaderboardUploadScoreMethod` | `ELeaderboardUploadScoreMethod` |
 | `nScore` | `number` |
-| `pScoreDetails` | `number` |
+| `pScoreDetails` | `unknown` |
 | `cScoreDetailsCount` | `number` |
 
 ##### Returns
 
-`Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `number` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
+`Promise`<{ `m_bScoreChanged`: `number` ; `m_bSuccess`: `number` ; `m_hSteamLeaderboard`: `bigint` ; `m_nGlobalRankNew`: `number` ; `m_nGlobalRankPrevious`: `number` ; `m_nScore`: `number`  }\>
 
 #### Defined in
 
-[index.d.ts:2387](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2387)
+[index.d.ts:2411](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2411)

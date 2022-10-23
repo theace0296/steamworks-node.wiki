@@ -72,13 +72,13 @@
 
 #### Defined in
 
-[index.d.ts:2272](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2272)
+[index.d.ts:2296](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2296)
 
 ___
 
 ### AddRequestLobbyListCompatibleMembersFilter
 
-• **AddRequestLobbyListCompatibleMembersFilter**: (`steamIDLobby`: `unknown`) => `undefined`
+• **AddRequestLobbyListCompatibleMembersFilter**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -88,7 +88,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2281](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2281)
+[index.d.ts:2305](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2305)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2279](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2279)
+[index.d.ts:2303](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2303)
 
 ___
 
@@ -144,7 +144,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2278](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2278)
+[index.d.ts:2302](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2302)
 
 ___
 
@@ -169,7 +169,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2277](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2277)
+[index.d.ts:2301](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2301)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2276](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2276)
+[index.d.ts:2300](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2300)
 
 ___
 
@@ -219,7 +219,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2280](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2280)
+[index.d.ts:2304](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2304)
 
 ___
 
@@ -245,17 +245,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2275](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2275)
+[index.d.ts:2299](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2299)
 
 ___
 
 ### CreateLobby
 
-• **CreateLobby**: (`eLobbyType`: `ELobbyType`, `cMaxMembers`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `number`  }\>
+• **CreateLobby**: (`eLobbyType`: `ELobbyType`, `cMaxMembers`: `number`) => `Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`eLobbyType`, `cMaxMembers`): `Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `number`  }\>
+▸ (`eLobbyType`, `cMaxMembers`): `Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 ##### Parameters
 
@@ -266,17 +266,17 @@ ___
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `number`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2283](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2283)
+[index.d.ts:2307](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2307)
 
 ___
 
 ### DeleteLobbyData
 
-• **DeleteLobbyData**: (`steamIDLobby`: `unknown`, `pchKey`: `string`) => `boolean`
+• **DeleteLobbyData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -286,7 +286,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 
 ##### Returns
@@ -295,7 +295,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2293](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2293)
+[index.d.ts:2317](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2317)
 
 ___
 
@@ -325,7 +325,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2271](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2271)
+[index.d.ts:2295](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2295)
 
 ___
 
@@ -343,17 +343,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2270](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2270)
+[index.d.ts:2294](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2294)
 
 ___
 
 ### GetLobbyByIndex
 
-• **GetLobbyByIndex**: (`iLobby`: `number`) => `unknown`
+• **GetLobbyByIndex**: (`iLobby`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`iLobby`): `unknown`
+▸ (`iLobby`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
@@ -363,17 +363,17 @@ ___
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2282](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2282)
+[index.d.ts:2306](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2306)
 
 ___
 
 ### GetLobbyChatEntry
 
-• **GetLobbyChatEntry**: (`steamIDLobby`: `unknown`, `iChatID`: `number`, `pSteamIDUser`: `unknown`, `pvData`: `unknown`, `cubData`: `number`, `peChatEntryType`: `unknown`) => `number`
+• **GetLobbyChatEntry**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iChatID`: `number`, `pSteamIDUser`: `unknown`, `pvData`: `unknown`, `cubData`: `number`, `peChatEntryType`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -383,7 +383,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iChatID` | `number` |
 | `pSteamIDUser` | `unknown` |
 | `pvData` | `unknown` |
@@ -396,13 +396,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2297](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2297)
+[index.d.ts:2321](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2321)
 
 ___
 
 ### GetLobbyData
 
-• **GetLobbyData**: (`steamIDLobby`: `unknown`, `pchKey`: `string`) => `string`
+• **GetLobbyData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`) => `string`
 
 #### Type declaration
 
@@ -412,7 +412,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 
 ##### Returns
@@ -421,13 +421,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2289](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2289)
+[index.d.ts:2313](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2313)
 
 ___
 
 ### GetLobbyDataByIndex
 
-• **GetLobbyDataByIndex**: (`steamIDLobby`: `unknown`, `iLobbyData`: `number`, `pchKey`: `string`, `cchKeyBufferSize`: `number`, `pchValue`: `string`, `cchValueBufferSize`: `number`) => `boolean`
+• **GetLobbyDataByIndex**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iLobbyData`: `number`, `pchKey`: `string`, `cchKeyBufferSize`: `number`, `pchValue`: `string`, `cchValueBufferSize`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -437,7 +437,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iLobbyData` | `number` |
 | `pchKey` | `string` |
 | `cchKeyBufferSize` | `number` |
@@ -450,13 +450,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2292](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2292)
+[index.d.ts:2316](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2316)
 
 ___
 
 ### GetLobbyDataCount
 
-• **GetLobbyDataCount**: (`steamIDLobby`: `unknown`) => `number`
+• **GetLobbyDataCount**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -466,7 +466,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -474,13 +474,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2291](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2291)
+[index.d.ts:2315](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2315)
 
 ___
 
 ### GetLobbyGameServer
 
-• **GetLobbyGameServer**: (`steamIDLobby`: `unknown`, `punGameServerIP`: `number`, `punGameServerPort`: `number`, `psteamIDGameServer`: `unknown`) => `boolean`
+• **GetLobbyGameServer**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `punGameServerIP`: `number`, `punGameServerPort`: `number`, `psteamIDGameServer`: `unknown`) => `boolean`
 
 #### Type declaration
 
@@ -490,7 +490,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `punGameServerIP` | `number` |
 | `punGameServerPort` | `number` |
 | `psteamIDGameServer` | `unknown` |
@@ -501,38 +501,38 @@ ___
 
 #### Defined in
 
-[index.d.ts:2300](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2300)
+[index.d.ts:2324](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2324)
 
 ___
 
 ### GetLobbyMemberByIndex
 
-• **GetLobbyMemberByIndex**: (`steamIDLobby`: `unknown`, `iMember`: `number`) => `unknown`
+• **GetLobbyMemberByIndex**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iMember`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDLobby`, `iMember`): `unknown`
+▸ (`steamIDLobby`, `iMember`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iMember` | `number` |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2288](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2288)
+[index.d.ts:2312](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2312)
 
 ___
 
 ### GetLobbyMemberData
 
-• **GetLobbyMemberData**: (`steamIDLobby`: `unknown`, `steamIDUser`: `unknown`, `pchKey`: `string`) => `string`
+• **GetLobbyMemberData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`) => `string`
 
 #### Type declaration
 
@@ -542,8 +542,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
-| `steamIDUser` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 
 ##### Returns
@@ -552,13 +552,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2294](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2294)
+[index.d.ts:2318](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2318)
 
 ___
 
 ### GetLobbyMemberLimit
 
-• **GetLobbyMemberLimit**: (`steamIDLobby`: `unknown`) => `number`
+• **GetLobbyMemberLimit**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -568,7 +568,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -576,37 +576,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2302](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2302)
+[index.d.ts:2326](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2326)
 
 ___
 
 ### GetLobbyOwner
 
-• **GetLobbyOwner**: (`steamIDLobby`: `unknown`) => `unknown`
+• **GetLobbyOwner**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDLobby`): `unknown`
+▸ (`steamIDLobby`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2305](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2305)
+[index.d.ts:2329](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2329)
 
 ___
 
 ### GetNumLobbyMembers
 
-• **GetNumLobbyMembers**: (`steamIDLobby`: `unknown`) => `number`
+• **GetNumLobbyMembers**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -616,7 +616,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -624,13 +624,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2287](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2287)
+[index.d.ts:2311](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2311)
 
 ___
 
 ### InviteUserToLobby
 
-• **InviteUserToLobby**: (`steamIDLobby`: `unknown`, `steamIDInvitee`: `unknown`) => `boolean`
+• **InviteUserToLobby**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDInvitee`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -640,8 +640,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
-| `steamIDInvitee` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDInvitee` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -649,37 +649,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2286](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2286)
+[index.d.ts:2310](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2310)
 
 ___
 
 ### JoinLobby
 
-• **JoinLobby**: (`steamIDLobby`: `unknown`) => `Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `number`  }\>
+• **JoinLobby**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 #### Type declaration
 
-▸ (`steamIDLobby`): `Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `number`  }\>
+▸ (`steamIDLobby`): `Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `number`  }\>
+`Promise`<{ `m_EChatRoomEnterResponse`: `number` ; `m_bLocked`: `boolean` ; `m_rgfChatPermissions`: `number` ; `m_ulSteamIDLobby`: `bigint`  }\>
 
 #### Defined in
 
-[index.d.ts:2284](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2284)
+[index.d.ts:2308](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2308)
 
 ___
 
 ### LeaveLobby
 
-• **LeaveLobby**: (`steamIDLobby`: `unknown`) => `undefined`
+• **LeaveLobby**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -689,7 +689,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -697,7 +697,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2285](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2285)
+[index.d.ts:2309](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2309)
 
 ___
 
@@ -725,13 +725,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2273](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2273)
+[index.d.ts:2297](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2297)
 
 ___
 
 ### RequestLobbyData
 
-• **RequestLobbyData**: (`steamIDLobby`: `unknown`) => `boolean`
+• **RequestLobbyData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -741,7 +741,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -749,7 +749,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2298](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2298)
+[index.d.ts:2322](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2322)
 
 ___
 
@@ -767,13 +767,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2274](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2274)
+[index.d.ts:2298](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2298)
 
 ___
 
 ### SendLobbyChatMsg
 
-• **SendLobbyChatMsg**: (`steamIDLobby`: `unknown`, `pvMsgBody`: `unknown`, `cubMsgBody`: `number`) => `boolean`
+• **SendLobbyChatMsg**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pvMsgBody`: `unknown`, `cubMsgBody`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -783,7 +783,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pvMsgBody` | `unknown` |
 | `cubMsgBody` | `number` |
 
@@ -793,13 +793,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2296](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2296)
+[index.d.ts:2320](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2320)
 
 ___
 
 ### SetLinkedLobby
 
-• **SetLinkedLobby**: (`steamIDLobby`: `unknown`, `steamIDLobbyDependent`: `unknown`) => `boolean`
+• **SetLinkedLobby**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDLobbyDependent`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -809,8 +809,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
-| `steamIDLobbyDependent` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDLobbyDependent` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -818,13 +818,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2307](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2307)
+[index.d.ts:2331](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2331)
 
 ___
 
 ### SetLobbyData
 
-• **SetLobbyData**: (`steamIDLobby`: `unknown`, `pchKey`: `string`, `pchValue`: `string`) => `boolean`
+• **SetLobbyData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`, `pchValue`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -834,7 +834,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 | `pchValue` | `string` |
 
@@ -844,13 +844,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2290](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2290)
+[index.d.ts:2314](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2314)
 
 ___
 
 ### SetLobbyGameServer
 
-• **SetLobbyGameServer**: (`steamIDLobby`: `unknown`, `unGameServerIP`: `number`, `unGameServerPort`: `number`, `steamIDGameServer`: `unknown`) => `undefined`
+• **SetLobbyGameServer**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `unGameServerIP`: `number`, `unGameServerPort`: `number`, `steamIDGameServer`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -860,10 +860,10 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `unGameServerIP` | `number` |
 | `unGameServerPort` | `number` |
-| `steamIDGameServer` | `unknown` |
+| `steamIDGameServer` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -871,13 +871,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2299](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2299)
+[index.d.ts:2323](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2323)
 
 ___
 
 ### SetLobbyJoinable
 
-• **SetLobbyJoinable**: (`steamIDLobby`: `unknown`, `bLobbyJoinable`: `boolean`) => `boolean`
+• **SetLobbyJoinable**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `bLobbyJoinable`: `boolean`) => `boolean`
 
 #### Type declaration
 
@@ -887,7 +887,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `bLobbyJoinable` | `boolean` |
 
 ##### Returns
@@ -896,13 +896,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2304](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2304)
+[index.d.ts:2328](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2328)
 
 ___
 
 ### SetLobbyMemberData
 
-• **SetLobbyMemberData**: (`steamIDLobby`: `unknown`, `pchKey`: `string`, `pchValue`: `string`) => `undefined`
+• **SetLobbyMemberData**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`, `pchValue`: `string`) => `undefined`
 
 #### Type declaration
 
@@ -912,7 +912,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 | `pchValue` | `string` |
 
@@ -922,13 +922,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2295](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2295)
+[index.d.ts:2319](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2319)
 
 ___
 
 ### SetLobbyMemberLimit
 
-• **SetLobbyMemberLimit**: (`steamIDLobby`: `unknown`, `cMaxMembers`: `number`) => `boolean`
+• **SetLobbyMemberLimit**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `cMaxMembers`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -938,7 +938,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `cMaxMembers` | `number` |
 
 ##### Returns
@@ -947,13 +947,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2301](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2301)
+[index.d.ts:2325](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2325)
 
 ___
 
 ### SetLobbyOwner
 
-• **SetLobbyOwner**: (`steamIDLobby`: `unknown`, `steamIDNewOwner`: `unknown`) => `boolean`
+• **SetLobbyOwner**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDNewOwner`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -963,8 +963,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
-| `steamIDNewOwner` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDNewOwner` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -972,13 +972,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2306](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2306)
+[index.d.ts:2330](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2330)
 
 ___
 
 ### SetLobbyType
 
-• **SetLobbyType**: (`steamIDLobby`: `unknown`, `eLobbyType`: `ELobbyType`) => `boolean`
+• **SetLobbyType**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `eLobbyType`: `ELobbyType`) => `boolean`
 
 #### Type declaration
 
@@ -988,7 +988,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `eLobbyType` | `ELobbyType` |
 
 ##### Returns
@@ -997,4 +997,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2303](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2303)
+[index.d.ts:2327](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2327)

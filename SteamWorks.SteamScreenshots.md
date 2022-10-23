@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[index.d.ts:2518](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2518)
+[index.d.ts:2542](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2542)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2525](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2525)
+[index.d.ts:2549](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2549)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2520](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2520)
+[index.d.ts:2544](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2544)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2524](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2524)
+[index.d.ts:2548](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2548)
 
 ___
 
@@ -134,13 +134,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2521](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2521)
+[index.d.ts:2545](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2545)
 
 ___
 
 ### TagPublishedFile
 
-• **TagPublishedFile**: (`hScreenshot`: `number`, `unPublishedFileID`: `number`) => `boolean`
+• **TagPublishedFile**: (`hScreenshot`: `number`, `unPublishedFileID`: `bigint`) => `boolean`
 
 #### Type declaration
 
@@ -151,7 +151,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `hScreenshot` | `number` |
-| `unPublishedFileID` | `number` |
+| `unPublishedFileID` | `bigint` |
 
 ##### Returns
 
@@ -159,13 +159,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2523](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2523)
+[index.d.ts:2547](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2547)
 
 ___
 
 ### TagUser
 
-• **TagUser**: (`hScreenshot`: `number`, `steamID`: `unknown`) => `boolean`
+• **TagUser**: (`hScreenshot`: `number`, `steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -176,7 +176,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `hScreenshot` | `number` |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -184,7 +184,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2522](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2522)
+[index.d.ts:2546](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2546)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2519](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2519)
+[index.d.ts:2543](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2543)
 
 ___
 
@@ -229,4 +229,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2517](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2517)
+[index.d.ts:2541](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2541)

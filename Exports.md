@@ -1,4 +1,4 @@
-# Steamworks - v1.1.2
+# Steamworks - v1.2.0
 
 ## Table of contents
 

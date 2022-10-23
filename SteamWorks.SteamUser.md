@@ -43,7 +43,7 @@
 
 ### AdvertiseGame
 
-• **AdvertiseGame**: (`steamIDGameServer`: `unknown`, `unIPServer`: `number`, `usPortServer`: `number`) => `undefined`
+• **AdvertiseGame**: (`steamIDGameServer`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `unIPServer`: `number`, `usPortServer`: `number`) => `undefined`
 
 #### Type declaration
 
@@ -53,7 +53,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDGameServer` | `unknown` |
+| `steamIDGameServer` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `unIPServer` | `number` |
 | `usPortServer` | `number` |
 
@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[index.d.ts:2135](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2135)
+[index.d.ts:2159](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2159)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2134](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2134)
+[index.d.ts:2158](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2158)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2143](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2143)
+[index.d.ts:2167](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2167)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2144](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2144)
+[index.d.ts:2168](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2168)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2141](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2141)
+[index.d.ts:2165](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2165)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2142](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2142)
+[index.d.ts:2166](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2166)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2117](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2117)
+[index.d.ts:2141](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2141)
 
 ___
 
@@ -195,13 +195,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2147](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2147)
+[index.d.ts:2171](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2171)
 
 ___
 
 ### BeginAuthSession
 
-• **BeginAuthSession**: (`pAuthTicket`: `unknown`, `cbAuthTicket`: `number`, `steamID`: `unknown`) => `EBeginAuthSessionResult`
+• **BeginAuthSession**: (`pAuthTicket`: `unknown`, `cbAuthTicket`: `number`, `steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `EBeginAuthSessionResult`
 
 #### Type declaration
 
@@ -213,7 +213,7 @@ ___
 | :------ | :------ |
 | `pAuthTicket` | `unknown` |
 | `cbAuthTicket` | `number` |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2130](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2130)
+[index.d.ts:2154](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2154)
 
 ___
 
@@ -245,7 +245,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2132](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2132)
+[index.d.ts:2156](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2156)
 
 ___
 
@@ -274,13 +274,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2127](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2127)
+[index.d.ts:2151](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2151)
 
 ___
 
 ### EndAuthSession
 
-• **EndAuthSession**: (`steamID`: `unknown`) => `undefined`
+• **EndAuthSession**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -290,7 +290,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -298,7 +298,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2131](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2131)
+[index.d.ts:2155](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2155)
 
 ___
 
@@ -324,7 +324,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2129](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2129)
+[index.d.ts:2153](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2153)
 
 ___
 
@@ -350,7 +350,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2125](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2125)
+[index.d.ts:2149](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2149)
 
 ___
 
@@ -368,7 +368,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2146](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2146)
+[index.d.ts:2170](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2170)
 
 ___
 
@@ -394,7 +394,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2137](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2137)
+[index.d.ts:2161](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2161)
 
 ___
 
@@ -419,7 +419,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2138](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2138)
+[index.d.ts:2162](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2162)
 
 ___
 
@@ -437,7 +437,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2116](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2116)
+[index.d.ts:2140](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2140)
 
 ___
 
@@ -455,7 +455,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2145](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2145)
+[index.d.ts:2169](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2169)
 
 ___
 
@@ -473,25 +473,25 @@ ___
 
 #### Defined in
 
-[index.d.ts:2139](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2139)
+[index.d.ts:2163](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2163)
 
 ___
 
 ### GetSteamID
 
-• **GetSteamID**: () => `unknown`
+• **GetSteamID**: () => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (): `unknown`
+▸ (): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2118](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2118)
+[index.d.ts:2142](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2142)
 
 ___
 
@@ -516,7 +516,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2122](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2122)
+[index.d.ts:2146](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2146)
 
 ___
 
@@ -548,7 +548,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2126](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2126)
+[index.d.ts:2150](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2150)
 
 ___
 
@@ -566,13 +566,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2128](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2128)
+[index.d.ts:2152](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2152)
 
 ___
 
 ### InitiateGameConnection\_DEPRECATED
 
-• **InitiateGameConnection\_DEPRECATED**: (`pAuthBlob`: `unknown`, `cbMaxAuthBlob`: `number`, `steamIDGameServer`: `unknown`, `unIPServer`: `number`, `usPortServer`: `number`, `bSecure`: `boolean`) => `number`
+• **InitiateGameConnection\_DEPRECATED**: (`pAuthBlob`: `unknown`, `cbMaxAuthBlob`: `number`, `steamIDGameServer`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `unIPServer`: `number`, `usPortServer`: `number`, `bSecure`: `boolean`) => `number`
 
 #### Type declaration
 
@@ -584,7 +584,7 @@ ___
 | :------ | :------ |
 | `pAuthBlob` | `unknown` |
 | `cbMaxAuthBlob` | `number` |
-| `steamIDGameServer` | `unknown` |
+| `steamIDGameServer` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `unIPServer` | `number` |
 | `usPortServer` | `number` |
 | `bSecure` | `boolean` |
@@ -595,7 +595,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2119](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2119)
+[index.d.ts:2143](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2143)
 
 ___
 
@@ -620,7 +620,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2136](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2136)
+[index.d.ts:2160](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2160)
 
 ___
 
@@ -644,7 +644,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2140](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2140)
+[index.d.ts:2164](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2164)
 
 ___
 
@@ -662,7 +662,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2123](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2123)
+[index.d.ts:2147](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2147)
 
 ___
 
@@ -680,7 +680,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2124](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2124)
+[index.d.ts:2148](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2148)
 
 ___
 
@@ -705,13 +705,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2120](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2120)
+[index.d.ts:2144](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2144)
 
 ___
 
 ### TrackAppUsageEvent
 
-• **TrackAppUsageEvent**: (`gameID`: `unknown`, `eAppUsageEvent`: `number`, `pchExtraInfo`: `string`) => `undefined`
+• **TrackAppUsageEvent**: (`gameID`: [`CGameID`](../wiki/SteamWorks.CGameID), `eAppUsageEvent`: `number`, `pchExtraInfo`: `string`) => `undefined`
 
 #### Type declaration
 
@@ -721,7 +721,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `gameID` | `unknown` |
+| `gameID` | [`CGameID`](../wiki/SteamWorks.CGameID) |
 | `eAppUsageEvent` | `number` |
 | `pchExtraInfo` | `string` |
 
@@ -731,13 +731,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2121](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2121)
+[index.d.ts:2145](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2145)
 
 ___
 
 ### UserHasLicenseForApp
 
-• **UserHasLicenseForApp**: (`steamID`: `unknown`, `appID`: `number`) => `EUserHasLicenseForAppResult`
+• **UserHasLicenseForApp**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `appID`: `number`) => `EUserHasLicenseForAppResult`
 
 #### Type declaration
 
@@ -747,7 +747,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `appID` | `number` |
 
 ##### Returns
@@ -756,4 +756,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2133](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2133)
+[index.d.ts:2157](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2157)

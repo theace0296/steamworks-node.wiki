@@ -109,13 +109,13 @@
 
 #### Defined in
 
-[index.d.ts:2178](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2178)
+[index.d.ts:2202](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2202)
 
 ___
 
 ### ActivateGameOverlayInviteDialog
 
-• **ActivateGameOverlayInviteDialog**: (`steamIDLobby`: `unknown`) => `undefined`
+• **ActivateGameOverlayInviteDialog**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -125,7 +125,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2183](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2183)
+[index.d.ts:2207](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2207)
 
 ___
 
@@ -157,13 +157,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2225](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2225)
+[index.d.ts:2249](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2249)
 
 ___
 
 ### ActivateGameOverlayRemotePlayTogetherInviteDialog
 
-• **ActivateGameOverlayRemotePlayTogetherInviteDialog**: (`steamIDLobby`: `unknown`) => `undefined`
+• **ActivateGameOverlayRemotePlayTogetherInviteDialog**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -173,7 +173,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2223](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2223)
+[index.d.ts:2247](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2247)
 
 ___
 
@@ -206,13 +206,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2181](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2181)
+[index.d.ts:2205](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2205)
 
 ___
 
 ### ActivateGameOverlayToUser
 
-• **ActivateGameOverlayToUser**: (`pchDialog`: `string`, `steamID`: `unknown`) => `undefined`
+• **ActivateGameOverlayToUser**: (`pchDialog`: `string`, `steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -223,7 +223,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `pchDialog` | `string` |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -231,7 +231,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2179](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2179)
+[index.d.ts:2203](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2203)
 
 ___
 
@@ -256,13 +256,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2180](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2180)
+[index.d.ts:2204](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2204)
 
 ___
 
 ### BHasEquippedProfileItem
 
-• **BHasEquippedProfileItem**: (`steamID`: `unknown`, `itemType`: `ECommunityProfileItemType`) => `boolean`
+• **BHasEquippedProfileItem**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `itemType`: `ECommunityProfileItemType`) => `boolean`
 
 #### Type declaration
 
@@ -272,7 +272,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `itemType` | `ECommunityProfileItemType` |
 
 ##### Returns
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2227](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2227)
+[index.d.ts:2251](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2251)
 
 ___
 
@@ -299,13 +299,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2194](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2194)
+[index.d.ts:2218](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2218)
 
 ___
 
 ### CloseClanChatWindowInSteam
 
-• **CloseClanChatWindowInSteam**: (`steamIDClanChat`: `unknown`) => `boolean`
+• **CloseClanChatWindowInSteam**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -315,7 +315,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -323,7 +323,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2213](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2213)
+[index.d.ts:2237](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2237)
 
 ___
 
@@ -348,7 +348,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2173](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2173)
+[index.d.ts:2197](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2197)
 
 ___
 
@@ -372,38 +372,38 @@ ___
 
 #### Defined in
 
-[index.d.ts:2219](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2219)
+[index.d.ts:2243](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2243)
 
 ___
 
 ### GetChatMemberByIndex
 
-• **GetChatMemberByIndex**: (`steamIDClan`: `unknown`, `iUser`: `number`) => `unknown`
+• **GetChatMemberByIndex**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iUser`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDClan`, `iUser`): `unknown`
+▸ (`steamIDClan`, `iUser`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iUser` | `number` |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2207](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2207)
+[index.d.ts:2231](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2231)
 
 ___
 
 ### GetClanActivityCounts
 
-• **GetClanActivityCounts**: (`steamIDClan`: `unknown`, `pnOnline`: `number`, `pnInGame`: `number`, `pnChatting`: `number`) => `boolean`
+• **GetClanActivityCounts**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pnOnline`: `number`, `pnInGame`: `number`, `pnChatting`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -413,7 +413,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pnOnline` | `number` |
 | `pnInGame` | `number` |
 | `pnChatting` | `number` |
@@ -424,17 +424,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2172](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2172)
+[index.d.ts:2196](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2196)
 
 ___
 
 ### GetClanByIndex
 
-• **GetClanByIndex**: (`iClan`: `number`) => `unknown`
+• **GetClanByIndex**: (`iClan`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`iClan`): `unknown`
+▸ (`iClan`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
@@ -444,17 +444,17 @@ ___
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2169](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2169)
+[index.d.ts:2193](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2193)
 
 ___
 
 ### GetClanChatMemberCount
 
-• **GetClanChatMemberCount**: (`steamIDClan`: `unknown`) => `number`
+• **GetClanChatMemberCount**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -464,7 +464,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -472,13 +472,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2206](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2206)
+[index.d.ts:2230](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2230)
 
 ___
 
 ### GetClanChatMessage
 
-• **GetClanChatMessage**: (`steamIDClanChat`: `unknown`, `iMessage`: `number`, `prgchText`: `unknown`, `cchTextMax`: `number`, `peChatEntryType`: `unknown`, `psteamidChatter`: `unknown`) => `number`
+• **GetClanChatMessage**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iMessage`: `number`, `prgchText`: `unknown`, `cchTextMax`: `number`, `peChatEntryType`: `unknown`, `psteamidChatter`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -488,7 +488,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iMessage` | `number` |
 | `prgchText` | `unknown` |
 | `cchTextMax` | `number` |
@@ -501,7 +501,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2209](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2209)
+[index.d.ts:2233](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2233)
 
 ___
 
@@ -519,13 +519,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2168](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2168)
+[index.d.ts:2192](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2192)
 
 ___
 
 ### GetClanName
 
-• **GetClanName**: (`steamIDClan`: `unknown`) => `string`
+• **GetClanName**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `string`
 
 #### Type declaration
 
@@ -535,7 +535,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -543,38 +543,38 @@ ___
 
 #### Defined in
 
-[index.d.ts:2170](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2170)
+[index.d.ts:2194](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2194)
 
 ___
 
 ### GetClanOfficerByIndex
 
-• **GetClanOfficerByIndex**: (`steamIDClan`: `unknown`, `iOfficer`: `number`) => `unknown`
+• **GetClanOfficerByIndex**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iOfficer`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDClan`, `iOfficer`): `unknown`
+▸ (`steamIDClan`, `iOfficer`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iOfficer` | `number` |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2191](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2191)
+[index.d.ts:2215](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2215)
 
 ___
 
 ### GetClanOfficerCount
 
-• **GetClanOfficerCount**: (`steamIDClan`: `unknown`) => `number`
+• **GetClanOfficerCount**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -584,7 +584,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -592,37 +592,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2190](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2190)
+[index.d.ts:2214](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2214)
 
 ___
 
 ### GetClanOwner
 
-• **GetClanOwner**: (`steamIDClan`: `unknown`) => `unknown`
+• **GetClanOwner**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDClan`): `unknown`
+▸ (`steamIDClan`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2189](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2189)
+[index.d.ts:2213](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2213)
 
 ___
 
 ### GetClanTag
 
-• **GetClanTag**: (`steamIDClan`: `unknown`) => `string`
+• **GetClanTag**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `string`
 
 #### Type declaration
 
@@ -632,7 +632,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -640,17 +640,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2171](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2171)
+[index.d.ts:2195](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2195)
 
 ___
 
 ### GetCoplayFriend
 
-• **GetCoplayFriend**: (`iCoplayFriend`: `number`) => `unknown`
+• **GetCoplayFriend**: (`iCoplayFriend`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`iCoplayFriend`): `unknown`
+▸ (`iCoplayFriend`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
@@ -660,11 +660,11 @@ ___
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2201](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2201)
+[index.d.ts:2225](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2225)
 
 ___
 
@@ -682,41 +682,41 @@ ___
 
 #### Defined in
 
-[index.d.ts:2200](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2200)
+[index.d.ts:2224](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2224)
 
 ___
 
 ### GetFollowerCount
 
-• **GetFollowerCount**: (`steamID`: `unknown`) => `Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: `unknown`  }\>
+• **GetFollowerCount**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamID`): `Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: `unknown`  }\>
+▸ (`steamID`): `Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: `unknown`  }\>
+`Promise`<{ `m_eResult`: `EResult` ; `m_nCount`: `number` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2217](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2217)
+[index.d.ts:2241](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2241)
 
 ___
 
 ### GetFriendByIndex
 
-• **GetFriendByIndex**: (`iFriend`: `number`, `iFriendFlags`: `number`) => `unknown`
+• **GetFriendByIndex**: (`iFriend`: `number`, `iFriendFlags`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`iFriend`, `iFriendFlags`): `unknown`
+▸ (`iFriend`, `iFriendFlags`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
@@ -727,17 +727,17 @@ ___
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2154](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2154)
+[index.d.ts:2178](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2178)
 
 ___
 
 ### GetFriendCoplayGame
 
-• **GetFriendCoplayGame**: (`steamIDFriend`: `unknown`) => `number`
+• **GetFriendCoplayGame**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -747,7 +747,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -755,13 +755,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2203](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2203)
+[index.d.ts:2227](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2227)
 
 ___
 
 ### GetFriendCoplayTime
 
-• **GetFriendCoplayTime**: (`steamIDFriend`: `unknown`) => `number`
+• **GetFriendCoplayTime**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -771,7 +771,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -779,7 +779,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2202](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2202)
+[index.d.ts:2226](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2226)
 
 ___
 
@@ -803,13 +803,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2153](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2153)
+[index.d.ts:2177](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2177)
 
 ___
 
 ### GetFriendCountFromSource
 
-• **GetFriendCountFromSource**: (`steamIDSource`: `unknown`) => `number`
+• **GetFriendCountFromSource**: (`steamIDSource`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -819,7 +819,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDSource` | `unknown` |
+| `steamIDSource` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -827,38 +827,38 @@ ___
 
 #### Defined in
 
-[index.d.ts:2174](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2174)
+[index.d.ts:2198](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2198)
 
 ___
 
 ### GetFriendFromSourceByIndex
 
-• **GetFriendFromSourceByIndex**: (`steamIDSource`: `unknown`, `iFriend`: `number`) => `unknown`
+• **GetFriendFromSourceByIndex**: (`steamIDSource`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iFriend`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`steamIDSource`, `iFriend`): `unknown`
+▸ (`steamIDSource`, `iFriend`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDSource` | `unknown` |
+| `steamIDSource` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iFriend` | `number` |
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2175](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2175)
+[index.d.ts:2199](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2199)
 
 ___
 
 ### GetFriendGamePlayed
 
-• **GetFriendGamePlayed**: (`steamIDFriend`: `unknown`, `pFriendGameInfo`: `FriendGameInfo_t`) => `boolean`
+• **GetFriendGamePlayed**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pFriendGameInfo`: `FriendGameInfo_t`) => `boolean`
 
 #### Type declaration
 
@@ -868,7 +868,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pFriendGameInfo` | `FriendGameInfo_t` |
 
 ##### Returns
@@ -877,13 +877,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2158](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2158)
+[index.d.ts:2182](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2182)
 
 ___
 
 ### GetFriendMessage
 
-• **GetFriendMessage**: (`steamIDFriend`: `unknown`, `iMessageID`: `number`, `pvData`: `unknown`, `cubData`: `number`, `peChatEntryType`: `unknown`) => `number`
+• **GetFriendMessage**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iMessageID`: `number`, `pvData`: `unknown`, `cubData`: `number`, `peChatEntryType`: `unknown`) => `number`
 
 #### Type declaration
 
@@ -893,7 +893,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iMessageID` | `number` |
 | `pvData` | `unknown` |
 | `cubData` | `number` |
@@ -905,13 +905,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2216](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2216)
+[index.d.ts:2240](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2240)
 
 ___
 
 ### GetFriendPersonaName
 
-• **GetFriendPersonaName**: (`steamIDFriend`: `unknown`) => `string`
+• **GetFriendPersonaName**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `string`
 
 #### Type declaration
 
@@ -921,7 +921,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -929,13 +929,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2157](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2157)
+[index.d.ts:2181](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2181)
 
 ___
 
 ### GetFriendPersonaNameHistory
 
-• **GetFriendPersonaNameHistory**: (`steamIDFriend`: `unknown`, `iPersonaName`: `number`) => `string`
+• **GetFriendPersonaNameHistory**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iPersonaName`: `number`) => `string`
 
 #### Type declaration
 
@@ -945,7 +945,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iPersonaName` | `number` |
 
 ##### Returns
@@ -954,13 +954,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2159](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2159)
+[index.d.ts:2183](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2183)
 
 ___
 
 ### GetFriendPersonaState
 
-• **GetFriendPersonaState**: (`steamIDFriend`: `unknown`) => `EPersonaState`
+• **GetFriendPersonaState**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `EPersonaState`
 
 #### Type declaration
 
@@ -970,7 +970,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -978,13 +978,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2156](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2156)
+[index.d.ts:2180](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2180)
 
 ___
 
 ### GetFriendRelationship
 
-• **GetFriendRelationship**: (`steamIDFriend`: `unknown`) => `EFriendRelationship`
+• **GetFriendRelationship**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `EFriendRelationship`
 
 #### Type declaration
 
@@ -994,7 +994,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1002,13 +1002,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2155](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2155)
+[index.d.ts:2179](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2179)
 
 ___
 
 ### GetFriendRichPresence
 
-• **GetFriendRichPresence**: (`steamIDFriend`: `unknown`, `pchKey`: `string`) => `string`
+• **GetFriendRichPresence**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchKey`: `string`) => `string`
 
 #### Type declaration
 
@@ -1018,7 +1018,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchKey` | `string` |
 
 ##### Returns
@@ -1027,13 +1027,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2195](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2195)
+[index.d.ts:2219](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2219)
 
 ___
 
 ### GetFriendRichPresenceKeyByIndex
 
-• **GetFriendRichPresenceKeyByIndex**: (`steamIDFriend`: `unknown`, `iKey`: `number`) => `string`
+• **GetFriendRichPresenceKeyByIndex**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iKey`: `number`) => `string`
 
 #### Type declaration
 
@@ -1043,7 +1043,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iKey` | `number` |
 
 ##### Returns
@@ -1052,13 +1052,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2197](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2197)
+[index.d.ts:2221](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2221)
 
 ___
 
 ### GetFriendRichPresenceKeyCount
 
-• **GetFriendRichPresenceKeyCount**: (`steamIDFriend`: `unknown`) => `number`
+• **GetFriendRichPresenceKeyCount**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -1068,7 +1068,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1076,13 +1076,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2196](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2196)
+[index.d.ts:2220](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2220)
 
 ___
 
 ### GetFriendSteamLevel
 
-• **GetFriendSteamLevel**: (`steamIDFriend`: `unknown`) => `number`
+• **GetFriendSteamLevel**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -1092,7 +1092,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1100,7 +1100,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2160](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2160)
+[index.d.ts:2184](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2184)
 
 ___
 
@@ -1118,7 +1118,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2162](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2162)
+[index.d.ts:2186](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2186)
 
 ___
 
@@ -1142,7 +1142,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2163](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2163)
+[index.d.ts:2187](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2187)
 
 ___
 
@@ -1166,7 +1166,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2165](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2165)
+[index.d.ts:2189](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2189)
 
 ___
 
@@ -1192,7 +1192,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2166](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2166)
+[index.d.ts:2190](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2190)
 
 ___
 
@@ -1216,13 +1216,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2164](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2164)
+[index.d.ts:2188](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2188)
 
 ___
 
 ### GetLargeFriendAvatar
 
-• **GetLargeFriendAvatar**: (`steamIDFriend`: `unknown`) => `number`
+• **GetLargeFriendAvatar**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -1232,7 +1232,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1240,13 +1240,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2186](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2186)
+[index.d.ts:2210](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2210)
 
 ___
 
 ### GetMediumFriendAvatar
 
-• **GetMediumFriendAvatar**: (`steamIDFriend`: `unknown`) => `number`
+• **GetMediumFriendAvatar**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -1256,7 +1256,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1264,7 +1264,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2185](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2185)
+[index.d.ts:2209](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2209)
 
 ___
 
@@ -1282,7 +1282,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2222](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2222)
+[index.d.ts:2246](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2246)
 
 ___
 
@@ -1300,7 +1300,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2150](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2150)
+[index.d.ts:2174](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2174)
 
 ___
 
@@ -1318,13 +1318,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2152](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2152)
+[index.d.ts:2176](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2176)
 
 ___
 
 ### GetPlayerNickname
 
-• **GetPlayerNickname**: (`steamIDPlayer`: `unknown`) => `string`
+• **GetPlayerNickname**: (`steamIDPlayer`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `string`
 
 #### Type declaration
 
@@ -1334,7 +1334,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDPlayer` | `unknown` |
+| `steamIDPlayer` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1342,13 +1342,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2161](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2161)
+[index.d.ts:2185](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2185)
 
 ___
 
 ### GetProfileItemPropertyString
 
-• **GetProfileItemPropertyString**: (`steamID`: `unknown`, `itemType`: `ECommunityProfileItemType`, `prop`: `ECommunityProfileItemProperty`) => `string`
+• **GetProfileItemPropertyString**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `itemType`: `ECommunityProfileItemType`, `prop`: `ECommunityProfileItemProperty`) => `string`
 
 #### Type declaration
 
@@ -1358,7 +1358,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `itemType` | `ECommunityProfileItemType` |
 | `prop` | `ECommunityProfileItemProperty` |
 
@@ -1368,13 +1368,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2228](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2228)
+[index.d.ts:2252](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2252)
 
 ___
 
 ### GetProfileItemPropertyUint
 
-• **GetProfileItemPropertyUint**: (`steamID`: `unknown`, `itemType`: `ECommunityProfileItemType`, `prop`: `ECommunityProfileItemProperty`) => `number`
+• **GetProfileItemPropertyUint**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `itemType`: `ECommunityProfileItemType`, `prop`: `ECommunityProfileItemProperty`) => `number`
 
 #### Type declaration
 
@@ -1384,7 +1384,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `itemType` | `ECommunityProfileItemType` |
 | `prop` | `ECommunityProfileItemProperty` |
 
@@ -1394,13 +1394,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2229](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2229)
+[index.d.ts:2253](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2253)
 
 ___
 
 ### GetSmallFriendAvatar
 
-• **GetSmallFriendAvatar**: (`steamIDFriend`: `unknown`) => `number`
+• **GetSmallFriendAvatar**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `number`
 
 #### Type declaration
 
@@ -1410,7 +1410,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1418,7 +1418,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2184](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2184)
+[index.d.ts:2208](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2208)
 
 ___
 
@@ -1436,13 +1436,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2192](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2192)
+[index.d.ts:2216](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2216)
 
 ___
 
 ### HasFriend
 
-• **HasFriend**: (`steamIDFriend`: `unknown`, `iFriendFlags`: `number`) => `boolean`
+• **HasFriend**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `iFriendFlags`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -1452,7 +1452,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `iFriendFlags` | `number` |
 
 ##### Returns
@@ -1461,13 +1461,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2167](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2167)
+[index.d.ts:2191](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2191)
 
 ___
 
 ### InviteUserToGame
 
-• **InviteUserToGame**: (`steamIDFriend`: `unknown`, `pchConnectString`: `string`) => `boolean`
+• **InviteUserToGame**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchConnectString`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1477,7 +1477,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchConnectString` | `string` |
 
 ##### Returns
@@ -1486,13 +1486,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2199](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2199)
+[index.d.ts:2223](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2223)
 
 ___
 
 ### IsClanChatAdmin
 
-• **IsClanChatAdmin**: (`steamIDClanChat`: `unknown`, `steamIDUser`: `unknown`) => `boolean`
+• **IsClanChatAdmin**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1502,8 +1502,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
-| `steamIDUser` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1511,13 +1511,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2210](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2210)
+[index.d.ts:2234](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2234)
 
 ___
 
 ### IsClanChatWindowOpenInSteam
 
-• **IsClanChatWindowOpenInSteam**: (`steamIDClanChat`: `unknown`) => `boolean`
+• **IsClanChatWindowOpenInSteam**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1527,7 +1527,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1535,13 +1535,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2211](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2211)
+[index.d.ts:2235](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2235)
 
 ___
 
 ### IsClanOfficialGameGroup
 
-• **IsClanOfficialGameGroup**: (`steamIDClan`: `unknown`) => `boolean`
+• **IsClanOfficialGameGroup**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1551,7 +1551,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1559,13 +1559,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2221](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2221)
+[index.d.ts:2245](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2245)
 
 ___
 
 ### IsClanPublic
 
-• **IsClanPublic**: (`steamIDClan`: `unknown`) => `boolean`
+• **IsClanPublic**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1575,7 +1575,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1583,37 +1583,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2220](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2220)
+[index.d.ts:2244](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2244)
 
 ___
 
 ### IsFollowing
 
-• **IsFollowing**: (`steamID`: `unknown`) => `Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+• **IsFollowing**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamID`): `Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+▸ (`steamID`): `Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+`Promise`<{ `m_bIsFollowing`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2218](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2218)
+[index.d.ts:2242](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2242)
 
 ___
 
 ### IsUserInSource
 
-• **IsUserInSource**: (`steamIDUser`: `unknown`, `steamIDSource`: `unknown`) => `boolean`
+• **IsUserInSource**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `steamIDSource`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1623,8 +1623,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
-| `steamIDSource` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
+| `steamIDSource` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1632,37 +1632,37 @@ ___
 
 #### Defined in
 
-[index.d.ts:2176](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2176)
+[index.d.ts:2200](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2200)
 
 ___
 
 ### JoinClanChatRoom
 
-• **JoinClanChatRoom**: (`steamIDClan`: `unknown`) => `Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: `unknown`  }\>
+• **JoinClanChatRoom**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamIDClan`): `Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: `unknown`  }\>
+▸ (`steamIDClan`): `Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: `unknown`  }\>
+`Promise`<{ `m_eChatRoomEnterResponse`: `EChatRoomEnterResponse` ; `m_steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2204](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2204)
+[index.d.ts:2228](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2228)
 
 ___
 
 ### LeaveClanChatRoom
 
-• **LeaveClanChatRoom**: (`steamIDClan`: `unknown`) => `boolean`
+• **LeaveClanChatRoom**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1672,7 +1672,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1680,13 +1680,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2205](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2205)
+[index.d.ts:2229](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2229)
 
 ___
 
 ### OpenClanChatWindowInSteam
 
-• **OpenClanChatWindowInSteam**: (`steamIDClanChat`: `unknown`) => `boolean`
+• **OpenClanChatWindowInSteam**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -1696,7 +1696,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1704,7 +1704,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2212](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2212)
+[index.d.ts:2236](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2236)
 
 ___
 
@@ -1728,13 +1728,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2224](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2224)
+[index.d.ts:2248](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2248)
 
 ___
 
 ### ReplyToFriendMessage
 
-• **ReplyToFriendMessage**: (`steamIDFriend`: `unknown`, `pchMsgToSend`: `string`) => `boolean`
+• **ReplyToFriendMessage**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchMsgToSend`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1744,7 +1744,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchMsgToSend` | `string` |
 
 ##### Returns
@@ -1753,61 +1753,61 @@ ___
 
 #### Defined in
 
-[index.d.ts:2215](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2215)
+[index.d.ts:2239](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2239)
 
 ___
 
 ### RequestClanOfficerList
 
-• **RequestClanOfficerList**: (`steamIDClan`: `unknown`) => `Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: `unknown`  }\>
+• **RequestClanOfficerList**: (`steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamIDClan`): `Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: `unknown`  }\>
+▸ (`steamIDClan`): `Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClan` | `unknown` |
+| `steamIDClan` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: `unknown`  }\>
+`Promise`<{ `m_bSuccess`: `number` ; `m_cOfficers`: `number` ; `m_steamIDClan`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2188](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2188)
+[index.d.ts:2212](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2212)
 
 ___
 
 ### RequestEquippedProfileItems
 
-• **RequestEquippedProfileItems**: (`steamID`: `unknown`) => `Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+• **RequestEquippedProfileItems**: (`steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Type declaration
 
-▸ (`steamID`): `Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+▸ (`steamID`): `Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `steamID` | `unknown` |
+| `steamID` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
-`Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: `unknown`  }\>
+`Promise`<{ `m_bHasAnimatedAvatar`: `boolean` ; `m_bHasAvatarFrame`: `boolean` ; `m_bHasMiniProfileBackground`: `boolean` ; `m_bHasProfileBackground`: `boolean` ; `m_bHasProfileModifier`: `boolean` ; `m_eResult`: `EResult` ; `m_steamID`: [`CSteamID`](../wiki/SteamWorks.CSteamID)  }\>
 
 #### Defined in
 
-[index.d.ts:2226](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2226)
+[index.d.ts:2250](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2250)
 
 ___
 
 ### RequestFriendRichPresence
 
-• **RequestFriendRichPresence**: (`steamIDFriend`: `unknown`) => `undefined`
+• **RequestFriendRichPresence**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -1817,7 +1817,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1825,13 +1825,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2198](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2198)
+[index.d.ts:2222](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2222)
 
 ___
 
 ### RequestUserInformation
 
-• **RequestUserInformation**: (`steamIDUser`: `unknown`, `bRequireNameOnly`: `boolean`) => `boolean`
+• **RequestUserInformation**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `bRequireNameOnly`: `boolean`) => `boolean`
 
 #### Type declaration
 
@@ -1841,7 +1841,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `bRequireNameOnly` | `boolean` |
 
 ##### Returns
@@ -1850,13 +1850,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2187](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2187)
+[index.d.ts:2211](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2211)
 
 ___
 
 ### SendClanChatMessage
 
-• **SendClanChatMessage**: (`steamIDClanChat`: `unknown`, `pchText`: `string`) => `boolean`
+• **SendClanChatMessage**: (`steamIDClanChat`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchText`: `string`) => `boolean`
 
 #### Type declaration
 
@@ -1866,7 +1866,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDClanChat` | `unknown` |
+| `steamIDClanChat` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchText` | `string` |
 
 ##### Returns
@@ -1875,13 +1875,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2208](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2208)
+[index.d.ts:2232](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2232)
 
 ___
 
 ### SetInGameVoiceSpeaking
 
-• **SetInGameVoiceSpeaking**: (`steamIDUser`: `unknown`, `bSpeaking`: `boolean`) => `undefined`
+• **SetInGameVoiceSpeaking**: (`steamIDUser`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `bSpeaking`: `boolean`) => `undefined`
 
 #### Type declaration
 
@@ -1891,7 +1891,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUser` | `unknown` |
+| `steamIDUser` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `bSpeaking` | `boolean` |
 
 ##### Returns
@@ -1900,7 +1900,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2177](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2177)
+[index.d.ts:2201](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2201)
 
 ___
 
@@ -1924,7 +1924,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2214](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2214)
+[index.d.ts:2238](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2238)
 
 ___
 
@@ -1948,13 +1948,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2151](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2151)
+[index.d.ts:2175](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2175)
 
 ___
 
 ### SetPlayedWith
 
-• **SetPlayedWith**: (`steamIDUserPlayedWith`: `unknown`) => `undefined`
+• **SetPlayedWith**: (`steamIDUserPlayedWith`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `undefined`
 
 #### Type declaration
 
@@ -1964,7 +1964,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDUserPlayedWith` | `unknown` |
+| `steamIDUserPlayedWith` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -1972,7 +1972,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2182](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2182)
+[index.d.ts:2206](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2206)
 
 ___
 
@@ -1997,4 +1997,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2193](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2193)
+[index.d.ts:2217](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2217)

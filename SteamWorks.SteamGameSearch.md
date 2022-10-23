@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[index.d.ts:2332](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2332)
+[index.d.ts:2356](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2356)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2329](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2329)
+[index.d.ts:2353](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2353)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2340](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2340)
+[index.d.ts:2364](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2364)
 
 ___
 
@@ -98,13 +98,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2333](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2333)
+[index.d.ts:2357](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2357)
 
 ___
 
 ### EndGame
 
-• **EndGame**: (`ullUniqueGameID`: `number`) => `EGameSearchErrorCode_t`
+• **EndGame**: (`ullUniqueGameID`: `bigint`) => `EGameSearchErrorCode_t`
 
 #### Type declaration
 
@@ -114,7 +114,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ullUniqueGameID` | `number` |
+| `ullUniqueGameID` | `bigint` |
 
 ##### Returns
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2342](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2342)
+[index.d.ts:2366](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2366)
 
 ___
 
@@ -140,13 +140,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2335](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2335)
+[index.d.ts:2359](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2359)
 
 ___
 
 ### HostConfirmGameStart
 
-• **HostConfirmGameStart**: (`ullUniqueGameID`: `number`) => `EGameSearchErrorCode_t`
+• **HostConfirmGameStart**: (`ullUniqueGameID`: `bigint`) => `EGameSearchErrorCode_t`
 
 #### Type declaration
 
@@ -156,7 +156,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ullUniqueGameID` | `number` |
+| `ullUniqueGameID` | `bigint` |
 
 ##### Returns
 
@@ -164,7 +164,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2339](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2339)
+[index.d.ts:2363](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2363)
 
 ___
 
@@ -190,13 +190,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2338](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2338)
+[index.d.ts:2362](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2362)
 
 ___
 
 ### RetrieveConnectionDetails
 
-• **RetrieveConnectionDetails**: (`steamIDHost`: `unknown`, `pchConnectionDetails`: `string`, `cubConnectionDetails`: `number`) => `EGameSearchErrorCode_t`
+• **RetrieveConnectionDetails**: (`steamIDHost`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pchConnectionDetails`: `string`, `cubConnectionDetails`: `number`) => `EGameSearchErrorCode_t`
 
 #### Type declaration
 
@@ -206,7 +206,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDHost` | `unknown` |
+| `steamIDHost` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pchConnectionDetails` | `string` |
 | `cubConnectionDetails` | `number` |
 
@@ -216,7 +216,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2334](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2334)
+[index.d.ts:2358](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2358)
 
 ___
 
@@ -241,13 +241,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2331](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2331)
+[index.d.ts:2355](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2355)
 
 ___
 
 ### SearchForGameWithLobby
 
-• **SearchForGameWithLobby**: (`steamIDLobby`: `unknown`, `nPlayerMin`: `number`, `nPlayerMax`: `number`) => `EGameSearchErrorCode_t`
+• **SearchForGameWithLobby**: (`steamIDLobby`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `nPlayerMin`: `number`, `nPlayerMax`: `number`) => `EGameSearchErrorCode_t`
 
 #### Type declaration
 
@@ -257,7 +257,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDLobby` | `unknown` |
+| `steamIDLobby` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `nPlayerMin` | `number` |
 | `nPlayerMax` | `number` |
 
@@ -267,7 +267,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2330](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2330)
+[index.d.ts:2354](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2354)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2337](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2337)
+[index.d.ts:2361](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2361)
 
 ___
 
@@ -317,13 +317,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2336](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2336)
+[index.d.ts:2360](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2360)
 
 ___
 
 ### SubmitPlayerResult
 
-• **SubmitPlayerResult**: (`ullUniqueGameID`: `number`, `steamIDPlayer`: `unknown`, `EPlayerResult`: `EPlayerResult_t`) => `EGameSearchErrorCode_t`
+• **SubmitPlayerResult**: (`ullUniqueGameID`: `bigint`, `steamIDPlayer`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `EPlayerResult`: `EPlayerResult_t`) => `EGameSearchErrorCode_t`
 
 #### Type declaration
 
@@ -333,8 +333,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `ullUniqueGameID` | `number` |
-| `steamIDPlayer` | `unknown` |
+| `ullUniqueGameID` | `bigint` |
+| `steamIDPlayer` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `EPlayerResult` | `EPlayerResult_t` |
 
 ##### Returns
@@ -343,4 +343,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2341](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2341)
+[index.d.ts:2365](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2365)

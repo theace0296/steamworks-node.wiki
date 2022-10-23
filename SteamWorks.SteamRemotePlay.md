@@ -38,13 +38,13 @@
 
 #### Defined in
 
-[index.d.ts:2874](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2874)
+[index.d.ts:2898](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2898)
 
 ___
 
 ### BSendRemotePlayTogetherInvite
 
-• **BSendRemotePlayTogetherInvite**: (`steamIDFriend`: `unknown`) => `boolean`
+• **BSendRemotePlayTogetherInvite**: (`steamIDFriend`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -54,7 +54,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDFriend` | `unknown` |
+| `steamIDFriend` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2875](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2875)
+[index.d.ts:2899](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2899)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2873](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2873)
+[index.d.ts:2897](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2897)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2872](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2872)
+[index.d.ts:2896](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2896)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2869](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2869)
+[index.d.ts:2893](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2893)
 
 ___
 
@@ -152,17 +152,17 @@ ___
 
 #### Defined in
 
-[index.d.ts:2870](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2870)
+[index.d.ts:2894](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2894)
 
 ___
 
 ### GetSessionSteamID
 
-• **GetSessionSteamID**: (`unSessionID`: `number`) => `unknown`
+• **GetSessionSteamID**: (`unSessionID`: `number`) => [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Type declaration
 
-▸ (`unSessionID`): `unknown`
+▸ (`unSessionID`): [`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 ##### Parameters
 
@@ -172,8 +172,8 @@ ___
 
 ##### Returns
 
-`unknown`
+[`CSteamID`](../wiki/SteamWorks.CSteamID)
 
 #### Defined in
 
-[index.d.ts:2871](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2871)
+[index.d.ts:2895](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2895)

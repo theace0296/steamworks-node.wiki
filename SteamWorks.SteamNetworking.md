@@ -33,7 +33,7 @@
 
 ### AcceptP2PSessionWithUser
 
-• **AcceptP2PSessionWithUser**: (`steamIDRemote`: `unknown`) => `boolean`
+• **AcceptP2PSessionWithUser**: (`steamIDRemote`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -43,7 +43,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDRemote` | `unknown` |
+| `steamIDRemote` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[index.d.ts:2435](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2435)
+[index.d.ts:2459](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2459)
 
 ___
 
@@ -75,13 +75,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2439](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2439)
+[index.d.ts:2463](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2463)
 
 ___
 
 ### CloseP2PChannelWithUser
 
-• **CloseP2PChannelWithUser**: (`steamIDRemote`: `unknown`, `nChannel`: `number`) => `boolean`
+• **CloseP2PChannelWithUser**: (`steamIDRemote`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `nChannel`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -91,7 +91,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDRemote` | `unknown` |
+| `steamIDRemote` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `nChannel` | `number` |
 
 ##### Returns
@@ -100,13 +100,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2437](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2437)
+[index.d.ts:2461](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2461)
 
 ___
 
 ### CloseP2PSessionWithUser
 
-• **CloseP2PSessionWithUser**: (`steamIDRemote`: `unknown`) => `boolean`
+• **CloseP2PSessionWithUser**: (`steamIDRemote`: [`CSteamID`](../wiki/SteamWorks.CSteamID)) => `boolean`
 
 #### Type declaration
 
@@ -116,7 +116,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDRemote` | `unknown` |
+| `steamIDRemote` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 
 ##### Returns
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2436](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2436)
+[index.d.ts:2460](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2460)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2442](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2442)
+[index.d.ts:2466](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2466)
 
 ___
 
@@ -177,13 +177,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2440](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2440)
+[index.d.ts:2464](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2464)
 
 ___
 
 ### CreateP2PConnectionSocket
 
-• **CreateP2PConnectionSocket**: (`steamIDTarget`: `unknown`, `nVirtualPort`: `number`, `nTimeoutSec`: `number`, `bAllowUseOfPacketRelay`: `boolean`) => `number`
+• **CreateP2PConnectionSocket**: (`steamIDTarget`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `nVirtualPort`: `number`, `nTimeoutSec`: `number`, `bAllowUseOfPacketRelay`: `boolean`) => `number`
 
 #### Type declaration
 
@@ -193,7 +193,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDTarget` | `unknown` |
+| `steamIDTarget` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `nVirtualPort` | `number` |
 | `nTimeoutSec` | `number` |
 | `bAllowUseOfPacketRelay` | `boolean` |
@@ -204,7 +204,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2441](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2441)
+[index.d.ts:2465](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2465)
 
 ___
 
@@ -229,7 +229,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2444](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2444)
+[index.d.ts:2468](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2468)
 
 ___
 
@@ -254,7 +254,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2443](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2443)
+[index.d.ts:2467](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2467)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2451](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2451)
+[index.d.ts:2475](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2475)
 
 ___
 
@@ -304,13 +304,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2453](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2453)
+[index.d.ts:2477](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2477)
 
 ___
 
 ### GetP2PSessionState
 
-• **GetP2PSessionState**: (`steamIDRemote`: `unknown`, `pConnectionState`: `P2PSessionState_t`) => `boolean`
+• **GetP2PSessionState**: (`steamIDRemote`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pConnectionState`: `P2PSessionState_t`) => `boolean`
 
 #### Type declaration
 
@@ -320,7 +320,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDRemote` | `unknown` |
+| `steamIDRemote` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pConnectionState` | `P2PSessionState_t` |
 
 ##### Returns
@@ -329,7 +329,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2438](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2438)
+[index.d.ts:2462](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2462)
 
 ___
 
@@ -353,7 +353,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2452](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2452)
+[index.d.ts:2476](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2476)
 
 ___
 
@@ -381,7 +381,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2450](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2450)
+[index.d.ts:2474](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2474)
 
 ___
 
@@ -407,7 +407,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2448](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2448)
+[index.d.ts:2472](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2472)
 
 ___
 
@@ -432,7 +432,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2446](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2446)
+[index.d.ts:2470](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2470)
 
 ___
 
@@ -457,7 +457,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2433](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2433)
+[index.d.ts:2457](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2457)
 
 ___
 
@@ -485,7 +485,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2434](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2434)
+[index.d.ts:2458](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2458)
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2449](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2449)
+[index.d.ts:2473](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2473)
 
 ___
 
@@ -540,7 +540,7 @@ ___
 
 #### Defined in
 
-[index.d.ts:2447](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2447)
+[index.d.ts:2471](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2471)
 
 ___
 
@@ -567,13 +567,13 @@ ___
 
 #### Defined in
 
-[index.d.ts:2445](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2445)
+[index.d.ts:2469](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2469)
 
 ___
 
 ### SendP2PPacket
 
-• **SendP2PPacket**: (`steamIDRemote`: `unknown`, `pubData`: `unknown`, `cubData`: `number`, `eP2PSendType`: `EP2PSend`, `nChannel`: `number`) => `boolean`
+• **SendP2PPacket**: (`steamIDRemote`: [`CSteamID`](../wiki/SteamWorks.CSteamID), `pubData`: `unknown`, `cubData`: `number`, `eP2PSendType`: `EP2PSend`, `nChannel`: `number`) => `boolean`
 
 #### Type declaration
 
@@ -583,7 +583,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `steamIDRemote` | `unknown` |
+| `steamIDRemote` | [`CSteamID`](../wiki/SteamWorks.CSteamID) |
 | `pubData` | `unknown` |
 | `cubData` | `number` |
 | `eP2PSendType` | `EP2PSend` |
@@ -595,4 +595,4 @@ ___
 
 #### Defined in
 
-[index.d.ts:2432](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2432)
+[index.d.ts:2456](https://github.com/theace0296/steamworks-node/blob/56607f1/index.d.ts#L2456)
