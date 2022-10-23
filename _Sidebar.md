@@ -1,4 +1,4 @@
-## Steamworks - v1.1.1
+## Steamworks - v1.1.2
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
